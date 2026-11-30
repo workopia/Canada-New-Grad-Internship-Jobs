@@ -14498,4 +14498,35 @@
 <tr><td>Medavie</td><td>Case Management Coordinator</td><td>Halifax</td><td>2026-11-29</td></tr>
 <tr><td>HealthCareers SK 2</td><td>Recreation Coordinator</td><td>Regina</td><td>2026-11-29</td></tr>
 <tr><td>Cargill</td><td>MSC Administrative Assistant</td><td>Vancouver</td><td>2026-11-29</td></tr>
+<tr><td>Celestica</td><td>Student Intern, Category Management</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Bombardier</td><td>Intern, Cabinet Design And Integration, Global 8000 (winter 2027)</td><td>Montreal</td><td>2026-11-30</td></tr>
+<tr><td>Bombardier</td><td>Internship In Engineering, Global And Challenger, Occupant Safety (winter 2027)</td><td>Montreal</td><td>2026-11-30</td></tr>
+<tr><td>TD Bank</td><td>Data Analytics & Insights Intern / Co-op (winter 2027)</td><td>Montreal</td><td>2026-11-30</td></tr>
+<tr><td>Stepstone</td><td>2027 Private Equity Infrastructure & Real Assets Co-op Analyst</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse</td><td>Pine Falls</td><td>2026-11-30</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse Ii</td><td>Brandon</td><td>2026-11-30</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Home Care Attendant</td><td>Starbuck</td><td>2026-11-30</td></tr>
+<tr><td>Humber River Health</td><td>Registered Nurse, 11 East &amp; West Inpatient Surgery</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Cigna</td><td>Registered Pharmacy Technician - Express Scripts Canada (open)</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Extendicare</td><td>Registered Nurse (rn) Summit Place - Part Time</td><td>Summit Place</td><td>2026-11-30</td></tr>
+<tr><td>ParaMed</td><td>Personal Support Worker</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>McKesson Corporation</td><td>Pharmacist - Specialty Health ( 18-month Contract)</td><td>On</td><td>2026-11-30</td></tr>
+<tr><td>Extendicare</td><td>Registered Nurse(rn)- Blenheim Community Village- Regular Full Time</td><td>Ontario</td><td>2026-11-30</td></tr>
+<tr><td>Walmart Inc</td><td>Pharmacy Assistant</td><td>(Can) On Renfrew 03078 Wm Supercenter</td><td>2026-11-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Pharmacy Assistant</td><td>(Can) Bc Kelowna 03042 Wm Supercenter</td><td>2026-11-30</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse - (part Time) M 5j Step Down Neuro</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse - M Emergency (full-time)</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>HRNET VENTURES PTE. LTD.</td><td>Healthcare Assistant X 50 / Contract / Locum / Island-wide / Fast confirmation</td><td>Islandwide</td><td>2026-11-30</td></tr>
+<tr><td>Carter's, Inc.</td><td>Sales Associate</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Circle K</td><td>Préposé(e) Service À La Clientèle -act</td><td>Sainte-Martine</td><td>2026-11-30</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Scarborough</td><td>2026-11-30</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Scarborough</td><td>2026-11-30</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Sales Associate</td><td>Toronto</td><td>2026-11-30</td></tr>
+<tr><td>Dufry (Avolta)</td><td>Duty Free Sales Associate - Halifax Airport</td><td>Halifax +2</td><td>2026-11-30</td></tr>
+<tr><td>EssilorLuxottica</td><td>Sales Associate</td><td>Montreal +1</td><td>2026-11-30</td></tr>
+<tr><td>W. W. Grainger</td><td>Bin Picking Associate</td><td>Guelph</td><td>2026-11-30</td></tr>
+<tr><td>Best Buy Canada</td><td>Associé(e) Aux Ventes - Mobile (temps Plein) / Mobile Sales Associate (full Time)</td><td>11907 La Capitale</td><td>2026-11-30</td></tr>
+<tr><td>Saputo Inc</td><td>Intern, Retail Sales</td><td>QuéBec</td><td>2026-11-30</td></tr>
+<tr><td>Giant Tiger</td><td>Softgoods Associate (part-time)</td><td>Montreal</td><td>2026-11-30</td></tr>
+<tr><td>Sunbelt Rentals, Inc.</td><td>Yard Associate</td><td>Ottawa On K</td><td>2026-11-30</td></tr>
 </table>
