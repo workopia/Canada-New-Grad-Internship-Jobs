@@ -14529,4 +14529,29 @@
 <tr><td>Saputo Inc</td><td>Intern, Retail Sales</td><td>QuéBec</td><td>2026-11-30</td></tr>
 <tr><td>Giant Tiger</td><td>Softgoods Associate (part-time)</td><td>Montreal</td><td>2026-11-30</td></tr>
 <tr><td>Sunbelt Rentals, Inc.</td><td>Yard Associate</td><td>Ottawa On K</td><td>2026-11-30</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Multinational Servicing Intern</td><td>Canada</td><td>2026-12-01</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Programs Intern</td><td>Montreal</td><td>2026-12-01</td></tr>
+<tr><td>GFT Technologies Canada Inc</td><td>Desenvolvimento .net - 136535</td><td>Alphaville</td><td>2026-12-01</td></tr>
+<tr><td>Coveo</td><td>Corporate Business Intelligence Intern, Winter 2027</td><td>Canada</td><td>2026-12-01</td></tr>
+<tr><td>Celestica International Inc</td><td>Student Intern, Scm Data Scientist</td><td>Toronto</td><td>2026-12-01</td></tr>
+<tr><td>General Motors Australia & New Zealand</td><td>Business Analyst, Enterprise Data & Cloud Migration</td><td>Toronto</td><td>2026-12-01</td></tr>
+<tr><td>Four Rivers Co-op</td><td>Accountant</td><td>Vanderhoof</td><td>2026-12-01</td></tr>
+<tr><td>Economical Insurance</td><td>Bilingual Analyst, Policy Risk</td><td>Unknown +1</td><td>2026-12-01</td></tr>
+<tr><td>BGIS</td><td>Lease Auditor I</td><td>Toronto</td><td>2026-12-01</td></tr>
+<tr><td>Sienna Senior Living</td><td>Personal Support Worker</td><td>Peterborough</td><td>2026-12-01</td></tr>
+<tr><td>VCA, Inc</td><td>Registered Veterinary Technician - Internal Medicine, 404 Veterinary Emergency And Referral Hospital</td><td>Toronto</td><td>2026-12-01</td></tr>
+<tr><td>North Bay Regional Health Centre</td><td>Registered Nurse, Emergency Department</td><td>Hennick Humber Hospital– Wilson Site</td><td>2026-12-01</td></tr>
+<tr><td>Circle K</td><td>Préposé(e) Service À La Clientèle -act</td><td>Montreal</td><td>2026-12-01</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit</td><td>Store</td><td>2026-12-01</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Grande Prairie</td><td>2026-12-01</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>Gander</td><td>2026-12-01</td></tr>
+<tr><td>Staples Retail</td><td>Sales Associate</td><td>Vancouver</td><td>2026-12-01</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Vancouver</td><td>2026-12-01</td></tr>
+<tr><td>Staples Business</td><td>Associe D'entrepot 1 Syndiqué</td><td>Montreal</td><td>2026-12-01</td></tr>
+<tr><td>Staples Inc.</td><td>Associe D'entrepot 1 Syndiqué</td><td>Montreal</td><td>2026-12-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate</td><td>Courtenay</td><td>2026-12-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Kelowna</td><td>Kelowna</td><td>2026-12-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Pte-claire, Hymus</td><td>Montreal</td><td>2026-12-01</td></tr>
+<tr><td>The Salvation Army Canada and Bermuda</td><td>Administrative Assistant</td><td>Penticton</td><td>2026-12-01</td></tr>
+<tr><td>iA Financial Group</td><td>Business Development Assistant</td><td>Calgary</td><td>2026-12-01</td></tr>
 </table>
