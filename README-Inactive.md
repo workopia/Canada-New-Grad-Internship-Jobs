@@ -14854,4 +14854,149 @@
 <tr><td>Circle K / Couche-Tard</td><td>Assistant(e) Gérant(e) -act</td><td>Store</td><td>2026-12-03</td></tr>
 <tr><td>McKesson Corporation</td><td>Administrative Assistant</td><td>Canada</td><td>2026-12-03</td></tr>
 <tr><td>SANDVIK</td><td>Workshop Planner</td><td>Lively</td><td>2026-12-03</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Stage Opérationnel</td><td>La Malbaie</td><td>2026-12-04</td></tr>
+<tr><td>Accor</td><td>Stage opérationnel</td><td>Fairmont Le Manoir Richelieu</td><td>2026-12-04</td></tr>
+<tr><td>Jacobs Engineering</td><td>Biology And Ecology Field Intern – British Columbia</td><td>British Columbia</td><td>2026-12-04</td></tr>
+<tr><td>Jacobs Engineering</td><td>Biology And Ecology Field Intern – Alberta</td><td>Alberta</td><td>2026-12-04</td></tr>
+<tr><td>Thales Group</td><td>Member Of Technical Staff- Intern</td><td>Ottawa</td><td>2026-12-04</td></tr>
+<tr><td>Qualcomm</td><td>Fy27 Intern - Ai/machine Learning Internship Internship - Canada (16 Months)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Qualcomm</td><td>Fy27 Intern - Gpu Compiler Development Internship - Canada (4 Months)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Boston Scientific</td><td>R&d Systems Intern / Stagiaire En Systèmes De R-d</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank Group</td><td>Software Engineer Iii</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank Group</td><td>Software Engineer Ii</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>PointClickCare</td><td>Software Engineer</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>mcgillcampusstore.ca</td><td>Frosh Support Specialist</td><td>Brown Student Serv</td><td>2026-12-04</td></tr>
+<tr><td>CIBC</td><td>Technical Support Specialist - Bilingual</td><td>Toronto +1</td><td>2026-12-04</td></tr>
+<tr><td>Eurofins Scientific</td><td>Lims & It Support Technician - Eurofins Environment Testing Canada, Inc.</td><td>Ottawa +1</td><td>2026-12-04</td></tr>
+<tr><td>Western Digital Corporation</td><td>Software Engineer</td><td>San Jose +6</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Data Scientist</td><td>Toronto +2</td><td>2026-12-04</td></tr>
+<tr><td>Uottawa</td><td>Cupe - Winter2027 - Data Analysis</td><td>Ottawa +1</td><td>2026-12-04</td></tr>
+<tr><td>Jobgether</td><td>Ai Forward Deployed Engineer</td><td>Canada</td><td>2026-12-04</td></tr>
+<tr><td>Jobgether</td><td>Applied Ai Engineer</td><td>Canada</td><td>2026-12-04</td></tr>
+<tr><td>Valsoft Corporation</td><td>Ai Engineer I / Ingénieur.e Ia I</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>BCE Inc</td><td>2027 Graduate Program - Corporate Strategy, Value Creation & Business Transformation Analyst</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Grifols</td><td>Auditing Specialist</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Metrolinx</td><td>I&it Business Analyst</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>SBM Management Services</td><td>Ccsf Virtual Job Fair - Sbm Management Services!</td><td>San Francisco</td><td>2026-12-04</td></tr>
+<tr><td>Independent Electricity System Operator</td><td>Supervisor, Operational Compliance</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>TJX Australia (TK Maxx)</td><td>Financial Planning Analyst</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Circle K</td><td>Analyste, Comptabilité Magasin (remplacement Congé Maternité)</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Pocu/pacu</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Yee Hong Centre for Geriatric Care</td><td>Registered Nurse (casual Part Time)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Yeehong</td><td>Personal Support Worker (casual Part Time)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Sienna Senior Living</td><td>Personal Support Worker / Permanent Full Time / Day</td><td>Creemore</td><td>2026-12-04</td></tr>
+<tr><td>Royal Ottawa Health Care Group</td><td>Registered Nurse (tft 1.0 Fte)</td><td>Ottawa</td><td>2026-12-04</td></tr>
+<tr><td>Welbehealth</td><td>Bilingual Caregiver (english / Mandarin Or Cantonese)</td><td>Rosemead</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Pacu - Repost</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Surgery - Orthopedic</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Surgery-d2 Orthopedic Trauma/spine</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Operating Room</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - General Surgery</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nursing Assistant</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Surgery-a5 Neurosurgery/spine/stepdown</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Rehab Geri</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Central Relief Team</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - T5 Personal Care</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Medicine</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Aia Planning And Evaluation</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - E5 - Medicine Clinical Teaching Unit</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse Ii</td><td>Hamiota</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Urgent Care</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Surgery - N2west Orthopedics</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Ophthalmology Clinic</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Surgery Resource Team</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Antepartum/gynecology</td><td>Winnipeg</td><td>2026-12-04</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Shss - Home Care Attendant</td><td>Morden</td><td>2026-12-04</td></tr>
+<tr><td>AccentCare</td><td>Rn After Hours Nurse - Hospice (prn)</td><td>Orange</td><td>2026-12-04</td></tr>
+<tr><td>Sienna Senior Living</td><td>Personal Support Worker</td><td>Ottawa</td><td>2026-12-04</td></tr>
+<tr><td>Sienna Senior Living</td><td>Psw</td><td>Kingston +1</td><td>2026-12-04</td></tr>
+<tr><td>CHEO</td><td>Registered Practical Nurse, Ambulatory Care - Temporary Full-time (1.0) (until June, 2028)</td><td>Ottawa</td><td>2026-12-04</td></tr>
+<tr><td>VCA, Inc</td><td>Registered Veterinary Technician, Oshawa Animal Hospital</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>The Salvation Army Canada and Bermuda</td><td>Program Support Worker</td><td>Thunder Bay +1</td><td>2026-12-04</td></tr>
+<tr><td>North Bay Regional Health Centre</td><td>Registered Nurse Haemodialysis Church</td><td>Toronto +1</td><td>2026-12-04</td></tr>
+<tr><td>Prime Healthcare</td><td>Registered Nurse (rn)-dou</td><td>Shasta</td><td>2026-12-04</td></tr>
+<tr><td>North Bay Regional Health Centre</td><td>Student Nurse Extern - Critical Care 6 West</td><td>Toronto +1</td><td>2026-12-04</td></tr>
+<tr><td>Mission Hospice & Home Care Inc</td><td>After-hours Rn</td><td>San Mateo</td><td>2026-12-04</td></tr>
+<tr><td>ParaMed</td><td>Personal Support Worker</td><td>Paramedic</td><td>2026-12-04</td></tr>
+<tr><td>Extendicare</td><td>Registered Nurse (rn) - Full-time (ft) - The Meadows Ltc</td><td>The Meadows</td><td>2026-12-04</td></tr>
+<tr><td>Extendicare</td><td>Casual Rn Mississauga</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Extendicare</td><td>Health Care Aide (hca) - Part Time - Maples Personal Care Home</td><td>Maples Personal Care Home</td><td>2026-12-04</td></tr>
+<tr><td>Extendicare</td><td>Extendicare Athabasca/perm. Part Time/cook/dietary Aide</td><td>Athabasca</td><td>2026-12-04</td></tr>
+<tr><td>Extendicare</td><td>Casual Personal Support Worker - Arbour Heights</td><td>Arbour Heights</td><td>2026-12-04</td></tr>
+<tr><td>Overwaitea Food Group Ltd Partnership</td><td>Pharmacist</td><td>Panorama</td><td>2026-12-04</td></tr>
+<tr><td>Sienna Senior Living</td><td>Personal Support Worker Permanent Unscheduled Part Time (casual) For All Shifts Including Weekends</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Dungarvin</td><td>Direct Support Professional (dsp)</td><td>Rohnert Park</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Electronics Associate</td><td>Kelowna</td><td>2026-12-04</td></tr>
+<tr><td>Kent plc</td><td>Electrician/telecom Technician</td><td>Fort McKay +2</td><td>2026-12-04</td></tr>
+<tr><td>Plains.com Inc</td><td>Pipeline Technician</td><td>Kerrobert</td><td>2026-12-04</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Maintenance Services Worker</td><td>Estevan</td><td>2026-12-04</td></tr>
+<tr><td>AVI-SPL</td><td>Onsite Support Technician</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Health Science North</td><td>Technician Iii</td><td>Sudbury</td><td>2026-12-04</td></tr>
+<tr><td>Sienna Senior Living</td><td>Maintenance Aide / Permanent Full-time / Wed, Thu, Fri, Sat & Sun</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Ontario Power Generation Inc</td><td>Job Title: Civil Maintainer</td><td>Tiverton</td><td>2026-12-04</td></tr>
+<tr><td>O-I</td><td>Électrotechnicien</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>emergiTEL Inc</td><td>Service Repair Technician Contract 11/18/2026 Concord Ontario Canada</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>MadeGoodFoods-Canada</td><td>Maintenance Electrician-weekend Night Shift</td><td>2239 Sheppard Ave W</td><td>2026-12-04</td></tr>
+<tr><td>Lactalis Group</td><td>Maintenance Mechanic</td><td>Canada</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Mandarin Or Cantonese Language Skills An Asset</td><td>Vancouver</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate</td><td>Calgary</td><td>2026-12-04</td></tr>
+<tr><td>Desjardins General Insurance</td><td>Advisory Agent, Member And Client Experience</td><td>Ottawa +1</td><td>2026-12-04</td></tr>
+<tr><td>Wolseley Canada</td><td>Warehouse Associate - Day Shift (esterhazy, Sk)</td><td>Esterhazy</td><td>2026-12-04</td></tr>
+<tr><td>Wolseley Canada</td><td>Associé(e) D'entrepôt - Quart De Jour</td><td>Quebec City +1</td><td>2026-12-04</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate</td><td>Gloucester +1</td><td>2026-12-04</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate [hourly]</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>CIBC US</td><td>Financial Service Associate</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Emploisahearst</td><td>Sales Associate</td><td>Bonnyville</td><td>2026-12-04</td></tr>
+<tr><td>BCE Inc</td><td>Retail Sales Associate, Mall At Picadilly</td><td>Salmon Arm</td><td>2026-12-04</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Valsoft Corporation</td><td>Customer Support Associate</td><td>Canada</td><td>2026-12-04</td></tr>
+<tr><td>Herc Rentals Inc</td><td>Job Title: Prosales Associate</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>LOVISA</td><td>Retail Sales Associates</td><td>On</td><td>2026-12-04</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Sales Associate</td><td>North York</td><td>2026-12-04</td></tr>
+<tr><td>W.W. Grainger</td><td>Warehouse Associate - Multiple Shifts Available - Ladc</td><td>Mira Loma</td><td>2026-12-04</td></tr>
+<tr><td>Michael Hill Jeweller</td><td>Sales Associate/ Village Green/ Full Time / $20 Per Hour</td><td>Vernon</td><td>2026-12-04</td></tr>
+<tr><td>Marken, UPS Healthcare Precision Logistics</td><td>Warehouse Associate Ii - Mhe</td><td>Burlington +1</td><td>2026-12-04</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Client Experience Associate</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>Carter's, Inc.</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit -act</td><td>Store</td><td>2026-12-04</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit</td><td>Anjou</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Oak Ridges (18.75 Hours/week)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Aurora (15 Hours/week)</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Associé Expérience Client - Tracadie-sheila, Nb - 26.5 Heures (bilingue Anglais/français)</td><td>Tracadie-Sheila</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Hamilton Main ( 18.75 Hours/week)</td><td>Hamilton +2</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Mccowan & Alton Towers (18.75 Hours/week)</td><td>Scarborough</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Brooks Branch, Ab (18.75 Hours/week)</td><td>Brooks</td><td>2026-12-04</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Quartier Laval, Qc (11.25 Hours/week)</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Nike Digital</td><td>Retail Associate, Ft - Edmonton South Common</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Oak Ridges (18.75 Hours/week)</td><td>Oak Ridges</td><td>2026-12-04</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Mccowan &amp; Alton Towers (18.75 Hours/week)</td><td>Unknown</td><td>2026-12-04</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Brooks Branch, Ab (18.75 Hours/week)</td><td>Brooks</td><td>2026-12-04</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Quartier Laval, Qc (11.25 Hours/week)</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Wine and Beyond</td><td>Sales Associate</td><td>Canmore</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Préposé Au Stockage Et Aux Chariots</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>Full-time Overnight Associate</td><td>Yarmouth</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé Du Rayon De L’électronique</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Équipe De L’alimentation Et Des Produits Consommables</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Gategroup</td><td>Specialist, Retail Technology</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Cold Lake</td><td>2026-12-04</td></tr>
+<tr><td>Staples Business</td><td>Associé Des Ventes</td><td>Anjou</td><td>2026-12-04</td></tr>
+<tr><td>Co-op 2</td><td>Gas Bar Attendant-orchards Gas Bar</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate</td><td>Kamloops</td><td>2026-12-04</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Pointe-claire, Hymus</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Sales Associate Lenscrafters</td><td>Toronto</td><td>2026-12-04</td></tr>
+<tr><td>ABB Ltd</td><td>Customer Service</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Bath & Body Works, Inc.</td><td>Seasonal Retail Sales Associate-fairview Mall</td><td>Ontario</td><td>2026-12-04</td></tr>
+<tr><td>Circle K</td><td>Préposé(e) Service À La Clientèle -act</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Over-the-counter Associate</td><td>Edmonton</td><td>2026-12-04</td></tr>
+<tr><td>Circle K</td><td>Assistant(e) Gérant(e) -act</td><td>RivièRe-Du-Loup</td><td>2026-12-04</td></tr>
+<tr><td>CIBC US</td><td>Administrative Assistant</td><td>On</td><td>2026-12-04</td></tr>
+<tr><td>Royal Bank of Canada</td><td>Administrative Assistant Wealth Management</td><td>White Rock</td><td>2026-12-04</td></tr>
+<tr><td>IWK Health</td><td>Administrative Assistant Iii, Division Of General Pediatrics</td><td>Halifax</td><td>2026-12-04</td></tr>
+<tr><td>IWK Health</td><td>Administrative Assistant I, Eye Care Team</td><td>Halifax +2</td><td>2026-12-04</td></tr>
+<tr><td>OVHcloud</td><td>Montréal (québec) Stage International Marketing Coordinator Qc H3a 2n4</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>BDC (Business Development Bank of Canada)</td><td>Executive Assistant (temporary 15 Months)</td><td>Montreal</td><td>2026-12-04</td></tr>
+<tr><td>Marken, UPS Healthcare Precision Logistics</td><td>Automotive Administrative Assistant</td><td>Lachine</td><td>2026-12-04</td></tr>
+<tr><td>Loma Linda University Health</td><td>Administrative Secretary</td><td>Loma Linda</td><td>2026-12-04</td></tr>
+<tr><td>Unknown Construction 1</td><td>Asd-n - Casual School Administrative Assistant Ii (bathurst/dalhousie/campbellton)</td><td>Bathurst</td><td>2026-12-04</td></tr>
 </table>
