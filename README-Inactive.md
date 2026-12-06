@@ -15155,4 +15155,135 @@
 <tr><td>Scotiabank</td><td>Scotiamcleod Administrative Support Assistant - Vaughan</td><td>Toronto</td><td>2026-12-05</td></tr>
 <tr><td>The Bank of Nova Scotia</td><td>Scotiamcleod Administrative Support Assistant - Vaughan</td><td>Toronto</td><td>2026-12-05</td></tr>
 <tr><td>Winnipeg Regional Health Authority</td><td>Administrative Assistant</td><td>Brandon</td><td>2026-12-05</td></tr>
+<tr><td>Walmart Inc</td><td>Pharmacy Intern</td><td>Truro</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Retail Pharmacy Student (ca)</td><td>Edmonton</td><td>2026-12-06</td></tr>
+<tr><td>Cintas Corporation</td><td>Intern</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Pharmacy Intern</td><td>North Battleford</td><td>2026-12-06</td></tr>
+<tr><td>Howmet Aerospace</td><td>Stagiaire Amélioration Continue</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Howmet International</td><td>Stagiaire Amélioration Continue</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>AECOM</td><td>Civil/transportation Engineering Intern/co-op</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>TravisMathew</td><td>Summer 2027 Internship - Finance</td><td>Huntington Beach</td><td>2026-12-06</td></tr>
+<tr><td>Quebecor</td><td>Stagiaire Informatique</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Royal Bank of Canada</td><td>Banking Advisor Intern</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>Optiv</td><td>Marketing Intern / Toronto, Canada</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Capital One Financial</td><td>Intern, Full Stack Software Engineer - Summer 2027</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>RTX (Raytheon)</td><td>Stage - Hiver 2027-stagiaire Technicien En Instrumentation/internship - Winter 2027-instrumentation Technician</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer Co-op, Agents</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Capital One Financial</td><td>Associate, Software Engineer, New Grad</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Software Engineer Ii</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Meta Platforms, Inc.</td><td>Software Engineer</td><td>Menlo Park</td><td>2026-12-06</td></tr>
+<tr><td>Mrbeastyoutube</td><td>Software Engineer</td><td>San Mateo</td><td>2026-12-06</td></tr>
+<tr><td>CGI</td><td>Développeur(se) Back-end C – Systèmes Critiques</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>SpaceX</td><td>Full Stack Software Engineer (starlink)</td><td>Palo Alto</td><td>2026-12-06</td></tr>
+<tr><td>Unity Technologies</td><td>Développeuse Ou Développeur Logiciel Backend, Live Content / Backend Software Developer, Live Content</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>NORTHROP GRUMMAN</td><td>2027 - Associate Software Engineer - Mcclellan Ca</td><td>McClellan</td><td>2026-12-06</td></tr>
+<tr><td>TD</td><td>Software Engineer Iii - Salesforce Data 360</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Floor & Decor</td><td>Pro Services Specialist</td><td>Vacaville</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Analyste Ii, Sécurité De L'information</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer I, Backend (continuous Delivery)</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer Ii - Frontend - Developer Platform</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>TD</td><td>Software Engineer I</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Caet</td><td>Stagiaire - Spécialiste De Données</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Caet</td><td>Stagiaire - Intelligence Artificielle</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer, Ai Integrations</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Investquebec</td><td>Étudiant - Automatisation Et Intelligence Artificielle (montréal)</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Ericsson</td><td>Ai & Cloud Services Professionals</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Advanced Micro Devices (AMD)</td><td>Life Sciences Ai Research Engineer</td><td>Longmont +2</td><td>2026-12-06</td></tr>
+<tr><td>Advanced Micro Devices (AMD)</td><td>Medical Imaging And Ai Research Engineer</td><td>Longmont +2</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Ai Automation Specialist For Podcast Production (longform, Shorts, Social Media)</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Synechron</td><td>Sdet With Ai</td><td>Menlo Park</td><td>2026-12-06</td></tr>
+<tr><td>RBC (Royal Bank of Canada)</td><td>2027 Winter – Grm, Ai Business Analyst Intern – Innovation & Ai Centre Of Excellence (4 Months)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>BDO Canada</td><td>Co-op Or Intern, Management Consulting (january 2027)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>CIBC US</td><td>Investment Strategy Analyst, Wealth Solutions Winter Co-op 2027</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>RBC</td><td>2027 Winter – Grm, Ai Business Analyst Intern – Innovation & Ai Centre Of Excellence (4 Months)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>BallyCara</td><td>Aged Care Personal Care Worker – Make A Difference In Someone's Everyday Life</td><td>Scarborough</td><td>2026-12-06</td></tr>
+<tr><td>Suite Living Senior Care</td><td>Caregiver (part Time - Noc Shift) - Little Canada</td><td>Little Canada</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Malignant Hematology Day Unit</td><td>Toronto +1</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Nursing Resource Unit</td><td>Toronto +1</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Gim Cardiology</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Kaiser Permanente</td><td>Lvn Ii - Baldwin Park - Message Nurse - Full Time Days</td><td>Baldwin Park</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Psychiatric Emergency Services Unit</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Pocu/pacu</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Cystoscopy</td><td>Toronto +1</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Personal Support Worker</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Nursing Resource Team</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Pharmacy Technician - Top</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Pharmacy Technician - Clinical Trials Pm</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Complex Continuing Care, Transitional Care, Low Intensity Rehabilitation</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Brain Program</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>University Health Network</td><td>Registered Practical Nurse -transitional Care Unit</td><td>Toronto +1</td><td>2026-12-06</td></tr>
+<tr><td>PACS Group</td><td>Rn Part-time</td><td>Porterville</td><td>2026-12-06</td></tr>
+<tr><td>Oak Valley Health</td><td>Registered Practical Nurse (cupe), Inpatient Med/surg Unit - Part Time Temporary (until Approx. April 2028) - Uxbridge Site</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Oak Valley Health</td><td>Pharmacy Technician, Pharmacy - Part Time - Markham Stouffville Hospital</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Humber River Health</td><td>Registered Nurse Nicu</td><td>Toronto +1</td><td>2026-12-06</td></tr>
+<tr><td>Cushman & Wakefield</td><td>Maintenance Technician</td><td>CA</td><td>2026-12-06</td></tr>
+<tr><td>Smurfit Westrock</td><td>Mécanicien</td><td>QC Sainte-Marie</td><td>2026-12-06</td></tr>
+<tr><td>TransAlta</td><td>Fort Macleod Wind Technician, Soderglen Ab</td><td>Fort Macleod</td><td>2026-12-06</td></tr>
+<tr><td>Perdue Farms</td><td>Maintenance Mechanic</td><td>Petaluma</td><td>2026-12-06</td></tr>
+<tr><td>Hydro One Inc</td><td>Pwr Equipt Comp Refinisher-jp</td><td>Pickering +1</td><td>2026-12-06</td></tr>
+<tr><td>Greystar Worldwide LLC</td><td>Maintenance Technician - Elements</td><td>Elements</td><td>2026-12-06</td></tr>
+<tr><td>Yqn</td><td>Automation Maintenance Technician</td><td>Fontana</td><td>2026-12-06</td></tr>
+<tr><td>GFL Environmental Inc.</td><td>Technician</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Menasha Packaging</td><td>Maintenance Technician</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate</td><td>Parry Sound</td><td>2026-12-06</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate [hourly]</td><td>Trenton</td><td>2026-12-06</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate</td><td>Redwater</td><td>2026-12-06</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-06</td></tr>
+<tr><td>PepsiCo Inc</td><td>Étudiant(e) D’été À Temps Plein - Technicien(ne) D'entrepôt</td><td>Qc</td><td>2026-12-06</td></tr>
+<tr><td>Michael Hill Jeweller</td><td>Sales Associate/ Metrotown / Part Time / $20 Per Hour</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>Groupe Dynamite</td><td>Dynamite - Sales Associate Pt - Crossiron Mills</td><td>Crossiron Mills</td><td>2026-12-06</td></tr>
+<tr><td>Groupe Dynamite</td><td>Garage - Sales Associate Pt - Lime Ridge Mall</td><td>Lime Ridge Mall</td><td>2026-12-06</td></tr>
+<tr><td>Lowe’s Companies Inc</td><td>Full Time - Sales Associate - Proservices - Closing</td><td>Temecula</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Future Opportunities In Northeast Calgary</td><td>Calgary</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - St Marys (18.75 Hours/week)</td><td>St Marys</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Decarie & Ferrier, Montreal, Qc (30 Hours/week)</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Eglinton And Mavis, Mississauga (18.75 Hrs/week)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Brampton Main Branch (26.25 Hours/week)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Coquitlam Town Centre, Coquitlam Bc (22.5hrs/wk)</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - St Marys (18.75 Hours/week)</td><td>St Marys</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Decarie &amp; Ferrier, Montreal, Qc (30 Hours/week)</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Eglinton And Mavis, Mississauga (18.75 Hrs/week)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Chinguacousy &amp; Sandalwood (18.75 Hours/week)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Brampton Main Branch (26.25 Hours/week)</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Coquitlam Town Centre, Coquitlam Bc (22.5hrs/wk)</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>DHL Group</td><td>Warehouse/entrepôt</td><td>Lachine</td><td>2026-12-06</td></tr>
+<tr><td>Ao Ds</td><td>Client Experience Associate - Work From Home</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>KARL STORZ SE & Co. KG</td><td>Sales Associate, Montreal/quebec</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Desjardins General Insurance</td><td>Advisory Agent, Member And Client Experience</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>The Salvation Army Canada and Bermuda</td><td>Sales Associate/custodian</td><td>Corner Brook</td><td>2026-12-06</td></tr>
+<tr><td>The Salvation Army Canada and Bermuda</td><td>On Call Sales Associate</td><td>Prince George</td><td>2026-12-06</td></tr>
+<tr><td>Aritzia</td><td>Retail Associate - Square One</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Levy</td><td>Warehouse Attendant - Apricity - Mammoth Mountain</td><td>Mammoth Mountain</td><td>2026-12-06</td></tr>
+<tr><td>Circle K</td><td>Préposé(e) Service À La Clientèle -act</td><td>Store</td><td>2026-12-06</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Soir 6000362</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Miramichi</td><td>Miramichi</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Mandarin And/or Cantonese Language An Asset</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Mandarin Or Cantonese Language Skills An Asset</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>Uline</td><td>Warehouse Associate - Nights</td><td>Guelph</td><td>2026-12-06</td></tr>
+<tr><td>Uline</td><td>Warehouse Associate</td><td>Guelph</td><td>2026-12-06</td></tr>
+<tr><td>Safevlt</td><td>Seasonal Warehouse Associate Ii</td><td>Ontario</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>Port Coquitlam +2</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Marchandise Générale</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Équipe De Produits Santé-beauté</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Overnight Associate - Temporary 3 Months Contract</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé Des Rayons De La Mode</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Équipe De L’alimentation Et Des Produits Consommables</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>FCC</td><td>Customer Service Assistant (casual)</td><td>Assiniboia</td><td>2026-12-06</td></tr>
+<tr><td>Nestle Ltd</td><td>Associé·e Aux Ventes (temps Partiel)</td><td>Canada</td><td>2026-12-06</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Warehouse Associate-day</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Circle K</td><td>Assistant-gérant</td><td>Montreal</td><td>2026-12-06</td></tr>
+<tr><td>Aston Carter</td><td>Administrative Support Associate</td><td>Edmonton</td><td>2026-12-06</td></tr>
+<tr><td>Royal Bank of Canada</td><td>Administrative Assistant</td><td>North Battleford</td><td>2026-12-06</td></tr>
+<tr><td>Desjardins General Insurance</td><td>Administrative Assistant</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>Scotiabank</td><td>Scotiamcleod Administrative Associate - Markham</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Scotiamcleod Administrative Associate - Markham</td><td>Toronto</td><td>2026-12-06</td></tr>
+<tr><td>dentalcorp.ca</td><td>Administrative Assistant - Cityplace Dental Group</td><td>Winnipeg</td><td>2026-12-06</td></tr>
+<tr><td>Uottawa</td><td>Administrative Assistant, Ael-ams Laboratory Support</td><td>Ottawa</td><td>2026-12-06</td></tr>
+<tr><td>CIBC US</td><td>Mobile Mortgage Advisor Assistant- (full- Time- 12 Months Contract)</td><td>Ontario</td><td>2026-12-06</td></tr>
+<tr><td>UBC</td><td>Administrative Support</td><td>Vancouver</td><td>2026-12-06</td></tr>
+<tr><td>Black & McDonald Limited</td><td>Project Administrator</td><td>Scarborough</td><td>2026-12-06</td></tr>
+<tr><td>Nexans S.A</td><td>Industrial Automation Specialist</td><td>Trenton +2</td><td>2026-12-06</td></tr>
+<tr><td>Black & McDonald Limited</td><td>Project Coordinator - Street Lighting</td><td>North York</td><td>2026-12-06</td></tr>
 </table>
