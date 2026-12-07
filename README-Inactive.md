@@ -15286,4 +15286,54 @@
 <tr><td>Black & McDonald Limited</td><td>Project Administrator</td><td>Scarborough</td><td>2026-12-06</td></tr>
 <tr><td>Nexans S.A</td><td>Industrial Automation Specialist</td><td>Trenton +2</td><td>2026-12-06</td></tr>
 <tr><td>Black & McDonald Limited</td><td>Project Coordinator - Street Lighting</td><td>North York</td><td>2026-12-06</td></tr>
+<tr><td>Shaw Communications</td><td>Summer 2027 Pallet And Packaging Intern</td><td>Ringgold +5</td><td>2026-12-07</td></tr>
+<tr><td>Rio Tinto</td><td>Elysis - Stagiaire Industrialisation Équipement De Production/ Industrisalization Intern (hiver 2027)</td><td>Montreal</td><td>2026-12-07</td></tr>
+<tr><td>CIBC US</td><td>Business Intelligence Enterprise Anti-money Laundering Winter 2027 Co-op</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>Government Of The Province Of Alberta</td><td>Data Scientist</td><td>Edmonton +2</td><td>2026-12-07</td></tr>
+<tr><td>Booz Allen Hamilton Holding</td><td>Data Analyst</td><td>Camp Pendleton</td><td>2026-12-07</td></tr>
+<tr><td>Bank of Canada</td><td>Ottawa (downtown) Data Scientist, Economics & Ai On</td><td>Ottawa (Downtown) +1</td><td>2026-12-07</td></tr>
+<tr><td>Hatch Ltd</td><td>Analyst, Management Consulting - Internship 2027</td><td>Montreal</td><td>2026-12-07</td></tr>
+<tr><td>McKesson Corporation</td><td>Product Business Analyst Intern - Winter 2027</td><td>On</td><td>2026-12-07</td></tr>
+<tr><td>Aston Carter</td><td>Accountant</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>Hydro Quebec</td><td>Analyste Fonctionnel I</td><td>MontréAl</td><td>2026-12-07</td></tr>
+<tr><td>IAMGOLD Corporation</td><td>Financial Analyst (18 Month Contract)</td><td>Sudbury +2</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nursing Assistant</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Medicine (5n)-non Teaching</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Urgent Care</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse</td><td>Portage La Prairie</td><td>2026-12-07</td></tr>
+<tr><td>Interlake-Eastern Regional Health Authority</td><td>Registered Nurse, Obstetrics</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - A4 South Urology Vascular</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse-infirmier.ère Autorisé.e</td><td>St. Claude</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse - Surgical/obstetrics</td><td>Portage La Prairie</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Medicine Resource Team</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Women's Float Team - Repost</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Resource Team</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse, Selkirk Dialysis</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Medicine E5 - Repost</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nursing Assistant -gd2 Orthopedic Surgery Trauma/spine - Repost</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Home Care Attendant - Reposted</td><td>Winkler</td><td>2026-12-07</td></tr>
+<tr><td>CoreCivic</td><td>Rn Pharmacy Nurse</td><td>California City</td><td>2026-12-07</td></tr>
+<tr><td>Skilled Wound Care</td><td>Wound Care Nurse – Regional Liaison</td><td>Sacramento</td><td>2026-12-07</td></tr>
+<tr><td>Welbehealth</td><td>Caregiver (hemet, Ca Area)</td><td>Hemet +5</td><td>2026-12-07</td></tr>
+<tr><td>William Osler Health System</td><td>Pharmacy Technician Overnight - Pharmacy</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>University of California, Irvine</td><td>Nursing Assistant-float Pool Orange And Irvine-pt Night Shift</td><td>Orange +1</td><td>2026-12-07</td></tr>
+<tr><td>University of California, Irvine</td><td>Nursing Assistant-float Pool Orange And Irvine-ft Night Shift</td><td>Orange +1</td><td>2026-12-07</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Long Term Ventilation</td><td>Toronto +1</td><td>2026-12-07</td></tr>
+<tr><td>Royal Ottawa Health Care Group</td><td>Registered Nurse (tpt 0.4 Fte)</td><td>Ottawa</td><td>2026-12-07</td></tr>
+<tr><td>Vail Resorts Inc</td><td>Vehicle Maintenance</td><td>Whistler</td><td>2026-12-07</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate</td><td>Castlegar</td><td>2026-12-07</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate (canada)</td><td>Unknown</td><td>2026-12-07</td></tr>
+<tr><td>Wine and Beyond</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-07</td></tr>
+<tr><td>Emploisahearst</td><td>Full Time Sales Associate</td><td>West Vancouver +2</td><td>2026-12-07</td></tr>
+<tr><td>Emploisahearst</td><td>Part Time Sales Associate</td><td>Vancouver</td><td>2026-12-07</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Prince Albert</td><td>2026-12-07</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Lloydminster</td><td>2026-12-07</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Lloydminster</td><td>2026-12-07</td></tr>
+<tr><td>BAILEY NELSON</td><td>Part-time Sales Associate/eyewear Stylist - Royal Bank Plaza</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2026-12-07</td></tr>
+<tr><td>JDI / Midland Transport</td><td>Freight Flow Associate</td><td>Antigonish</td><td>2026-12-07</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Case Coordinator</td><td>Winnipeg</td><td>2026-12-07</td></tr>
 </table>
