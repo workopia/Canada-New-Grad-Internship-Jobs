@@ -15336,4 +15336,43 @@
 <tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2026-12-07</td></tr>
 <tr><td>JDI / Midland Transport</td><td>Freight Flow Associate</td><td>Antigonish</td><td>2026-12-07</td></tr>
 <tr><td>Winnipeg Regional Health Authority</td><td>Case Coordinator</td><td>Winnipeg</td><td>2026-12-07</td></tr>
+<tr><td>Hitachi Metals</td><td>Data And Business Intelligence Analyst, Intern</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>HITACHI ENERGY CANADA INC.</td><td>Stagiaire Génie Électrique Et Contrôle / Electrical And Controls Engineering Intern</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>Hydro One Inc</td><td>Security Analyst</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>StackAdapt</td><td>Software Engineer, Identity</td><td>Canada</td><td>2026-12-08</td></tr>
+<tr><td>Independent Electricity System Operator</td><td>Specialist Solutions (ai Agent Specialist)</td><td>Mississauga +2</td><td>2026-12-08</td></tr>
+<tr><td>emergiTEL Inc</td><td>Business Intelligence Specialist Permanent 11/11/2026 Toronto On Canada</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>John Hancock</td><td>Winter Co-op 2027 - Accounting Analyst</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>emergiTEL Inc</td><td>Financial Analyst - Intermediate Contract 11/23/2026 Edmonton Alberta Canada</td><td>Edmonton +1</td><td>2026-12-08</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Palliative Care Nurse</td><td>Portage La Prairie</td><td>2026-12-08</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Operating Room</td><td>Winnipeg</td><td>2026-12-08</td></tr>
+<tr><td>Construction Benefits</td><td>Instrumentation Technician Journeyperson - Cnrl Horizon Mt</td><td>Fort McMurray</td><td>2026-12-08</td></tr>
+<tr><td>Cenovus Energy</td><td>Instrumentation Technician Journeyperson - Cenovus Lloydminster Upgrader</td><td>Lloydminster</td><td>2026-12-08</td></tr>
+<tr><td>LKQ Corporation</td><td>Démonteur Moteur</td><td>Canada</td><td>2026-12-08</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate (canada)</td><td>Anjou +1</td><td>2026-12-08</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Temporary Sales Associate</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Future Opportunities In Northwest Calgary</td><td>Canmore</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Future Opportunities In Southeast Calgary</td><td>Calgary</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Future Opportunities Southwest Calgary</td><td>Calgary</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Mtl, Guy</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Marcel Laurin (18.75h/week)</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Terrebonne Nord (part-time, 15h/week)</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate - Inviting Applicants Who Identify As First Nation (status And Non-status) Inuit, And Métis For Future Opportunities In Downtown Toronto Area</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>TD Bank Group</td><td>Customer Experience Associate- Mandarin Language Skills Considered An Asset</td><td>Vancouver</td><td>2026-12-08</td></tr>
+<tr><td>Sunbelt Rentals, Inc.</td><td>Yard Associate</td><td>Calgary Ab T</td><td>2026-12-08</td></tr>
+<tr><td>NCS International Co.</td><td>Warehouse Associate</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Cardinal Health</td><td>Warehouse Associate</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Giant Tiger</td><td>Hardgoods Associate (part-time)</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Dairy Frozen Associate</td><td>Edmonton</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Meat Associate</td><td>Edmonton</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Viande</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Overnight Remodel Associate</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Day Remodel Associate</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Day Remodel Associate **temporary Till July 31st, 2027**</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Amico Affiliates</td><td>Project Administrator</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>B2Gold</td><td>Flight Coordinator</td><td>Nunavut</td><td>2026-12-08</td></tr>
+<tr><td>University Health Network</td><td>Administrative Assistant Ii, Medical, General Surgery-</td><td>Toronto</td><td>2026-12-08</td></tr>
+<tr><td>Province of Nova Scotia</td><td>Administrative Assistant (secretary 2)</td><td>Halifax</td><td>2026-12-08</td></tr>
+<tr><td>Energir</td><td>Commis, Programme Efficacité Énergétique</td><td>Montreal</td><td>2026-12-08</td></tr>
+<tr><td>Aviva</td><td>Assistant(e) Bilingue À La Souscription</td><td>Montreal</td><td>2026-12-08</td></tr>
 </table>
