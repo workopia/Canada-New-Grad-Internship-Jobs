@@ -1,7 +1,55 @@
 {
- "asOf": "2026-12-11",
- "count": 795,
+ "asOf": "2026-12-12",
+ "count": 796,
  "jobs": {
+  "f3965b17c816fcdd3613f7c2cc772513": {
+   "id": "f3965b17c816fcdd3613f7c2cc772513",
+   "company": "Kemper",
+   "role": "Law Clerk Intern - Spring 2027",
+   "location": "Fresno"
+  },
+  "53615684818f2aa189b7ff0123d73844": {
+   "id": "53615684818f2aa189b7ff0123d73844",
+   "company": "Lactalis Group",
+   "role": "Quality &amp; Food Safety Intern - Summer 2027 (8 Months)",
+   "location": "Canada"
+  },
+  "3759391810418b1c1db41c305507a2c4": {
+   "id": "3759391810418b1c1db41c305507a2c4",
+   "company": "Lactalis Group",
+   "role": "Enterprise Strategy Projects Intern - Summer 2027 (4 Or 8 Months)",
+   "location": "Canada"
+  },
+  "445ae67fc9ef732e3493157e9fe45721": {
+   "id": "445ae67fc9ef732e3493157e9fe45721",
+   "company": "Lactalis Group",
+   "role": "Process Optimization Intern - Summer 2027 (8 Months)",
+   "location": "Canada"
+  },
+  "f67913ba00fce604b70572963b191738": {
+   "id": "f67913ba00fce604b70572963b191738",
+   "company": "Proofpoint",
+   "role": "Ai Integration Intern",
+   "location": "Toronto"
+  },
+  "c2bf6576f4a1b1af5c19a850eb465c16": {
+   "id": "c2bf6576f4a1b1af5c19a850eb465c16",
+   "company": "Overwaitea Food Group Ltd Partnership",
+   "role": "Pharmacy Intern",
+   "location": "Vancouver"
+  },
+  "fd60560ccb1bfcdf8d051dbad076b413": {
+   "id": "fd60560ccb1bfcdf8d051dbad076b413",
+   "company": "nLight",
+   "role": "Advanced Technology Intern",
+   "location": "Vancouver"
+  },
+  "1185b8866e12a8056292cbdaad064101": {
+   "id": "1185b8866e12a8056292cbdaad064101",
+   "company": "TD Ameritrade",
+   "role": "Td Asset Management Business Management Intern / Co-op (winter 2027)",
+   "location": "Toronto"
+  },
   "7d7a090cd03908acadb26f0a4425955b": {
    "id": "7d7a090cd03908acadb26f0a4425955b",
    "company": "ICF International",
@@ -47,6 +95,18 @@
   "a5fd46602d021e2faab3b6ab8345dac9": {
    "id": "a5fd46602d021e2faab3b6ab8345dac9",
    "company": "Willis Towers Watson",
+   "role": "Early Careers: Intern, Actuarial Consulting, Retirement (summer Or Fall 2027) – Montreal",
+   "location": "Montreal"
+  },
+  "9d4b29c6ce9c66aa5a7667dceeae2b2c": {
+   "id": "9d4b29c6ce9c66aa5a7667dceeae2b2c",
+   "company": "WTW",
+   "role": "Early Careers: Intern, Actuarial Consulting, Retirement (winter, Summer Or Fall 2028) – Montreal",
+   "location": "Montreal"
+  },
+  "415c63ee8cc41e30d50441820c556a39": {
+   "id": "415c63ee8cc41e30d50441820c556a39",
+   "company": "WTW",
    "role": "Early Careers: Intern, Actuarial Consulting, Retirement (summer Or Fall 2027) – Montreal",
    "location": "Montreal"
   },
@@ -421,66 +481,6 @@
    "company": "Wayve",
    "role": "Intern, Spatial Ai",
    "location": "Vancouver"
-  },
-  "e610cc7dd7ce2f0f277262d05914241d": {
-   "id": "e610cc7dd7ce2f0f277262d05914241d",
-   "company": "Robinhood Markets Inc",
-   "role": "Internal Audit Intern (summer 2027)",
-   "location": "Chicago +1"
-  },
-  "042dcf7dd6ac1bd23454cfbc04fb7c28": {
-   "id": "042dcf7dd6ac1bd23454cfbc04fb7c28",
-   "company": "Bee Sweet Citrus, Inc.",
-   "role": "Farm Management Intern (26-27 Season)",
-   "location": "Visalia +1"
-  },
-  "9d044e779966dac763f3753d77a44a59": {
-   "id": "9d044e779966dac763f3753d77a44a59",
-   "company": "Gannett Fleming",
-   "role": "Intern - Substation Engineering",
-   "location": "Toronto"
-  },
-  "fa0ca869ae68d6ace2a86a009632b64b": {
-   "id": "fa0ca869ae68d6ace2a86a009632b64b",
-   "company": "Sandoz",
-   "role": "Stagiaire, Personnes & Organisation / Intern, People & Organization",
-   "location": "Quebec Saint Hubert"
-  },
-  "0ea238d2157c690d2be1947dd03b45f5": {
-   "id": "0ea238d2157c690d2be1947dd03b45f5",
-   "company": "Kenvue (Rogaine brand)",
-   "role": "Hcp Intern (8-month Contract)",
-   "location": "Toronto"
-  },
-  "6647610754b3f62279627d7862325e64": {
-   "id": "6647610754b3f62279627d7862325e64",
-   "company": "CAE",
-   "role": "C-it-175 It Technologist Intern",
-   "location": "Montreal"
-  },
-  "6521f7c526f475861fd77d9051199ba7": {
-   "id": "6521f7c526f475861fd77d9051199ba7",
-   "company": "AbbVie",
-   "role": "2027 Bio Cmc (chemistry, Manufacturing, And Control) Drug Substance Intern",
-   "location": "South San Francisco"
-  },
-  "bef583a12f4d2b328898395f8be5d4d9": {
-   "id": "bef583a12f4d2b328898395f8be5d4d9",
-   "company": "Formic Technologies Inc",
-   "role": "Internship",
-   "location": "San Francisco +1"
-  },
-  "2345b0f112b79091973acf09905f998d": {
-   "id": "2345b0f112b79091973acf09905f998d",
-   "company": "BMW Group",
-   "role": "Programs &amp; Market Insight Intern",
-   "location": "Canada"
-  },
-  "ac3c8edd893167aed529515cb9e4b2c1": {
-   "id": "ac3c8edd893167aed529515cb9e4b2c1",
-   "company": "Publicis Sapient",
-   "role": "Intern (4-month Internship)",
-   "location": "Queen Street East"
   },
   "34f02a454f9315b69d70e61ddb4a99e5": {
    "id": "34f02a454f9315b69d70e61ddb4a99e5",
@@ -926,6 +926,18 @@
    "role": "Software Development Engineer, Early Career - 2026",
    "location": "Vancouver"
   },
+  "f6df16eae57a234700385d19301f192f": {
+   "id": "f6df16eae57a234700385d19301f192f",
+   "company": "CACI International",
+   "role": "Cyber Monitoring Analyst",
+   "location": "Beale AFB"
+  },
+  "8396aa5893fa7a11d2f90f88df946518": {
+   "id": "8396aa5893fa7a11d2f90f88df946518",
+   "company": "SpaceX",
+   "role": "Software Engineer, C++ - Top Secret Clearance",
+   "location": "Hawthorne"
+  },
   "9858fbc8ad69e80683e3f31ffd081e84": {
    "id": "9858fbc8ad69e80683e3f31ffd081e84",
    "company": "S&P Capital IQ Pro",
@@ -955,6 +967,18 @@
    "company": "Compass Group USA",
    "role": "Guest Services Specialist",
    "location": "Ca"
+  },
+  "536c4ed72d8068761f0235d1c9656e8c": {
+   "id": "536c4ed72d8068761f0235d1c9656e8c",
+   "company": "Amazon",
+   "role": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+   "location": "Toronto"
+  },
+  "ccddc2f9b474df524cc219aaf3c49f8f": {
+   "id": "ccddc2f9b474df524cc219aaf3c49f8f",
+   "company": "Amazon",
+   "role": "Software Development Engineer, Webflow",
+   "location": "Vancouver"
   },
   "a6b95b058271db60cad5b304da010b7a": {
    "id": "a6b95b058271db60cad5b304da010b7a",
@@ -1226,6 +1250,12 @@
    "role": "Software Development Engineer, Customer Service Technologies",
    "location": "Vancouver"
   },
+  "c0b53c93b270818f1493c1aa6ecec68f": {
+   "id": "c0b53c93b270818f1493c1aa6ecec68f",
+   "company": "Bombardier Recreational Products",
+   "role": "Technical Support, Production Systems",
+   "location": "Valcourt +1"
+  },
   "19e74144f24e6db50aa73e47abafe00e": {
    "id": "19e74144f24e6db50aa73e47abafe00e",
    "company": "The Bank of Nova Scotia",
@@ -1376,36 +1406,6 @@
    "role": "Software Development Engineer II, AMC Audiences",
    "location": "Toronto"
   },
-  "d1d773477915a92b4e34075df9174581": {
-   "id": "d1d773477915a92b4e34075df9174581",
-   "company": "Ao Ds",
-   "role": "Work From Home - Policy Services Specialist",
-   "location": "Greater Sudbury +1"
-  },
-  "8604e134d28e8ce2e70f21e95e740743": {
-   "id": "8604e134d28e8ce2e70f21e95e740743",
-   "company": "Alpine Aerotech",
-   "role": "Information Systems Technician",
-   "location": "West Kelowna"
-  },
-  "8b87606e068139ca4f339aa9ad6d7aa0": {
-   "id": "8b87606e068139ca4f339aa9ad6d7aa0",
-   "company": "Extendicare",
-   "role": "Registered Practical Nurser Rai Coder - Full Time (ft) - Countryside",
-   "location": "Axm"
-  },
-  "359c7b1283789a34f302ff5b8be7a3d8": {
-   "id": "359c7b1283789a34f302ff5b8be7a3d8",
-   "company": "UBC",
-   "role": "Payroll Operations Support Specialist",
-   "location": "Vancouver +1"
-  },
-  "a526f84085ca970c1a1abe4ee14cf9e7": {
-   "id": "a526f84085ca970c1a1abe4ee14cf9e7",
-   "company": "MongoDB",
-   "role": "Software Engineer 3",
-   "location": "Ontario"
-  },
   "4cef5833963e4734e6572b120083b0ec": {
    "id": "4cef5833963e4734e6572b120083b0ec",
    "company": "TD Ameritrade",
@@ -1550,11 +1550,11 @@
    "role": "Intern, Data Scientist - Winter 2027",
    "location": "Toronto"
   },
-  "faa2409644dfdc3aa55d56c3eec93dcd": {
-   "id": "faa2409644dfdc3aa55d56c3eec93dcd",
-   "company": "CGI",
-   "role": "Winter 2026 Co-op: Data Analyst (8 Months)",
-   "location": "Montreal"
+  "8e1c1de23b640016ca1177d4608ef31c": {
+   "id": "8e1c1de23b640016ca1177d4608ef31c",
+   "company": "Roku",
+   "role": "Ai Software Engineer, Early Careers",
+   "location": "San Jose"
   },
   "362c3cec1800ab681b9529f1a45ce3d9": {
    "id": "362c3cec1800ab681b9529f1a45ce3d9",
@@ -1566,6 +1566,24 @@
    "id": "193d15405e5142535d11eca7f0c70c19",
    "company": "EPAM",
    "role": "Graduate AI Developer",
+   "location": "Toronto"
+  },
+  "dbd03e65e053f17793a0d949b41dee10": {
+   "id": "dbd03e65e053f17793a0d949b41dee10",
+   "company": "First American (FCT)",
+   "role": "Data Analyst, Model Performance And Reporting",
+   "location": "Ontario"
+  },
+  "4bbdd1336cec290442962c04a17c3d5f": {
+   "id": "4bbdd1336cec290442962c04a17c3d5f",
+   "company": "Desjardins General Insurance",
+   "role": "Ai Developer",
+   "location": "Montreal"
+  },
+  "a933b825cc172b8684bde11c82bd81bf": {
+   "id": "a933b825cc172b8684bde11c82bd81bf",
+   "company": "Loblaw Companies Ltd",
+   "role": "Analyst, Master Data",
    "location": "Toronto"
   },
   "310cb68710c40bb2a9902314088a919c": {
@@ -2030,23 +2048,11 @@
    "role": "Data Reporting Specialist",
    "location": "Westlake Village"
   },
-  "0822c2d4fc63295e16778b4cbd1a5998": {
-   "id": "0822c2d4fc63295e16778b4cbd1a5998",
-   "company": "R.R. Donnelley & Sons",
-   "role": "Data Reporting Specialist",
-   "location": "Westlake Village"
-  },
-  "2da0a1616a7afbfa6cada5518b3609da": {
-   "id": "2da0a1616a7afbfa6cada5518b3609da",
-   "company": "Jobgether",
-   "role": "Technical Co-founder, Ai Agents",
-   "location": "Canada"
-  },
-  "5d85f6230e7e652b043b5b50ace7a6d1": {
-   "id": "5d85f6230e7e652b043b5b50ace7a6d1",
-   "company": "Amazon",
-   "role": "Business Intelligence Engineer, ASP Ops - WWSO Sales & Biz Ops",
-   "location": "Toronto"
+  "459be15599d4a30c79a15680dc6bd7f0": {
+   "id": "459be15599d4a30c79a15680dc6bd7f0",
+   "company": "TD Ameritrade",
+   "role": "Actuarial Intern / Co-op",
+   "location": "Montreal"
   },
   "7c491945f9878fce22fff9a3180cd03d": {
    "id": "7c491945f9878fce22fff9a3180cd03d",
@@ -2371,6 +2377,24 @@
    "company": "Amazon Commercial Services Pty Ltd - F47",
    "role": "Amazon Finance Rotational Program (AFRP) - Operations Finance, Early Career - 2027",
    "location": "Toronto"
+  },
+  "f0ea56e3aa2b4c7966ba26bfda4d1a9f": {
+   "id": "f0ea56e3aa2b4c7966ba26bfda4d1a9f",
+   "company": "The Bank of Nova Scotia",
+   "role": "Business Analyst Process Excellence",
+   "location": "Toronto"
+  },
+  "7fb51a9b6bd5e0db62bc581fc9ce2896": {
+   "id": "7fb51a9b6bd5e0db62bc581fc9ce2896",
+   "company": "Brex",
+   "role": "Commissions Analyst",
+   "location": "Vancouver +1"
+  },
+  "00e5c21339cd8729c4a7bf89dbb6e04e": {
+   "id": "00e5c21339cd8729c4a7bf89dbb6e04e",
+   "company": "The Aerospace Corporation",
+   "role": "Counterspace Operations Analyst",
+   "location": "Colorado Springs +1"
   },
   "19afedf43e275746d2957959bbcdaadb": {
    "id": "19afedf43e275746d2957959bbcdaadb",
@@ -2834,22 +2858,280 @@
    "role": "Risk Analyst (5849)",
    "location": "Toronto"
   },
-  "cc2fd0b283f9641d698215b1d37deff3": {
-   "id": "cc2fd0b283f9641d698215b1d37deff3",
-   "company": "Financial Services Regulatory Authority of Ontario",
-   "role": "Financial Analyst",
+  "835dc5400310b7e8848d3a80ffa54b43": {
+   "id": "835dc5400310b7e8848d3a80ffa54b43",
+   "company": "Sienna Senior Living",
+   "role": "Registered Nurse / Permanent Unscheduled Part Time",
+   "location": "Elmira"
+  },
+  "8e9ae97adcd5c658af9f8414626e4793": {
+   "id": "8e9ae97adcd5c658af9f8414626e4793",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "General Duty Nurse (n2) - Medicine - Respiratory/general Neurology",
+   "location": "Winnipeg"
+  },
+  "f35d31a887803b4b71d5d258a71c2f7b": {
+   "id": "f35d31a887803b4b71d5d258a71c2f7b",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse 2 - Hc Ds Nursing Inkster",
+   "location": "Winnipeg"
+  },
+  "cb87c6898859df11d87c2914501a494c": {
+   "id": "cb87c6898859df11d87c2914501a494c",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "General Duty Nurse (n2) - Medicine - High Observation Unit",
+   "location": "Winnipeg"
+  },
+  "0d7e1b7aafb87101db3cc05f2178e6df": {
+   "id": "0d7e1b7aafb87101db3cc05f2178e6df",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse Ii",
+   "location": "Virden"
+  },
+  "2e3ca292f54bdb3cd7f09aeed5e7dcd3": {
+   "id": "2e3ca292f54bdb3cd7f09aeed5e7dcd3",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse 2",
+   "location": "Winnipeg"
+  },
+  "1d5596f5cf2779d2c91a6cc33a8183c7": {
+   "id": "1d5596f5cf2779d2c91a6cc33a8183c7",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Undergraduate Nursing Employee (une) - N2 East",
+   "location": "Winnipeg"
+  },
+  "086510a81f3436310aeee665f5b8cde0": {
+   "id": "086510a81f3436310aeee665f5b8cde0",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse 2 - Geriatric Assessment & Rehab",
+   "location": "Winnipeg"
+  },
+  "3433c5e0cd3f63cb2cf6c02f4fed6e2f": {
+   "id": "3433c5e0cd3f63cb2cf6c02f4fed6e2f",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Adult Day Program Worker, Beausejour Adult Day",
+   "location": "Beausejour"
+  },
+  "082160d4d73ef1fb393e5f2559775765": {
+   "id": "082160d4d73ef1fb393e5f2559775765",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Uncertified Health Care Aide, Ashern Ltc",
+   "location": "Ashern"
+  },
+  "dce26d78852c81064478305459dfbc5c": {
+   "id": "dce26d78852c81064478305459dfbc5c",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse 2 - Respiratory Chronic Care",
+   "location": "Winnipeg"
+  },
+  "7bc189d6f09aad9eaf70f21ac6263db9": {
+   "id": "7bc189d6f09aad9eaf70f21ac6263db9",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Health Care Aide, Beausejour Ltc",
+   "location": "Beausejour"
+  },
+  "ae0f62cdb1223b681416fef6f4fc4b5b": {
+   "id": "ae0f62cdb1223b681416fef6f4fc4b5b",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Home Care Attendant, Beausejour Home Care",
+   "location": "Beausejour"
+  },
+  "5a3bc1060a1caa644af41673431f02ab": {
+   "id": "5a3bc1060a1caa644af41673431f02ab",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Health Care Aide 0.5 D/e Term Gimli 1",
+   "location": "Gimli"
+  },
+  "62fea9fd5512ca5cf6126a2060cebea3": {
+   "id": "62fea9fd5512ca5cf6126a2060cebea3",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Health Care Aide 0.7 D/n Term Gimli",
+   "location": "Gimli"
+  },
+  "cd6c1e33ea42fb9a0cfd8992d528efbd": {
+   "id": "cd6c1e33ea42fb9a0cfd8992d528efbd",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nursing Assistant - Repost",
+   "location": "Winnipeg"
+  },
+  "55e32309c4b5d8a9775fc8c6b3e91232": {
+   "id": "55e32309c4b5d8a9775fc8c6b3e91232",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse/infirmier.ère Autorisé.e",
+   "location": "Notre Dame De Lourdes"
+  },
+  "cb0fa20386a565e8718935c5e5d52702": {
+   "id": "cb0fa20386a565e8718935c5e5d52702",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (n2) - Urgent Care - Vgh - Repost",
+   "location": "Winnipeg"
+  },
+  "5c9b7433fe011fcd62b1a480abca8d10": {
+   "id": "5c9b7433fe011fcd62b1a480abca8d10",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (n2) - Emergency (bilingual)",
+   "location": "Winnipeg"
+  },
+  "10f02849d1b4e2a17a5a928f043dc5ae": {
+   "id": "10f02849d1b4e2a17a5a928f043dc5ae",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (n2) - Emergency",
+   "location": "Winnipeg"
+  },
+  "efee41d48cb194f35094d61db2825e42": {
+   "id": "efee41d48cb194f35094d61db2825e42",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (rn) 201",
+   "location": "Winnipeg"
+  },
+  "81ef23de04557456c6fdeb175d7c6d1f": {
+   "id": "81ef23de04557456c6fdeb175d7c6d1f",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (n2) - Cardiology Input Unit -5a/6a/pru - Repost",
+   "location": "Winnipeg"
+  },
+  "ed74611ba47cc085831887c4c06940eb": {
+   "id": "ed74611ba47cc085831887c4c06940eb",
+   "company": "Amica Senior Lifestyles",
+   "role": "Medication Care Partner",
+   "location": "バンクーバー +1"
+  },
+  "b93fc2a98ae77c303fc0a851d1a3966c": {
+   "id": "b93fc2a98ae77c303fc0a851d1a3966c",
+   "company": "Sienna Senior Living",
+   "role": "Lpn / Temporary, Part-time, Evenings",
+   "location": "Fort Saskatchewan +2"
+  },
+  "0d152c7883c9931b15a2c5558fcb435d": {
+   "id": "0d152c7883c9931b15a2c5558fcb435d",
+   "company": "CHEO",
+   "role": "Registered Practical Nurse, Ambulatory Care, Neurology/neurosurgery – Permanent Part-time (0.5)",
+   "location": "Ottawa +1"
+  },
+  "9e5f31ac9af4af3fb1bb359d9c9cc889": {
+   "id": "9e5f31ac9af4af3fb1bb359d9c9cc889",
+   "company": "Sienna Senior Living",
+   "role": "Personal Support Worker / Permanent Part Time Days/ 2 Shifts",
+   "location": "Elmira"
+  },
+  "dd80595138bb81e945bfb6df5b9f11e4": {
+   "id": "dd80595138bb81e945bfb6df5b9f11e4",
+   "company": "The Salvation Army Canada and Bermuda",
+   "role": "Health Care Worker",
+   "location": "Sk"
+  },
+  "3bdb40879c10ce8441135f6787e28a38": {
+   "id": "3bdb40879c10ce8441135f6787e28a38",
+   "company": "MedAire",
+   "role": "Occupational Health Nurse",
+   "location": "Lloydminster"
+  },
+  "03f1b3d3462cbf9f149f7b636e43ccd2": {
+   "id": "03f1b3d3462cbf9f149f7b636e43ccd2",
+   "company": "ParaMed",
+   "role": "Personal Support Worker",
    "location": "Toronto"
   },
-  "d76b965cefd4cfeeac7ff6ef74650e41": {
-   "id": "d76b965cefd4cfeeac7ff6ef74650e41",
-   "company": "Vanguard",
-   "role": "Investment Product Analyst, Cross-category",
+  "881c01209b917d02b78194ab075d8092": {
+   "id": "881c01209b917d02b78194ab075d8092",
+   "company": "Extendicare West Oak Village",
+   "role": "Registered Nurse Causal Elginwood Tlc",
+   "location": "Elginwood"
+  },
+  "94339399d2de89ab830e90084f6eee57": {
+   "id": "94339399d2de89ab830e90084f6eee57",
+   "company": "MBK Senior Living",
+   "role": "Caregiver - Memory Care (pt)",
+   "location": "CA"
+  },
+  "456d423cc775fe0192c8c40c4b2c0b16": {
+   "id": "456d423cc775fe0192c8c40c4b2c0b16",
+   "company": "MBK Senior Living",
+   "role": "Caregiver - Memory Care Ft",
+   "location": "CA"
+  },
+  "e0cebedb22a850107a0b6d262c47d186": {
+   "id": "e0cebedb22a850107a0b6d262c47d186",
+   "company": "techaroundworld Canada",
+   "role": "Registered Practical Nurse (rpn) Overnight (11pm - 7am / 30 Hours Biweekly)",
+   "location": "Sharon Corners"
+  },
+  "598ac9ca69dc45b86b9e8ddbd1968571": {
+   "id": "598ac9ca69dc45b86b9e8ddbd1968571",
+   "company": "Walmart Inc",
+   "role": "(can) Pharmacy Assistant",
+   "location": "New Glasgow"
+  },
+  "cde1c2d33c0ea9408a5cddb76cf2ba0f": {
+   "id": "cde1c2d33c0ea9408a5cddb76cf2ba0f",
+   "company": "Walmart Inc",
+   "role": "Pharmacy Assistant",
    "location": "Toronto"
   },
-  "fa48c5410fa256de8856ef5cb71b7ce1": {
-   "id": "fa48c5410fa256de8856ef5cb71b7ce1",
-   "company": "Airmiles",
-   "role": "Enterprise Regulatory Officer",
+  "26cf28a3133d2f49914a2a8b62b09cc4": {
+   "id": "26cf28a3133d2f49914a2a8b62b09cc4",
+   "company": "Royal Ottawa Health Care Group",
+   "role": "Registered Nurse (tft 1.0 Fte)",
+   "location": "Ottawa"
+  },
+  "52fc6f5b23d57c2957bc4a3223ff187e": {
+   "id": "52fc6f5b23d57c2957bc4a3223ff187e",
+   "company": "Royal Ottawa Health Care Group",
+   "role": "Registered Nurse (rpt 0.4 Fte)",
+   "location": "Ottawa"
+  },
+  "741d5e31044cf57b5f46da7c47178096": {
+   "id": "741d5e31044cf57b5f46da7c47178096",
+   "company": "UBC",
+   "role": "Research Assistant/ Technician 2",
+   "location": "Vancouver"
+  },
+  "c636cc6ba4fc65f405233d7cbc320f6b": {
+   "id": "c636cc6ba4fc65f405233d7cbc320f6b",
+   "company": "Southlake Regional Health Centre",
+   "role": "Registered Nurse - Diabetes Education Centre (dec)",
+   "location": "Toronto"
+  },
+  "463361ff34bfd24b5e5e5051a4f6f9d9": {
+   "id": "463361ff34bfd24b5e5e5051a4f6f9d9",
+   "company": "Southlake Regional Health Centre",
+   "role": "Registered Nurse - Nicu",
+   "location": "Toronto"
+  },
+  "92d94133f7083faaaaa563d8af6f752c": {
+   "id": "92d94133f7083faaaaa563d8af6f752c",
+   "company": "Southlake Regional Health Centre",
+   "role": "Registered Nurse- Temporary Pt - Outpatient Cancer Clinic",
+   "location": "Toronto"
+  },
+  "42f6ae1c8d5a2c096a3e852c1e06ed62": {
+   "id": "42f6ae1c8d5a2c096a3e852c1e06ed62",
+   "company": "Southlake Regional Health Centre",
+   "role": "Registered Nurse, Outpatient Cancer Clinic - Full-time",
+   "location": "Toronto"
+  },
+  "b064082ffb6cbc12119d56242ce7646a": {
+   "id": "b064082ffb6cbc12119d56242ce7646a",
+   "company": "Trillium Health Partners",
+   "role": "Registered Nurse - (part Time) M Stroke Acute I/p",
+   "location": "Mississauga +1"
+  },
+  "46ab430b63887af06f1ef9d415a8e66f": {
+   "id": "46ab430b63887af06f1ef9d415a8e66f",
+   "company": "CAMH",
+   "role": "Registered Nurse- Fatu",
+   "location": "Toronto"
+  },
+  "83e7a73f0ac897ab6655f448a3509bf0": {
+   "id": "83e7a73f0ac897ab6655f448a3509bf0",
+   "company": "CAMH",
+   "role": "Registered Nurse - Crisis & Critical Care Unit 4",
+   "location": "Toronto"
+  },
+  "3854b41296c1e5ef7d5180d6a46ebcb4": {
+   "id": "3854b41296c1e5ef7d5180d6a46ebcb4",
+   "company": "CAMH",
+   "role": "Registered Nurse - Women’s Secure Forensic Unit & Secure Observation And Treatment Unit",
    "location": "Toronto"
   },
   "2189b446409bdeb175421ea485802f35": {
@@ -2864,6 +3146,24 @@
    "role": "Registered Pharmacy Technician - Pharmacy Services",
    "location": "Yarmouth"
   },
+  "264cfd7026a414e04b50c61bfe8dd31f": {
+   "id": "264cfd7026a414e04b50c61bfe8dd31f",
+   "company": "Sienna Senior Living",
+   "role": "Guest Attendant",
+   "location": "Brighton +1"
+  },
+  "dbe388200e4988bf1f81b2ca3bacfe6f": {
+   "id": "dbe388200e4988bf1f81b2ca3bacfe6f",
+   "company": "Sienna Senior Living",
+   "role": "Personal Support Worker",
+   "location": "Ottawa"
+  },
+  "1a5dda2c341e6723ea4dad239f8f9a12": {
+   "id": "1a5dda2c341e6723ea4dad239f8f9a12",
+   "company": "University Health Network",
+   "role": "Registered Nurse",
+   "location": "Toronto"
+  },
   "235e1c530bc85367fc7946cc877ce627": {
    "id": "235e1c530bc85367fc7946cc877ce627",
    "company": "Sienna Senior Living",
@@ -2874,6 +3174,12 @@
    "id": "5191ea13ae420fac560dfeab5f5c5cd9",
    "company": "Sienna Senior Living",
    "role": "Registered Nurse - Permanent Part Time Nights",
+   "location": "Toronto"
+  },
+  "1577492e3099b8e9e87acd12bea80e13": {
+   "id": "1577492e3099b8e9e87acd12bea80e13",
+   "company": "William Osler Health System",
+   "role": "Registered Nurse - Paediatrics And Neonatal Intensive Care",
    "location": "Toronto"
   },
   "c3b903c67c73ce91bb880b5684c0df7e": {
@@ -2905,12 +3211,6 @@
    "company": "University Health Network",
    "role": "Personal Support Worker - Vascular/cardiovascular Surgery",
    "location": "Toronto +1"
-  },
-  "7697d9bffc28b86596485f8dda2e5f62": {
-   "id": "7697d9bffc28b86596485f8dda2e5f62",
-   "company": "University Health Network",
-   "role": "Registered Nurse",
-   "location": "Toronto"
   },
   "c131810e62ba30ae4d014d86055a3383": {
    "id": "c131810e62ba30ae4d014d86055a3383",
@@ -2972,6 +3272,18 @@
    "role": "Pharmacy Assistant (pharmacy)",
    "location": "Sudbury"
   },
+  "e522be640cb09f719ac89cb5db2a1dfd": {
+   "id": "e522be640cb09f719ac89cb5db2a1dfd",
+   "company": "North Bay Regional Health Centre",
+   "role": "Registered Nurse - adult Mental Health Urgent Care Clinic",
+   "location": "Toronto +1"
+  },
+  "009c9054c9b7818919a81f3987a3471d": {
+   "id": "009c9054c9b7818919a81f3987a3471d",
+   "company": "Hospice of North Alabama",
+   "role": "Pharmacy Technician",
+   "location": "Cypress"
+  },
   "a6b6fa4c569841495f3f72ee0767efec": {
    "id": "a6b6fa4c569841495f3f72ee0767efec",
    "company": "MBK Senior Living",
@@ -3026,311 +3338,53 @@
    "role": "Relief Pharmacist Bc Wide",
    "location": "Vancouver"
   },
-  "bfa3b929249a3f0db20cb011dd4b4fe5": {
-   "id": "bfa3b929249a3f0db20cb011dd4b4fe5",
-   "company": "Walmart Inc",
-   "role": "(can) Pharmacy Assistant",
-   "location": "Fort Frances"
+  "a76ff08f9ef9e83001448f53c1aec0aa": {
+   "id": "a76ff08f9ef9e83001448f53c1aec0aa",
+   "company": "JLL",
+   "role": "Maintenance Technician",
+   "location": "Oceanside"
   },
-  "accb8b592ef6d2905952c574ac3d467f": {
-   "id": "accb8b592ef6d2905952c574ac3d467f",
-   "company": "Walmart Inc",
-   "role": "Staff Pharmacist",
-   "location": "Nb Grand Falls"
+  "97e3de5ac2cfbadaa7e51164f572f5ad": {
+   "id": "97e3de5ac2cfbadaa7e51164f572f5ad",
+   "company": "Moneris",
+   "role": "Field Service Technician Iii",
+   "location": "Montreal"
   },
-  "45f957af0997633400e094deabcdeabd": {
-   "id": "45f957af0997633400e094deabcdeabd",
-   "company": "Walmart Inc",
-   "role": "Relief Pharmacist",
-   "location": "Truro"
-  },
-  "4adc1fe5bc2d87e2cad4f4c60b620e2c": {
-   "id": "4adc1fe5bc2d87e2cad4f4c60b620e2c",
-   "company": "Walmartdataventures",
-   "role": "(can) Regulated Pharmacy Technician",
-   "location": "Port Hawkesbury"
-  },
-  "b91853c272331c51d10128405f345a9a": {
-   "id": "b91853c272331c51d10128405f345a9a",
-   "company": "Walmart Inc",
-   "role": "Pharmacy Assistant",
-   "location": "Ab Cochrane"
-  },
-  "8acb16587faf020df8d892f6e5bc2ae4": {
-   "id": "8acb16587faf020df8d892f6e5bc2ae4",
-   "company": "Walmart Inc",
-   "role": "Can) Regulated Pharmacy Technician",
+  "b5bfa1e77b8f52cd5b973bc44c987d9d": {
+   "id": "b5bfa1e77b8f52cd5b973bc44c987d9d",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Service Technician I",
    "location": "Toronto"
   },
-  "4d40d2639c7c249fbeab0c9b816016d5": {
-   "id": "4d40d2639c7c249fbeab0c9b816016d5",
-   "company": "120",
-   "role": "Registered Pharmacy Technician",
-   "location": "Namao +1"
-  },
-  "780c69fa0f89031e4697a37a9fc32295": {
-   "id": "780c69fa0f89031e4697a37a9fc32295",
-   "company": "UBC",
-   "role": "Research Assistant/ Technician 1",
-   "location": "Vancouver"
-  },
-  "c31f175e196e7489ec3a722c57c6585c": {
-   "id": "c31f175e196e7489ec3a722c57c6585c",
-   "company": "Southlake Regional Health Centre",
-   "role": "Registered Nurse - Paeds",
+  "f4f4f1a4a34c846ac01e9def177777b5": {
+   "id": "f4f4f1a4a34c846ac01e9def177777b5",
+   "company": "Trumpf",
+   "role": "Field Service Technician",
    "location": "Toronto"
   },
-  "0f3c0a2e56475ad69b6d6321e9cab4d5": {
-   "id": "0f3c0a2e56475ad69b6d6321e9cab4d5",
-   "company": "Trillium Health Partners",
-   "role": "Registered Nurse -(temporary Full-time) Mh 2c Cardiology",
-   "location": "Mississauga +1"
+  "b39cbe388dae1d9c0fb5085615a7816a": {
+   "id": "b39cbe388dae1d9c0fb5085615a7816a",
+   "company": "Walmart Inc",
+   "role": "Electronics Associate",
+   "location": "Campbell River"
   },
-  "595b48a07474b54a9efe223ffa2d148a": {
-   "id": "595b48a07474b54a9efe223ffa2d148a",
-   "company": "Trillium Health Partners",
-   "role": "Registered Nurse / Part Time / Cvh / 2b Medical",
-   "location": "Credit Valley Hospital"
-  },
-  "9cec335b4d669bdf5647a4b0c908dc70": {
-   "id": "9cec335b4d669bdf5647a4b0c908dc70",
-   "company": "Trillium Health Partners",
-   "role": "Registered Nurse / Temp Part Time / Cvh / Birthing Suite",
-   "location": "Credit Valley Hospital"
-  },
-  "40cb47625bfd726e34e4746ca28b847f": {
-   "id": "40cb47625bfd726e34e4746ca28b847f",
-   "company": "Trillium Health Partners",
-   "role": "Registered Nurse / Temporary Full Time / Cvh / Birthing Suite",
-   "location": "Credit Valley Hospital +1"
-  },
-  "f276a3329311a3c71e1bb81d522f0277": {
-   "id": "f276a3329311a3c71e1bb81d522f0277",
-   "company": "Halton Region",
-   "role": "Registered Nurse",
+  "fbc8f717ba042afdc9165db7997dd42e": {
+   "id": "fbc8f717ba042afdc9165db7997dd42e",
+   "company": "VIA Rail Canada",
+   "role": "Railway Car Technician",
    "location": "Toronto"
   },
-  "fcd395373db797388e50e0b17107eccd": {
-   "id": "fcd395373db797388e50e0b17107eccd",
-   "company": "Halton Region",
-   "role": "Ingredient Control Assistant (casual)",
-   "location": "Allendale Long Term Care Facility"
+  "86a3882facff900a4f3aed6121fb7874": {
+   "id": "86a3882facff900a4f3aed6121fb7874",
+   "company": "Triumph Group Inc",
+   "role": "Technician, Maint Facilities 4",
+   "location": "Valencia"
   },
-  "ffda346ed8fdffe2549a9ae499654b2b": {
-   "id": "ffda346ed8fdffe2549a9ae499654b2b",
-   "company": "Yeehong",
-   "role": "Personal Support Worker (part-time Mixed Shift)",
-   "location": "Scarborough Finch"
-  },
-  "75e026a3b8fc5b954dda03df0cf56f86": {
-   "id": "75e026a3b8fc5b954dda03df0cf56f86",
-   "company": "MedVet",
-   "role": "Emergency Licensed Veterinary Technician",
-   "location": "Vancouver"
-  },
-  "2d01d6f27ab6d42a432a7419ed468e5d": {
-   "id": "2d01d6f27ab6d42a432a7419ed468e5d",
-   "company": "Sienna Senior Living",
-   "role": "Recreation Aide / Casual / Days, Evenings And Weekends",
-   "location": "Medicine Hat"
-  },
-  "5fb7c70366d22b33af3bb01415cfbd79": {
-   "id": "5fb7c70366d22b33af3bb01415cfbd79",
-   "company": "William Osler Health System",
-   "role": "Registered Nurse - Acute Care For Elderly",
+  "85b9512c85fda5eb17b17a9483010518": {
+   "id": "85b9512c85fda5eb17b17a9483010518",
+   "company": "Lucid Motors",
+   "role": "Service Technician, Toronto",
    "location": "Toronto"
-  },
-  "28d3b813c35eeff6301338d61ff6b077": {
-   "id": "28d3b813c35eeff6301338d61ff6b077",
-   "company": "CHEO",
-   "role": "Care Facilitator (registered Nurse), Kids Come First Care Clinic - Permanent Part-time (0.4)",
-   "location": "Ottawa"
-  },
-  "e775cc2819a26f1ea6c6b910497ffa85": {
-   "id": "e775cc2819a26f1ea6c6b910497ffa85",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nurse 2 - Medicine",
-   "location": "Winnipeg"
-  },
-  "fe563a92cc0ad8a54d4261c1ea0f1539": {
-   "id": "fe563a92cc0ad8a54d4261c1ea0f1539",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nurse 2 - Resource Team",
-   "location": "Winnipeg"
-  },
-  "3b9617ccfafaaece12a2efc0bdd3b780": {
-   "id": "3b9617ccfafaaece12a2efc0bdd3b780",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - Intensive Care Med/surg - Repost",
-   "location": "Winnipeg"
-  },
-  "e1e6038155d0a893ad0a8c76df18cc14": {
-   "id": "e1e6038155d0a893ad0a8c76df18cc14",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "General Duty Nurse (n2) - Child Health - Med Transitional Care - Repost",
-   "location": "Winnipeg"
-  },
-  "8e6a8a97013115801dd3d5c794fb2af1": {
-   "id": "8e6a8a97013115801dd3d5c794fb2af1",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "General Duty Nurse (n2) - Wrs2 - Ace Geri - Rehab",
-   "location": "Winnipeg"
-  },
-  "f318246b8af713e98284181348bd3d30": {
-   "id": "f318246b8af713e98284181348bd3d30",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "General Duty Nurse (n2) - Medicine",
-   "location": "Winnipeg"
-  },
-  "39ae869ec20a8d5df6f579337386040c": {
-   "id": "39ae869ec20a8d5df6f579337386040c",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nurse 2 - Adult Medical Clinic (amc)",
-   "location": "Winnipeg"
-  },
-  "0b189b47ff3071b179aa053b823e4825": {
-   "id": "0b189b47ff3071b179aa053b823e4825",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "General Duty Nurse (n2) - Surgery-d3 Trauma/stepdown",
-   "location": "Winnipeg"
-  },
-  "8f893349f62b007d4579b0053e7e12d6": {
-   "id": "8f893349f62b007d4579b0053e7e12d6",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "General Duty Nurse (n2) - Emergency",
-   "location": "Winnipeg"
-  },
-  "f979723804dd71a12d2cd5ae7818d1db": {
-   "id": "f979723804dd71a12d2cd5ae7818d1db",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nursing Assistant",
-   "location": "Winnipeg"
-  },
-  "920c3678c7de915c9aa8d9e8e127160c": {
-   "id": "920c3678c7de915c9aa8d9e8e127160c",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nurse 2 - Surgery - N2west",
-   "location": "Winnipeg"
-  },
-  "b5ecf857d52fe7983677c778c45851ab": {
-   "id": "b5ecf857d52fe7983677c778c45851ab",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - Medicine E6",
-   "location": "Winnipeg"
-  },
-  "75617becef47d441f683510f9e3fecf4": {
-   "id": "75617becef47d441f683510f9e3fecf4",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Nurse Ii",
-   "location": "Brandon"
-  },
-  "99032255a0311320fc84bb0d861eae8d": {
-   "id": "99032255a0311320fc84bb0d861eae8d",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Clinical Resource Nurse - Charge Nurse (lpn)",
-   "location": "Brandon"
-  },
-  "a678ea9c5abc3bcc54ad3674b4d319fd": {
-   "id": "a678ea9c5abc3bcc54ad3674b4d319fd",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Uncertified Health Care Aide, Fisher Branch Ltc",
-   "location": "Fisher Branch"
-  },
-  "f4cad3a21998f5c17b97abd079e06096": {
-   "id": "f4cad3a21998f5c17b97abd079e06096",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Health Care Aide, Oak Bank Ltc",
-   "location": "Oakbank"
-  },
-  "007c93ce16102a2e3ca40a080f0baacd": {
-   "id": "007c93ce16102a2e3ca40a080f0baacd",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Home Care Attendant",
-   "location": "Grandview"
-  },
-  "b0f0fb66f17eeb4e1a3be0cda7632179": {
-   "id": "b0f0fb66f17eeb4e1a3be0cda7632179",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Supportive Housing Companion, Stony Plains Supportive Housing",
-   "location": "Beausejour"
-  },
-  "d8135ffc2895fe9541bef47861db89ca": {
-   "id": "d8135ffc2895fe9541bef47861db89ca",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Home Care Attendant, Selkirk Home Care",
-   "location": "Winnipeg"
-  },
-  "ed4e27dcee0ae439db91e3eaae7b6945": {
-   "id": "ed4e27dcee0ae439db91e3eaae7b6945",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse - Emergency",
-   "location": "Portage La Prairie"
-  },
-  "c0615e591c8256c59a11bb83b7e02d22": {
-   "id": "c0615e591c8256c59a11bb83b7e02d22",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - A7 West Surgery",
-   "location": "Winnipeg"
-  },
-  "60278ea60b3289c392816117e8e59a23": {
-   "id": "60278ea60b3289c392816117e8e59a23",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - Specialty Resource Team",
-   "location": "Winnipeg"
-  },
-  "e1230b1ceb454b9838bbc8d550e1e71e": {
-   "id": "e1230b1ceb454b9838bbc8d550e1e71e",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - Hemodialysis",
-   "location": "Winnipeg"
-  },
-  "d11ae08c73e834b13af1205b029eece1": {
-   "id": "d11ae08c73e834b13af1205b029eece1",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Health Care Aide, Beausejour Ltc",
-   "location": "Beausejour"
-  },
-  "4f266ff87d35f8ae2289319b35d6bcf6": {
-   "id": "4f266ff87d35f8ae2289319b35d6bcf6",
-   "company": "Capital District Health Authority",
-   "role": "Care Team Assistant - Acute Medical Unit",
-   "location": "Bridgewater"
-  },
-  "ff46e01b325bcee910c893d64ae9a463": {
-   "id": "ff46e01b325bcee910c893d64ae9a463",
-   "company": "Capital District Health Authority",
-   "role": "Care Team Assistant - Complex Care",
-   "location": "Yarmouth"
-  },
-  "88213b75add54346fbddbdf313d9cffd": {
-   "id": "88213b75add54346fbddbdf313d9cffd",
-   "company": "The Salvation Army Canada and Bermuda",
-   "role": "Residential Support Worker",
-   "location": "Fort McMurray +1"
-  },
-  "d7c033eaa08ec59b0e5675498d081f6f": {
-   "id": "d7c033eaa08ec59b0e5675498d081f6f",
-   "company": "North Bay Regional Health Centre",
-   "role": "Registered Practical Nurse Cardiology",
-   "location": "Wilson Site"
-  },
-  "803395cf82e4bbf10fec74215c59f634": {
-   "id": "803395cf82e4bbf10fec74215c59f634",
-   "company": "ParaMed",
-   "role": "School And Community Visiting Rpn",
-   "location": "Amherstburg"
-  },
-  "22760ddb60cf0d6f2df937681a3f920f": {
-   "id": "22760ddb60cf0d6f2df937681a3f920f",
-   "company": "ParaMed",
-   "role": "School And Community Rn",
-   "location": "Amherstburg"
-  },
-  "922a6d8ec0207ab3780482eb8128b624": {
-   "id": "922a6d8ec0207ab3780482eb8128b624",
-   "company": "ParaMed",
-   "role": "Personal Support Worker",
-   "location": "Paramed"
   },
   "d67abf8e8f197f27a5601658106f530d": {
    "id": "d67abf8e8f197f27a5601658106f530d",
@@ -3373,6 +3427,30 @@
    "company": "Agropur",
    "role": "Électromécanicien",
    "location": "Conseil"
+  },
+  "85bb4f7d70c21dec444344efbdeea9f8": {
+   "id": "85bb4f7d70c21dec444344efbdeea9f8",
+   "company": "HealthCareers SK 2",
+   "role": "Maintenance Services Worker",
+   "location": "Watrous"
+  },
+  "f4c0c25aed337a881706ced7af5a5384": {
+   "id": "f4c0c25aed337a881706ced7af5a5384",
+   "company": "Clean Harbors",
+   "role": "Vehicle Maintenance Mechanic",
+   "location": "Newark"
+  },
+  "416c42ee24b35566f32a78368d7295d8": {
+   "id": "416c42ee24b35566f32a78368d7295d8",
+   "company": "Unknown Construction 1",
+   "role": "Maintenance Repairworker I",
+   "location": "Bathurst"
+  },
+  "853a0a6528bc0b4330fcf089d444081c": {
+   "id": "853a0a6528bc0b4330fcf089d444081c",
+   "company": "Government of New Brunswick",
+   "role": "Maintenance Repairworker I",
+   "location": "Bathurst"
   },
   "afb4d13265cbafecb76c4c06d33f4ed9": {
    "id": "afb4d13265cbafecb76c4c06d33f4ed9",
@@ -3421,12 +3499,6 @@
    "company": "Sun Communities, Inc.",
    "role": "Maintenance Technician",
    "location": "Riverside"
-  },
-  "90784e600b9761a9368962af90b33483": {
-   "id": "90784e600b9761a9368962af90b33483",
-   "company": "VANDERLANDE INDUSTRIES",
-   "role": "Service Technician I",
-   "location": "Toronto"
   },
   "773d9d10ed4c68a22077831a7716fb0c": {
    "id": "773d9d10ed4c68a22077831a7716fb0c",
@@ -3746,71 +3818,239 @@
    "role": "Maintenance",
    "location": "Toronto"
   },
-  "a0f3d79b3716bcc0a81cd4e1425b0f0d": {
-   "id": "a0f3d79b3716bcc0a81cd4e1425b0f0d",
-   "company": "Newell Brands",
-   "role": "Maintenance Technician Iii - Victorville, Ca",
-   "location": "Victorville"
+  "81cd94f0e659829dab6bc984e2ce81cd": {
+   "id": "81cd94f0e659829dab6bc984e2ce81cd",
+   "company": "Scotiabank",
+   "role": "Customer Experience Associate - Whistler Bc (26.25hrs/week)",
+   "location": "Whistler"
   },
-  "c27b3938b67a895001d49719a7e88e41": {
-   "id": "c27b3938b67a895001d49719a7e88e41",
-   "company": "Simulator",
-   "role": "Inspecteur-technicien Electronique",
-   "location": "Montreal"
+  "075ba03bfc5d7932e00d1710a6d02bc9": {
+   "id": "075ba03bfc5d7932e00d1710a6d02bc9",
+   "company": "Scotiabank",
+   "role": "Customer Experience Associate - Baie Verte, Nfld (15 Hours Per Week)",
+   "location": "Baie Verte"
   },
-  "6571b26999a97e90c895f8e0b432d44b": {
-   "id": "6571b26999a97e90c895f8e0b432d44b",
-   "company": "Sienna Senior Living",
-   "role": "Maintenance Assistant",
-   "location": "Ottawa"
+  "0a3933ec7cf6a063cbac7cd528540dcb": {
+   "id": "0a3933ec7cf6a063cbac7cd528540dcb",
+   "company": "Scotiabank",
+   "role": "Customer Experience Associate - Mission Bc (26.25hrs/week)",
+   "location": "Banff"
   },
-  "3a27b905cc9685d01a49e8d4f0d75ebe": {
-   "id": "3a27b905cc9685d01a49e8d4f0d75ebe",
-   "company": "Ocado Group",
-   "role": "Maintenance Technician (night Shift)",
+  "d443f74518532241d7c2efb136277803": {
+   "id": "d443f74518532241d7c2efb136277803",
+   "company": "Scotiabank",
+   "role": "Customer Experience Associate - Portage &amp; Vimy, Winnipeg, Manitoba",
+   "location": "Winnipeg"
+  },
+  "0c78fc50a027c6dabbf8485dfa2bc727": {
+   "id": "0c78fc50a027c6dabbf8485dfa2bc727",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Florenceville, Nb (26.25 Hours / Week)",
+   "location": "Florenceville"
+  },
+  "edf098453a84e92c034ddf92cb2c2230": {
+   "id": "edf098453a84e92c034ddf92cb2c2230",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate (canada)",
+   "location": "Canada"
+  },
+  "717b5529b79fbf17a06035e32f4b3574": {
+   "id": "717b5529b79fbf17a06035e32f4b3574",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Chelmsford, On (30 Hours/week)",
+   "location": "Chelmsford"
+  },
+  "909c9d4454d19ef1c685d7187501f35a": {
+   "id": "909c9d4454d19ef1c685d7187501f35a",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Lawrence & Bathurst, Toronto, On (18.75 Hours/week)",
    "location": "Toronto"
   },
-  "08f72e39c4dc958ea7e7734e8d7b4f3e": {
-   "id": "08f72e39c4dc958ea7e7734e8d7b4f3e",
-   "company": "Vale",
-   "role": "Heavy Duty Equipment Technician Co-op Student",
-   "location": "Sudbury"
+  "3ee6f1d46c51ece0509aa3546fc4db27": {
+   "id": "3ee6f1d46c51ece0509aa3546fc4db27",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Whistler Bc (26.25hrs/week)",
+   "location": "Whistler"
   },
-  "27083c90512e24d1745a633a079dacd1": {
-   "id": "27083c90512e24d1745a633a079dacd1",
-   "company": "Staples Inc.",
-   "role": "Maintenance I Full Time 2nd Shift",
+  "0fcc4e33981639ba29631cf0d358fd36": {
+   "id": "0fcc4e33981639ba29631cf0d358fd36",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate- 1-year Contract - prince Albert Branch, Sk",
+   "location": "Prince Albert"
+  },
+  "0a5e9773ac23ab4d0225ec223557ad10": {
+   "id": "0a5e9773ac23ab4d0225ec223557ad10",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - st. Clair & O'connor Branch (15 Hours/week)",
+   "location": "Toronto"
+  },
+  "f521a8c545522fce7383121e0f48be61": {
+   "id": "f521a8c545522fce7383121e0f48be61",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Portage & Vimy, Winnipeg, Manitoba",
+   "location": "Winnipeg"
+  },
+  "2f53bd962ea36aa786b8362f67e561fc": {
+   "id": "2f53bd962ea36aa786b8362f67e561fc",
+   "company": "The Bank of Nova Scotia",
+   "role": "Customer Experience Associate - Baie Verte, Nfld (15 Hours Per Week)",
+   "location": "Baie Verte"
+  },
+  "13bf43c37571516175ea1a1af107dabb": {
+   "id": "13bf43c37571516175ea1a1af107dabb",
+   "company": "Reformation",
+   "role": "Sales Associate, Part-time - Chinook, Calgary",
+   "location": "Calgary"
+  },
+  "706056fc4ae187f02b40d6ac899196da": {
+   "id": "706056fc4ae187f02b40d6ac899196da",
+   "company": "The Beer Store",
+   "role": "Part-time Retail Staff",
+   "location": "Toronto"
+  },
+  "6f9ba6ead165027a19eac276f22c20ce": {
+   "id": "6f9ba6ead165027a19eac276f22c20ce",
+   "company": "IKEA",
+   "role": "Sales Co-worker-self Serve",
+   "location": "Ottawa"
+  },
+  "62c4010437cf9fbc1470905abe4f79ad": {
+   "id": "62c4010437cf9fbc1470905abe4f79ad",
+   "company": "Best Buy Express",
+   "role": "Retail Sales Associate, Carrefour Rimouski",
+   "location": "Rimouski"
+  },
+  "0e4e4ad810b30cfd331db26f2f89a8be": {
+   "id": "0e4e4ad810b30cfd331db26f2f89a8be",
+   "company": "Pandora Jewellery",
+   "role": "Part Time Sales Associate, Botany",
+   "location": "Botany"
+  },
+  "eff6e5adbe8ddf136e822e3825e51c28": {
+   "id": "eff6e5adbe8ddf136e822e3825e51c28",
+   "company": "TD Ameritrade",
+   "role": "Customer Experience Associate",
+   "location": "Espanola"
+  },
+  "efd557c1a5cfed99b94a7e18f87a1274": {
+   "id": "efd557c1a5cfed99b94a7e18f87a1274",
+   "company": "Circle K",
+   "role": "Préposé Service À La Clientèle De Nuit",
+   "location": "Store 6000432 Saint"
+  },
+  "9d9176bd6556a36998b13f0d9119d3d0": {
+   "id": "9d9176bd6556a36998b13f0d9119d3d0",
+   "company": "Desjardins General Insurance",
+   "role": "Advisory Agent, Member And Client Experience",
+   "location": "Montreal"
+  },
+  "13002902840252018c73569d2893105d": {
+   "id": "13002902840252018c73569d2893105d",
+   "company": "Giant Tiger",
+   "role": "Hardgoods Associate (part-time)",
+   "location": "Montreal"
+  },
+  "372315b4b79f9908f15f25c599c881bb": {
+   "id": "372315b4b79f9908f15f25c599c881bb",
+   "company": "Walmart Inc",
+   "role": "Overnight Associate (part Time)",
+   "location": "Toronto"
+  },
+  "13691af72bd92d6e7ab6a4b073907edf": {
+   "id": "13691af72bd92d6e7ab6a4b073907edf",
+   "company": "Walmart Inc",
+   "role": "(can) Associé, Marchandise Générale",
+   "location": "Montreal"
+  },
+  "532f8a571acde2412f96b42664602e42": {
+   "id": "532f8a571acde2412f96b42664602e42",
+   "company": "Walmart Inc",
+   "role": "(can) Associé Au Comptoir Du Service À La Clientèle",
+   "location": "(Can) Qc Brossard 03007 Wm Supercenter"
+  },
+  "49341dfd0f645ce52a7af7e913835e2d": {
+   "id": "49341dfd0f645ce52a7af7e913835e2d",
+   "company": "Walmart Inc",
+   "role": "(can) Meat Associate",
+   "location": "Toronto"
+  },
+  "7f3a796d0cbb2393a6d9ec5e3d04ab70": {
+   "id": "7f3a796d0cbb2393a6d9ec5e3d04ab70",
+   "company": "Walmart Inc",
+   "role": "(can) Overnight Remodel Associate **temporary Till July 31st, 2027**",
+   "location": "Toronto"
+  },
+  "9c685959b15e44265a55ac2357701bb7": {
+   "id": "9c685959b15e44265a55ac2357701bb7",
+   "company": "TD SYNNEX Accessboard",
+   "role": "Lc Associate Lc Associé (conv)",
+   "location": "Mississauga +1"
+  },
+  "7064185af17477b02bc44fc32b982a92": {
+   "id": "7064185af17477b02bc44fc32b982a92",
+   "company": "CIBC US",
+   "role": "Client Engagement Associate - Part-time (15 Hours/week) - Bilingual",
+   "location": "Campbellton"
+  },
+  "93f1507656bf61b1990cbbc8e1bb6d0a": {
+   "id": "93f1507656bf61b1990cbbc8e1bb6d0a",
+   "company": "CIBC US",
+   "role": "Client Engagement Associate",
+   "location": "Prince George"
+  },
+  "ff5447bfbf1e760ae1a895924b11ad1b": {
+   "id": "ff5447bfbf1e760ae1a895924b11ad1b",
+   "company": "CIBC US",
+   "role": "Client Engagement Associate [hourly]",
+   "location": "North York"
+  },
+  "b724bb304a182ef9569282e440a354da": {
+   "id": "b724bb304a182ef9569282e440a354da",
+   "company": "EssilorLuxottica",
+   "role": "Sales Associate",
+   "location": "Toronto +1"
+  },
+  "90541f3746ae62122f56837304f22603": {
+   "id": "90541f3746ae62122f56837304f22603",
+   "company": "Pet Valu",
+   "role": "Sales Associate",
+   "location": "3216"
+  },
+  "4ffbb54b976a26d07fc0730261211c77": {
+   "id": "4ffbb54b976a26d07fc0730261211c77",
+   "company": "The TJX Companies, Inc",
+   "role": "Associé / Associée De Magasin De Détail Temps Partiel Winners/homesense - Quartier Dix30 Brossard",
+   "location": "Montreal"
+  },
+  "bdc28a46ded3ed8442ac64803f150f46": {
+   "id": "bdc28a46ded3ed8442ac64803f150f46",
+   "company": "TD Ameritrade",
+   "role": "Customer Experience Associate - Westmount, Greene",
+   "location": "Montreal"
+  },
+  "8f86f8a50f6c2c172a30072e77684775": {
+   "id": "8f86f8a50f6c2c172a30072e77684775",
+   "company": "TD Ameritrade",
+   "role": "Customer Experience Associate - Brossard, Milan (part-time, 18.75h/week",
+   "location": "Montreal"
+  },
+  "958b9765a410b43c27b82a8cdae7b721": {
+   "id": "958b9765a410b43c27b82a8cdae7b721",
+   "company": "Quill (a Staples company)",
+   "role": "Warehouse Putaway Full Time 1st Shift",
    "location": "Ontario"
   },
-  "5b963dc40c93d3663e884a64fe6ba3f5": {
-   "id": "5b963dc40c93d3663e884a64fe6ba3f5",
-   "company": "Staples Inc.",
-   "role": "Maintenance I Full Time 1st Shift",
-   "location": "Ontario"
+  "b40dd2e4b751c6788cb600dae6243137": {
+   "id": "b40dd2e4b751c6788cb600dae6243137",
+   "company": "Dufry AG",
+   "role": "Duty Free Sales Associate - Halifax Airport",
+   "location": "Enfield"
   },
-  "038598a6ae53a290d05a6651f8ec6340": {
-   "id": "038598a6ae53a290d05a6651f8ec6340",
-   "company": "Staples Business",
-   "role": "Maintenance I Full Time 2nd Shift",
-   "location": "Ontario"
-  },
-  "81ca6378efaa4c9b4dcc64b6f6c69a4d": {
-   "id": "81ca6378efaa4c9b4dcc64b6f6c69a4d",
-   "company": "Staples Business",
-   "role": "Maintenance I Full Time 1st Shift",
-   "location": "Ontario"
-  },
-  "485cd384d1faf3d2c13e1fdab92e44fa": {
-   "id": "485cd384d1faf3d2c13e1fdab92e44fa",
-   "company": "Agropur",
-   "role": "Electrical Technician",
-   "location": "Can Quebec Granby"
-  },
-  "e4d6b9445afd7a8509eba73e7b4c4be1": {
-   "id": "e4d6b9445afd7a8509eba73e7b4c4be1",
-   "company": "Skyline Group of Companies",
-   "role": "Maintenance Technician",
-   "location": "Port Elgin"
+  "a8af2b7f54bb454804c5e1d4bf0b0d9f": {
+   "id": "a8af2b7f54bb454804c5e1d4bf0b0d9f",
+   "company": "Sonic Automotive",
+   "role": "Service Bdc Agent - Concord Honda",
+   "location": "Toronto"
   },
   "5c22b4bd8f6031e9ac3aeac30d3cd03a": {
    "id": "5c22b4bd8f6031e9ac3aeac30d3cd03a",
@@ -3848,12 +4088,6 @@
    "role": "Préposé(e) Service À La Clientèle -act",
    "location": "Store"
   },
-  "ceae4782792eb5cb8329e14c2fe61e0c": {
-   "id": "ceae4782792eb5cb8329e14c2fe61e0c",
-   "company": "Circle K",
-   "role": "Préposé Service À La Clientèle De Nuit",
-   "location": "Montreal"
-  },
   "d26df8a7aa2d60b704457d11e609dc45": {
    "id": "d26df8a7aa2d60b704457d11e609dc45",
    "company": "LKQ Corporation",
@@ -3878,12 +4112,6 @@
    "role": "Associé(e) Des Ventes Au Détail (temps Plein) / Retail Sales Associate (full Time)",
    "location": "10653 Chicoutimi"
   },
-  "84c1db842389a71345d4d2f5a89c839f": {
-   "id": "84c1db842389a71345d4d2f5a89c839f",
-   "company": "Desjardins General Insurance",
-   "role": "Advisory Agent, Member And Client Experience",
-   "location": "Saint"
-  },
   "c9b44167ff25e9cc2519cb6ed0c522a2": {
    "id": "c9b44167ff25e9cc2519cb6ed0c522a2",
    "company": "Nordstrom",
@@ -3895,12 +4123,6 @@
    "company": "Walmart Inc",
    "role": "(can) Self Checkout Attendant",
    "location": "(Can) Bc Squamish 01015 Wm Supercenter"
-  },
-  "16211ce9a83fb076069cf3896f371707": {
-   "id": "16211ce9a83fb076069cf3896f371707",
-   "company": "Walmart Inc",
-   "role": "(can) Associé Au Comptoir Du Service À La Clientèle",
-   "location": "Montreal"
   },
   "e680681087b5b34cb1c9aa3b437200f2": {
    "id": "e680681087b5b34cb1c9aa3b437200f2",
@@ -3926,12 +4148,6 @@
    "role": "(can) Distribution Centre Team Associate - Asset Protection (part Time, 6 Month Contract)",
    "location": "Rocky View"
   },
-  "d04aa26cca45bd7e2d7ccd0efed35bef": {
-   "id": "d04aa26cca45bd7e2d7ccd0efed35bef",
-   "company": "CIBC US",
-   "role": "Client Engagement Associate [hourly]",
-   "location": "Blenheim"
-  },
   "a055d72b7b92cd743cb9082424309baa": {
    "id": "a055d72b7b92cd743cb9082424309baa",
    "company": "Southlake Regional Health Centre",
@@ -3950,9 +4166,33 @@
    "role": "Sales Associate",
    "location": "North Battleford"
   },
+  "a96fbe9ef9dcd0013cce730b432e1383": {
+   "id": "a96fbe9ef9dcd0013cce730b432e1383",
+   "company": "Behr Paint Company",
+   "role": "Pro Sales Associate - Clovis",
+   "location": "Clovis +1"
+  },
+  "778f64fa41bea0c3018867d934827a6d": {
+   "id": "778f64fa41bea0c3018867d934827a6d",
+   "company": "Staples Canada",
+   "role": "Sales Associate",
+   "location": "Powell River"
+  },
+  "976196101432fa1d34dd6682727e4d6e": {
+   "id": "976196101432fa1d34dd6682727e4d6e",
+   "company": "Staples Inc.",
+   "role": "Sales Associate",
+   "location": "North Battleford"
+  },
   "465b7b7b6c946b8366b1f81f2eeee8a5": {
    "id": "465b7b7b6c946b8366b1f81f2eeee8a5",
    "company": "Staples Business",
+   "role": "Associé Des Ventes",
+   "location": "Riviere"
+  },
+  "12fa6c4254401bf1aa359b27f2d8cc35": {
+   "id": "12fa6c4254401bf1aa359b27f2d8cc35",
+   "company": "Staples Inc.",
    "role": "Associé Des Ventes",
    "location": "Riviere"
   },
@@ -3961,6 +4201,36 @@
    "company": "Staples Business",
    "role": "Sales Associate-print&services",
    "location": "Montreal"
+  },
+  "68f377cff70e9d5bcdd5076058ac5126": {
+   "id": "68f377cff70e9d5bcdd5076058ac5126",
+   "company": "Staples Canada",
+   "role": "Sales Associate-print&services",
+   "location": "Montreal"
+  },
+  "00a60390869608bdb6568b0927fa76b3": {
+   "id": "00a60390869608bdb6568b0927fa76b3",
+   "company": "Staples Inc.",
+   "role": "Sales Associate-print&services",
+   "location": "Montreal"
+  },
+  "9e01f4a0b9aa623a91d9abe001a48ab6": {
+   "id": "9e01f4a0b9aa623a91d9abe001a48ab6",
+   "company": "Quill (a Staples company)",
+   "role": "Sales Associate-print&services",
+   "location": "Toronto"
+  },
+  "84a7e17e572b01ddd990ecb8520ef58e": {
+   "id": "84a7e17e572b01ddd990ecb8520ef58e",
+   "company": "Wesco",
+   "role": "Warehouse Associate",
+   "location": "Sudbury"
+  },
+  "b552b3676a2e8fa9de529b630cec12d7": {
+   "id": "b552b3676a2e8fa9de529b630cec12d7",
+   "company": "TD SYNNEX",
+   "role": "Lc Associate Lc Associé (conv)",
+   "location": "Mississauga +1"
   },
   "3127caca37338014611b7bbc30338285": {
    "id": "3127caca37338014611b7bbc30338285",
@@ -3979,12 +4249,6 @@
    "company": "TD Ameritrade",
    "role": "Customer Experience Associate - Ddo",
    "location": "Dollard"
-  },
-  "053fbf57869619c8f9426e0c3a7b1b41": {
-   "id": "053fbf57869619c8f9426e0c3a7b1b41",
-   "company": "TD Ameritrade",
-   "role": "Customer Experience Associate",
-   "location": "Calgary"
   },
   "466f1bed073b7174c4f1fdcde1c45bfb": {
    "id": "466f1bed073b7174c4f1fdcde1c45bfb",
@@ -4034,263 +4298,131 @@
    "role": "Warehouse Associate - Multiple Shifts Available - Ladc",
    "location": "Mira Loma"
   },
-  "8f47f582c248ca5d0bcdde9976bd3e4d": {
-   "id": "8f47f582c248ca5d0bcdde9976bd3e4d",
-   "company": "Ann Taylor",
-   "role": "Sales Associate",
-   "location": "Glendale Galleria"
-  },
-  "becea55c73f15525725ea10cffc53a62": {
-   "id": "becea55c73f15525725ea10cffc53a62",
-   "company": "Aubainerie",
-   "role": "Conseiller(ère) À La Vente Et Caissier(ère) (temps Plein)",
-   "location": "Mont"
-  },
-  "254dd9cfbf40963deea6cf623d5132e7": {
-   "id": "254dd9cfbf40963deea6cf623d5132e7",
-   "company": "Cardinal Health",
-   "role": "Warehouse Associate (2nd Shift)",
-   "location": "Ontario"
-  },
-  "193eca6c0671fff7ba0e98f722f64b05": {
-   "id": "193eca6c0671fff7ba0e98f722f64b05",
-   "company": "Luxottica Retail Australia Pty Ltd",
-   "role": "Sales Associate",
-   "location": "Ottawa"
-  },
-  "366c13196bc69e84968784f7b7314eac": {
-   "id": "366c13196bc69e84968784f7b7314eac",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate - Cote Des Neiges & Reine Marie, Montreal, Qc (15 Hours/week)",
+  "eafc23d5274fc12e36188d7138ad8f51": {
+   "id": "eafc23d5274fc12e36188d7138ad8f51",
+   "company": "Scotiabank",
+   "role": "Scotiamcleod Administrative Support Assistant, Westmount,qc",
    "location": "Montreal"
   },
-  "ab66a5c6f66c13d2667d35b1f6071fb8": {
-   "id": "ab66a5c6f66c13d2667d35b1f6071fb8",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate - Markham & Ellesmere (11.25 Hours/week)",
-   "location": "Scarborough"
-  },
-  "be8999786d42aa3be67e92ad8fce1d62": {
-   "id": "be8999786d42aa3be67e92ad8fce1d62",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate - Weston Road & Toryork Drive, On (15 Hours/week)",
-   "location": "North York"
-  },
-  "56a6f62cbb160ce34bef5ef036967ee5": {
-   "id": "56a6f62cbb160ce34bef5ef036967ee5",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate - Kamloops, Bc(18.75hours/week)",
-   "location": "Kamloops"
-  },
-  "96370e425240946fea8809db7e20bcae": {
-   "id": "96370e425240946fea8809db7e20bcae",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate - Scotia Plaza, Toronto (37.5 Hrs/week)",
+  "b6c329bae0748671c04f3dc0fef52186": {
+   "id": "b6c329bae0748671c04f3dc0fef52186",
+   "company": "Scotiabank",
+   "role": "Scotiamcleod Administrative Associate - Toronto (future Opportunities)",
    "location": "Toronto"
   },
-  "115b905962a9153247a062b8ffeff604": {
-   "id": "115b905962a9153247a062b8ffeff604",
-   "company": "The Bank of Nova Scotia",
-   "role": "Customer Experience Associate, Part-time - 82nd Ave & 105th St. South, Edmonton, Ab (22.5 Hrs/week)",
-   "location": "Edmonton"
-  },
-  "6c463b8859eda6a7238c77a93e87f4c6": {
-   "id": "6c463b8859eda6a7238c77a93e87f4c6",
-   "company": "The Salvation Army Canada and Bermuda",
-   "role": "Casual Sales Associate",
-   "location": "West Kelowna"
-  },
-  "94a040a4641cc5075b75d1ac2f8e459f": {
-   "id": "94a040a4641cc5075b75d1ac2f8e459f",
-   "company": "Walmart Inc",
-   "role": "(can) Associé, Équipe De La Boulangerie Et De La Charcuterie",
-   "location": "Montreal"
-  },
-  "385271cf8967e557d57b879b74e4cd10": {
-   "id": "385271cf8967e557d57b879b74e4cd10",
-   "company": "TD Ameritrade",
-   "role": "Customer Experience Associate - Verdun (part-time, 18.75h/week)",
-   "location": "Montreal"
-  },
-  "3e58e541d5f523c3b3ae78b0122be3bd": {
-   "id": "3e58e541d5f523c3b3ae78b0122be3bd",
-   "company": "RCL - Reitmans Canada Ltd/Ltée",
-   "role": "Fashion Associate (part Time) - Reitmans",
-   "location": "Toronto"
-  },
-  "3cc17d2c2dde7f41403eb919c35faa39": {
-   "id": "3cc17d2c2dde7f41403eb919c35faa39",
-   "company": "Wine and Beyond",
-   "role": "Sales Associates",
-   "location": "Edmonton"
-  },
-  "62afa396d3d13132f28e79ded19e7163": {
-   "id": "62afa396d3d13132f28e79ded19e7163",
-   "company": "TD Ameritrade",
-   "role": "Customer Experience Associate - Kelowna, Bc",
-   "location": "Kelowna"
-  },
-  "9c3838a3344a0c592e366cf71453ba84": {
-   "id": "9c3838a3344a0c592e366cf71453ba84",
-   "company": "CIBC US",
-   "role": "Client Engagement Associate",
-   "location": "Toronto"
-  },
-  "b8156416667d164508674d540161ceb6": {
-   "id": "b8156416667d164508674d540161ceb6",
-   "company": "Jobgether",
-   "role": "Customer Service Assistant",
-   "location": "Canada"
-  },
-  "872ebec987c49b8146c34c5574be93e5": {
-   "id": "872ebec987c49b8146c34c5574be93e5",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Weston Road &amp; Toryork Drive, On (15 Hours/week)",
-   "location": "Weston Road"
-  },
-  "d5c93372facbc2e718c88b97cc75ac65": {
-   "id": "d5c93372facbc2e718c88b97cc75ac65",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - St. Anthony Branch, Nfld (22.5 Hours Per Week)",
-   "location": "St. Anthony"
-  },
-  "a2e90d464b8227368b7b761cadbb8f18": {
-   "id": "a2e90d464b8227368b7b761cadbb8f18",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Northgate Shopping Centre, On (30 Hrs/week)",
-   "location": "Northgate Shopping Centre"
-  },
-  "0067c0a016148a23ac083ea8025d60f3": {
-   "id": "0067c0a016148a23ac083ea8025d60f3",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Kamloops, Bc(18.75hours/week)",
-   "location": "Kamloops"
-  },
-  "ceb9db10e6264ddd72917c3ef1b82c17": {
-   "id": "ceb9db10e6264ddd72917c3ef1b82c17",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Cote Des Neiges &amp; Reine Marie, Montreal, Qc (15 Hours/week)",
-   "location": "CôTe-Des-Neiges"
-  },
-  "bdc9aecb8d97303ef778c2f710c2699c": {
-   "id": "bdc9aecb8d97303ef778c2f710c2699c",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate, Part-time - 82nd Ave &amp; 105th St. South, Edmonton, Ab (22.5 Hrs/week)",
-   "location": "Edmonton"
-  },
-  "a59cf2fbab9b17378a97ed01fda2edd7": {
-   "id": "a59cf2fbab9b17378a97ed01fda2edd7",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Victoria Village, Westmount, Qc - 15 Hours/week",
-   "location": "Toronto"
-  },
-  "4284ad3399aaf88586460d734e371454": {
-   "id": "4284ad3399aaf88586460d734e371454",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Scotia Plaza, Toronto (37.5 Hrs/week)",
-   "location": "Toronto"
-  },
-  "f58a71a3b5c3376c2c55ba9d75570ffc": {
-   "id": "f58a71a3b5c3376c2c55ba9d75570ffc",
-   "company": "Staples Inc.",
-   "role": "Sales Associate",
-   "location": "Thornhill"
-  },
-  "c8c6754b699bded74e88a3d0cde0de7a": {
-   "id": "c8c6754b699bded74e88a3d0cde0de7a",
-   "company": "Staples Canada",
-   "role": "Sales Associate",
-   "location": "Thornhill"
-  },
-  "e34c342bfc0dfe0b2ab1aaa1c984cc79": {
-   "id": "e34c342bfc0dfe0b2ab1aaa1c984cc79",
-   "company": "Staples Inc.",
-   "role": "Associé Des Ventes",
-   "location": "Jonquiere"
-  },
-  "8d90c598d1e779ad6d06b1149325b06d": {
-   "id": "8d90c598d1e779ad6d06b1149325b06d",
-   "company": "Staples Canada",
-   "role": "Associé Des Ventes",
-   "location": "Jonquiere"
-  },
-  "3d07db01b00736448d78deeb22cfd532": {
-   "id": "3d07db01b00736448d78deeb22cfd532",
-   "company": "Staples Inc.",
-   "role": "Sales Associate-print&services",
-   "location": "Toronto"
-  },
-  "04d249c25f1315956b4f42390321b720": {
-   "id": "04d249c25f1315956b4f42390321b720",
-   "company": "Staples Canada",
-   "role": "Sales Associate-print&services",
-   "location": "Toronto"
-  },
-  "be2baa8d21f8e249ac569af3fa771d3d": {
-   "id": "be2baa8d21f8e249ac569af3fa771d3d",
-   "company": "Staples Inc.",
-   "role": "Warehouse Mirror Picking Full Time 1st Shift",
-   "location": "Ontario"
-  },
-  "35ead7ea05cd760056756f1161d39aa2": {
-   "id": "35ead7ea05cd760056756f1161d39aa2",
-   "company": "Staples Business",
-   "role": "Warehouse Mirror Picking Full Time 1st Shift",
-   "location": "Ontario"
-  },
-  "0abdb0a842bfdaf5171883786784e7a0": {
-   "id": "0abdb0a842bfdaf5171883786784e7a0",
-   "company": "TD Bank Group",
-   "role": "Customer Experience Associate - Toronto Central - Future Opportunities",
-   "location": "Toronto"
-  },
-  "ee6fd2e17678b13a74b02c7d24ee92a2": {
-   "id": "ee6fd2e17678b13a74b02c7d24ee92a2",
-   "company": "TD Ameritrade",
-   "role": "Customer Experience Associate - Fixed Term Contract",
-   "location": "Swan River"
-  },
-  "d0f9d043840fdbb96dfdc07fb321c2cd": {
-   "id": "d0f9d043840fdbb96dfdc07fb321c2cd",
-   "company": "TD Bank Group",
-   "role": "Private Trust Client Service Associate - Indigenous Trust Services (its)",
+  "f6734a184aa290fc7dc441b0a16c21a3": {
+   "id": "f6734a184aa290fc7dc441b0a16c21a3",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Administrative Secretary 3/secrétaire Administrative 3",
    "location": "Winnipeg"
   },
-  "ed9f147ca65ecc6be9bb1c76da1b8281": {
-   "id": "ed9f147ca65ecc6be9bb1c76da1b8281",
-   "company": "Money Mart",
-   "role": "Retail Sales Associate",
-   "location": "Campbell River"
+  "bc8f7f817991b0800df6f8621c261ac8": {
+   "id": "bc8f7f817991b0800df6f8621c261ac8",
+   "company": "The Bank of Nova Scotia",
+   "role": "Scotiamcleod Administrative Associate",
+   "location": "Victoria"
   },
-  "125b192521acac326c10bfdc4bf20a91": {
-   "id": "125b192521acac326c10bfdc4bf20a91",
-   "company": "Foot Locker",
-   "role": "Full-time Sales Associate",
-   "location": "Mississauga +2"
+  "65b3038641d5de1ac0364466a38438a1": {
+   "id": "65b3038641d5de1ac0364466a38438a1",
+   "company": "The Bank of Nova Scotia",
+   "role": "Regional Coordinator",
+   "location": "Toronto"
   },
-  "cc669f34cae18ab5097f5b1dc64e4405": {
-   "id": "cc669f34cae18ab5097f5b1dc64e4405",
-   "company": "EssilorLuxottica",
-   "role": "Sales Associate",
-   "location": "Calgary +1"
+  "11e45532f4ac7616b06c4865e476564b": {
+   "id": "11e45532f4ac7616b06c4865e476564b",
+   "company": "The Bank of Nova Scotia",
+   "role": "Scotiamcleod Administrative Associate - Toronto",
+   "location": "Toronto"
   },
-  "6b70ede74d303f9fc33c6254e4866ae8": {
-   "id": "6b70ede74d303f9fc33c6254e4866ae8",
-   "company": "Bell",
-   "role": "Retail Sales Associate, Peter Pond Shopping Centre",
-   "location": "Fort McMurray"
+  "f028d82fc4fcb5d4cf2102ca173abf5e": {
+   "id": "f028d82fc4fcb5d4cf2102ca173abf5e",
+   "company": "The Bank of Nova Scotia",
+   "role": "Scotiamcleod Administrative Associate - Toronto (future Opportunities)",
+   "location": "Toronto"
   },
-  "c0d9f5b1b135b75f1da2eb86fe331cb4": {
-   "id": "c0d9f5b1b135b75f1da2eb86fe331cb4",
-   "company": "BCE Inc",
-   "role": "Retail Sales Associate, Les Galeries Montagnaises",
-   "location": "Sept-ÎLes"
+  "3f1c35325b5f9289dcdbe38a71d5b4ef": {
+   "id": "3f1c35325b5f9289dcdbe38a71d5b4ef",
+   "company": "The Bank of Nova Scotia",
+   "role": "Scotiamcleod Administrative Support Assistant, Westmount,qc",
+   "location": "Montreal"
   },
-  "6f0a7d13402c14c8cb66014fa1277002": {
-   "id": "6f0a7d13402c14c8cb66014fa1277002",
-   "company": "BCE Inc",
-   "role": "Retail Sales Associate, Bestbuy Express County Fair Plaza",
-   "location": "Hanover"
+  "4e9f5ecf76ebf8f2b03514fffbb346d7": {
+   "id": "4e9f5ecf76ebf8f2b03514fffbb346d7",
+   "company": "Royal Bank of Canada",
+   "role": "Administrative Assistant",
+   "location": "450 Southwest Marine Dr:Vancouver"
+  },
+  "deb4e9695658e3f29b979228a1de647f": {
+   "id": "deb4e9695658e3f29b979228a1de647f",
+   "company": "Tecan Group",
+   "role": "Morgan Hill Rma Coordinator",
+   "location": "Morgan Hill"
+  },
+  "607368e0ab2f7151a20317f34a53ce15": {
+   "id": "607368e0ab2f7151a20317f34a53ce15",
+   "company": "Couche-Tard / Circle K",
+   "role": "Assistant(e) Gérant(e) -act",
+   "location": "Montreal"
+  },
+  "67751323353e3b0dee685d1929f6d44f": {
+   "id": "67751323353e3b0dee685d1929f6d44f",
+   "company": "Desjardins General Insurance",
+   "role": "Administrative Assistant, Caisse",
+   "location": "Rimouski"
+  },
+  "b17c623f1edbf5a288da65d8449d6ceb": {
+   "id": "b17c623f1edbf5a288da65d8449d6ceb",
+   "company": "SILHRMS",
+   "role": "Jr. Project Coordinator - Co-op",
+   "location": "Kincardine"
+  },
+  "63d69b00be462c85e58a5e9261644297": {
+   "id": "63d69b00be462c85e58a5e9261644297",
+   "company": "CIBC US",
+   "role": "Administrative Assistant-bilingual",
+   "location": "Montreal"
+  },
+  "03412d56925ced17037dff86042c33d7": {
+   "id": "03412d56925ced17037dff86042c33d7",
+   "company": "CIBC US",
+   "role": "Administrative Assistant",
+   "location": "Victoria"
+  },
+  "114448e18426aeb80e45b01c3a244b3d": {
+   "id": "114448e18426aeb80e45b01c3a244b3d",
+   "company": "UBC",
+   "role": "Admin Assistant, Career Services",
+   "location": "Vancouver"
+  },
+  "fb3403957c64471ca1ed68e751d639be": {
+   "id": "fb3403957c64471ca1ed68e751d639be",
+   "company": "Stantec",
+   "role": "Administrative Assistant",
+   "location": "Edmonton"
+  },
+  "98aef85715d4c99db94f5b3a93aba977": {
+   "id": "98aef85715d4c99db94f5b3a93aba977",
+   "company": "Metrolinx",
+   "role": "Project Coordinator",
+   "location": "Toronto +1"
+  },
+  "f1dc0a3a6202e409094920116c12108b": {
+   "id": "f1dc0a3a6202e409094920116c12108b",
+   "company": "MX 2",
+   "role": "Project Coordinator, Track Program Delivery",
+   "location": "Canada"
+  },
+  "2d1f8e378154246d22c905de178215c7": {
+   "id": "2d1f8e378154246d22c905de178215c7",
+   "company": "MX 2",
+   "role": "Project Coordinator",
+   "location": "Canada"
+  },
+  "1e3c565804a851c9b03f58bf1e74dfdf": {
+   "id": "1e3c565804a851c9b03f58bf1e74dfdf",
+   "company": "Aston Carter",
+   "role": "Administrator",
+   "location": "Calgary"
   },
   "8ff8e2b9e20187b9ebfdad96f17c8e8e": {
    "id": "8ff8e2b9e20187b9ebfdad96f17c8e8e",
@@ -4303,6 +4435,12 @@
    "company": "SILHRMS",
    "role": "Project Coordinator (co-op)",
    "location": "Kincardine"
+  },
+  "c500b79f1f2cda2b6916bf304c0465ff": {
+   "id": "c500b79f1f2cda2b6916bf304c0465ff",
+   "company": "Hope Thrift",
+   "role": "Administrative Assistant",
+   "location": "San Jose"
   },
   "041e51140f92c025f14bcafa9ae549a9": {
    "id": "041e51140f92c025f14bcafa9ae549a9",
@@ -4333,12 +4471,6 @@
    "company": "dentalcorp.ca",
    "role": "Administrative Assistant - Pleasant Valley Dental",
    "location": "Vernon"
-  },
-  "9fe2abc28a05136a694810d08ca6c8b9": {
-   "id": "9fe2abc28a05136a694810d08ca6c8b9",
-   "company": "CIBC US",
-   "role": "Administrative Assistant",
-   "location": "Vancouver"
   },
   "e77f62c54307130ddcb7faecda0155f4": {
    "id": "e77f62c54307130ddcb7faecda0155f4",
@@ -4478,6 +4610,12 @@
    "role": "Project Coordinator - Infrastructure",
    "location": "Abbotsford"
   },
+  "93e83ebbc3fcf30278164e52693c9d69": {
+   "id": "93e83ebbc3fcf30278164e52693c9d69",
+   "company": "HealthCareers SK 2",
+   "role": "Recreation Coordinator",
+   "location": "Prince Albert"
+  },
   "6c426987c4a6c3511b2f8546bd6b897e": {
    "id": "6c426987c4a6c3511b2f8546bd6b897e",
    "company": "Wingsoverkississing",
@@ -4501,18 +4639,6 @@
    "company": "The Bank of Nova Scotia",
    "role": "Administrative Assistant, Scotia Global Asset Management",
    "location": "Toronto"
-  },
-  "a92b102815a7c518fa4fc44a35f8c810": {
-   "id": "a92b102815a7c518fa4fc44a35f8c810",
-   "company": "The Bank of Nova Scotia",
-   "role": "Scotiamcleod Administrative Associate",
-   "location": "White Rock"
-  },
-  "653485d447546dfabf9a768f6e1773c2": {
-   "id": "653485d447546dfabf9a768f6e1773c2",
-   "company": "Royal Bank of Canada",
-   "role": "Administrative Assistant",
-   "location": "Vancouver"
   },
   "644624cf622737a906b469955a2c3514": {
    "id": "644624cf622737a906b469955a2c3514",
@@ -4651,126 +4777,6 @@
    "company": "Health Science North",
    "role": "Executive Assistant",
    "location": "Sudbury"
-  },
-  "2d6e67cd11d4fe9da35c0ad08d56fc25": {
-   "id": "2d6e67cd11d4fe9da35c0ad08d56fc25",
-   "company": "Everest Clinical Research",
-   "role": "Clinical Project Coordinator",
-   "location": "Ontario"
-  },
-  "5245d7596aed2392cf92de969b1b02a4": {
-   "id": "5245d7596aed2392cf92de969b1b02a4",
-   "company": "Bruce Power",
-   "role": "Executive Assistant",
-   "location": "Bruce Power"
-  },
-  "5bd4600f58374586dbc4a5d8f3d6bd91": {
-   "id": "5bd4600f58374586dbc4a5d8f3d6bd91",
-   "company": "PCL Constructors Inc",
-   "role": "Administrative Assistant",
-   "location": "Vancouver"
-  },
-  "5917036ff25ef3528145d16cebbadc6e": {
-   "id": "5917036ff25ef3528145d16cebbadc6e",
-   "company": "Equinix",
-   "role": "Executive Assistant, Finance",
-   "location": "Toronto"
-  },
-  "e3493a6744f39072859302a5aa22fe5a": {
-   "id": "e3493a6744f39072859302a5aa22fe5a",
-   "company": "uwaterloo.ca",
-   "role": "Administrative Coordinator",
-   "location": "Kitchener"
-  },
-  "fc18984474cf5e0ba1a2f065aca6724b": {
-   "id": "fc18984474cf5e0ba1a2f065aca6724b",
-   "company": "Algonquin College",
-   "role": "Full-time Administrative Assistant To The Dean, School Of Health Sciences",
-   "location": "Ottawa Campus"
-  },
-  "deae096f4d7ca296769fc6d13b7596ee": {
-   "id": "deae096f4d7ca296769fc6d13b7596ee",
-   "company": "S&P Capital IQ Pro",
-   "role": "Technical Product Specialist",
-   "location": "Calgary"
-  },
-  "2acbfa8c67e1fe7e": {
-   "id": "2acbfa8c67e1fe7e",
-   "company": "HRNET VENTURES PTE. LTD.",
-   "role": "Admin Assistant (Logistics) / Up to $2500",
-   "location": "Islandwide"
-  },
-  "4098556efdb4e108eb6bd92cedb4b3b7": {
-   "id": "4098556efdb4e108eb6bd92cedb4b3b7",
-   "company": "Cargill",
-   "role": "Administrative Assistant",
-   "location": "Guelph"
-  },
-  "20e4ba42781aa27ea2588da3869287c9": {
-   "id": "20e4ba42781aa27ea2588da3869287c9",
-   "company": "Cameco Corporation",
-   "role": "Construction Coordinator",
-   "location": "Blind River"
-  },
-  "a8c1e90b83e44a1b6fd125a439fd0ddd": {
-   "id": "a8c1e90b83e44a1b6fd125a439fd0ddd",
-   "company": "Government Of The Province Of Alberta",
-   "role": "Facilities Coordinator",
-   "location": "Edmonton"
-  },
-  "d18a8469612dba8e62cb7b6e02801882": {
-   "id": "d18a8469612dba8e62cb7b6e02801882",
-   "company": "Toronto Hydro Corporation",
-   "role": "Executive Assistant To The Ceo",
-   "location": "Toronto"
-  },
-  "42f72c7f17263dca0f0b6bb58303429c": {
-   "id": "42f72c7f17263dca0f0b6bb58303429c",
-   "company": "CHEO",
-   "role": "Administrative Assistant, Ambulatory Care - Permanent Full Time (1.0)",
-   "location": "Ottawa"
-  },
-  "bd26a8256892d0385639f23b6ae973cc": {
-   "id": "bd26a8256892d0385639f23b6ae973cc",
-   "company": "EllisDon Corporation",
-   "role": "Project Administrator",
-   "location": "Toronto"
-  },
-  "79370374cbff70a38bf4271577b002d7": {
-   "id": "79370374cbff70a38bf4271577b002d7",
-   "company": "ABB Ltd",
-   "role": "Process Coordinator",
-   "location": "Saint"
-  },
-  "93531c19d5a943c53c2a52ab10679981": {
-   "id": "93531c19d5a943c53c2a52ab10679981",
-   "company": "iA Financial Group",
-   "role": "Administrative Support Agent",
-   "location": "Quebec +1"
-  },
-  "b7bbbb122ae9ab20a7e67dbdf520773f": {
-   "id": "b7bbbb122ae9ab20a7e67dbdf520773f",
-   "company": "Bankalgonquin",
-   "role": "Administrative Assistant To The Chair, Allied Health",
-   "location": "Ottawa Campus"
-  },
-  "3b2082993d2dd22c94a23d37de64484e": {
-   "id": "3b2082993d2dd22c94a23d37de64484e",
-   "company": "Giant Tiger",
-   "role": "Inbound Coordinator",
-   "location": "Johnstown"
-  },
-  "f2a975506f043b3cc0f28f0f944ac0e1": {
-   "id": "f2a975506f043b3cc0f28f0f944ac0e1",
-   "company": "Richardson International",
-   "role": "Administrative Assistant",
-   "location": "Brantford"
-  },
-  "7d5ebe3a8524ff576ebf7eaa5d6f4072": {
-   "id": "7d5ebe3a8524ff576ebf7eaa5d6f4072",
-   "company": "Pierre Fabre",
-   "role": "Brand Activation Coordinator Avène",
-   "location": "Montreal"
   }
  }
 }
