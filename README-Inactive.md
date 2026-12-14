@@ -16034,4 +16034,29 @@
 <tr><td>Winnipeg Regional Health Authority</td><td>Administrative Assistant - Ay2 - Primary Care</td><td>Winnipeg</td><td>2026-12-13</td></tr>
 <tr><td>Compass Group Canada</td><td>Supervisor - Full-Time</td><td>Sudbury</td><td>2026-12-13</td></tr>
 <tr><td>Health Science North</td><td>Executive Assistant</td><td>Sudbury</td><td>2026-12-13</td></tr>
+<tr><td>Visa</td><td>Finance Mba Intern - Summer 2027</td><td>San Francisco</td><td>2026-12-14</td></tr>
+<tr><td>HITACHI ENERGY CANADA INC.</td><td>Stagiaire En Génie Manufacturier/manufacturing Engineering Intern</td><td>Montreal</td><td>2026-12-14</td></tr>
+<tr><td>Capital One Financial</td><td>Intern, Data Scientist - Winter 2027</td><td>Toronto</td><td>2026-12-14</td></tr>
+<tr><td>Canadian Tire</td><td>Analyst, Business Architecture</td><td>Toronto</td><td>2026-12-14</td></tr>
+<tr><td>LifeWorks</td><td>Investment Analyst</td><td>Montreal</td><td>2026-12-14</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>Lestock</td><td>2026-12-14</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Continuing Care Assistant</td><td>Watrous</td><td>2026-12-14</td></tr>
+<tr><td>Sienna Senior Living</td><td>Personal Support Worker - Permanent Part Time - Evenings</td><td>Toronto</td><td>2026-12-14</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>(Can) Bc Tsawwassen 01181 Wm Supercenter</td><td>2026-12-14</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit</td><td>Store 6000432 Saint</td><td>2026-12-14</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Calgary</td><td>2026-12-14</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Calgary</td><td>2026-12-14</td></tr>
+<tr><td>Circle K</td><td>Préposé(e) Service À La Clientèle -act</td><td>Store</td><td>2026-12-14</td></tr>
+<tr><td>BCE Inc</td><td>Retail Sales Associate, Stanton Medical Centre</td><td>Yellowknife</td><td>2026-12-14</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>North Battleford</td><td>2026-12-14</td></tr>
+<tr><td>Behr Paint Company</td><td>Pro Sales Associate - Clovis</td><td>Clovis +1</td><td>2026-12-14</td></tr>
+<tr><td>Staples Business</td><td>Associé Des Ventes</td><td>Riviere</td><td>2026-12-14</td></tr>
+<tr><td>Staples Inc.</td><td>Associé Des Ventes</td><td>Riviere</td><td>2026-12-14</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Montreal</td><td>2026-12-14</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Montreal</td><td>2026-12-14</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Montreal</td><td>2026-12-14</td></tr>
+<tr><td>Wesco</td><td>Warehouse Associate</td><td>Sudbury</td><td>2026-12-14</td></tr>
+<tr><td>TD SYNNEX</td><td>Lc Associate Lc Associé (conv)</td><td>Mississauga +1</td><td>2026-12-14</td></tr>
+<tr><td>Uottawa</td><td>Administrative Assistant, Finance And Administrative Support</td><td>Ottawa</td><td>2026-12-14</td></tr>
+<tr><td>Uottawa</td><td>Intermediate Administrative Assistant, Dean’s Office</td><td>Ottawa</td><td>2026-12-14</td></tr>
 </table>
