@@ -16859,4 +16859,28 @@
 <tr><td>Metrolinx</td><td>Project Coordinator</td><td>Toronto +1</td><td>2026-12-20</td></tr>
 <tr><td>MX 2</td><td>Project Coordinator, Track Program Delivery</td><td>Canada</td><td>2026-12-20</td></tr>
 <tr><td>MX 2</td><td>Project Coordinator</td><td>Canada</td><td>2026-12-20</td></tr>
+<tr><td>UKG</td><td>Scientifique Des Données Iii-ing/ Data Scientist Iii- Eng</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>Intact Financial</td><td>Security & Data Analyst I - Identity And Access Management</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>CIBC Capital Markets</td><td>Analyst, Enterprise Data And Records Co-op</td><td>Toronto</td><td>2026-12-21</td></tr>
+<tr><td>Swiss Re</td><td>Actuarial Intern P&c (6 Months)</td><td>Toronto</td><td>2026-12-21</td></tr>
+<tr><td>Scotiabank</td><td>Business Analyst, Operational Projects And Support - Montreal, Qc</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>TD Ameritrade</td><td>It Operations Analyst Ii</td><td>Toronto</td><td>2026-12-21</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Sbh - Registered Nurse (n2) - Medicine Resource Team</td><td>Winnipeg</td><td>2026-12-21</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Maintenance Associate- Millwright Starting Hourly Rate 48.09</td><td>Cornwall</td><td>2026-12-21</td></tr>
+<tr><td>Staples Retail</td><td>Sales Associate</td><td>Yellowknife</td><td>2026-12-21</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Yellowknife</td><td>2026-12-21</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Yellowknife</td><td>2026-12-21</td></tr>
+<tr><td>The William Carter Company</td><td>Sales Associate</td><td>On</td><td>2026-12-21</td></tr>
+<tr><td>Staples Retail</td><td>Associé Des Ventes</td><td>Saint</td><td>2026-12-21</td></tr>
+<tr><td>Staples Inc.</td><td>Associé Des Ventes</td><td>Saint</td><td>2026-12-21</td></tr>
+<tr><td>Staples Canada</td><td>Associé Des Ventes</td><td>Saint</td><td>2026-12-21</td></tr>
+<tr><td>Giant Tiger</td><td>Softgoods Associate (part-time)</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>CIBC</td><td>Financial Service Associate</td><td>Vancouver</td><td>2026-12-21</td></tr>
+<tr><td>Desjardins General Insurance</td><td>Advisory Agent, Member And Client Experience</td><td>Ferme</td><td>2026-12-21</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>(Can) Bc Tsawwassen 01181 Wm Supercenter</td><td>2026-12-21</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Day Remodel Associate **temp For 6 Months Till July 31st, 2027</td><td>Toronto</td><td>2026-12-21</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé Au Comptoir Du Service À La Clientèle</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Associé, Marchandise Générale</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Asociate - Lasalle (full-time, 37.5h/week)</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Laird & Canora (part-time, 18.75h/week)</td><td>Montreal</td><td>2026-12-21</td></tr>
 </table>
