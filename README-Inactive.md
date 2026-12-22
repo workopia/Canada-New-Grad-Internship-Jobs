@@ -16883,4 +16883,50 @@
 <tr><td>Walmart Inc</td><td>(can) Associé, Marchandise Générale</td><td>Montreal</td><td>2026-12-21</td></tr>
 <tr><td>TD Bank</td><td>Customer Experience Asociate - Lasalle (full-time, 37.5h/week)</td><td>Montreal</td><td>2026-12-21</td></tr>
 <tr><td>TD Bank</td><td>Customer Experience Associate - Laird & Canora (part-time, 18.75h/week)</td><td>Montreal</td><td>2026-12-21</td></tr>
+<tr><td>lactalisexperience</td><td>Quality & Food Safety Intern - Summer 2027 (8 Months)</td><td>Onta</td><td>2026-12-22</td></tr>
+<tr><td>Willis Towers Watson</td><td>Early Careers: Intern, Actuarial Consulting, Retirement (winter, Summer Or Fall 2028) – Montreal</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Willis Towers Watson</td><td>Early Careers: Intern, Actuarial Consulting, Retirement (summer Or Fall 2027) – Montreal</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>WTW</td><td>Early Careers: Intern, Actuarial Consulting, Retirement (winter, Summer Or Fall 2028) – Montreal</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>WTW</td><td>Early Careers: Intern, Actuarial Consulting, Retirement (summer Or Fall 2027) – Montreal</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Target</td><td>Store Executive Intern (store Leadership Intern) – Bay Area, Ca (starting Summer 2027)</td><td>Bay Area</td><td>2026-12-22</td></tr>
+<tr><td>Going Digital Health Inc</td><td>Healthcare Informatics Intern</td><td>Alberta +2</td><td>2026-12-22</td></tr>
+<tr><td>NXP Semiconductors</td><td>Digital Verification Intern</td><td>Ottawa</td><td>2026-12-22</td></tr>
+<tr><td>Aptivepestcontrol</td><td>J-1 Business Leadership Internship</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Saputo</td><td>Intern, Project Management</td><td>Saint-Laurent</td><td>2026-12-22</td></tr>
+<tr><td>Lactalis Group</td><td>Quality Intern - Summer 2027 (8 Months)</td><td>Canada</td><td>2026-12-22</td></tr>
+<tr><td>Lactalis Group</td><td>Human Resources Intern - Rakely - Summer 2027 (8 Months)</td><td>Canada</td><td>2026-12-22</td></tr>
+<tr><td>Lactalis Group</td><td>Sensory Intern (12 Months)</td><td>Canada</td><td>2026-12-22</td></tr>
+<tr><td>American Express</td><td>Campus Graduate Masters Summer Internship Program - 2027 Ai Engineer, Enterprise Technology Services- Toronto, Ontario, Cn</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>Celestica International Inc</td><td>Student Intern, Scm Data Analyst</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>CIBC</td><td>Wfm Real Time Analyst Co-op</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>BMO Global Asset Management</td><td>Climate Risk Analytics & Reporting, Analyst ( New Or Recent Graduate Opportunity) Immediate Start Date</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Business Analyst, Operational Projects And Support - Montreal, Qc</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Walmart Inc</td><td>Pharmacy Assistant</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Rn Evening 0.2 - Term 1 -007</td><td>Winnipeg</td><td>2026-12-22</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Concordia Place</td><td>Winnipeg</td><td>2026-12-22</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Nicu</td><td>Winnipeg</td><td>2026-12-22</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Medicine Resource Team</td><td>Winnipeg</td><td>2026-12-22</td></tr>
+<tr><td>Construction Benefits</td><td>Millwright Journeyperson - Charter Flights- Iol Kearl Outages</td><td>Fort Mckay</td><td>2026-12-22</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Sudbury</td><td>2026-12-22</td></tr>
+<tr><td>Staples Retail</td><td>Sales Associate</td><td>Sudbury</td><td>2026-12-22</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Sudbury</td><td>2026-12-22</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Préposé Au Stockage Et Aux Chariots</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit -act</td><td>St-Joseph Du Lac</td><td>2026-12-22</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Metcalfe - 18.75h</td><td>Montreal</td><td>2026-12-22</td></tr>
+<tr><td>QE Home / Quilts Etc</td><td>Sales Associate</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Quill (a Staples company)</td><td>Sales Associate</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>Quill (a Staples company)</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-22</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-22</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-22</td></tr>
+<tr><td>Québecor</td><td>Agent·e De Ventes, Fleur De Lys</td><td>QuéBec</td><td>2026-12-22</td></tr>
+<tr><td>Sunbelt Rentals, Inc.</td><td>Yard Associate</td><td>Oliver Bc V</td><td>2026-12-22</td></tr>
+<tr><td>Cardinal Health</td><td>Warehouse Associate (2nd Shift)</td><td>Ontario</td><td>2026-12-22</td></tr>
+<tr><td>BCE Inc</td><td>Retail Sales Associate, Alpine Village Mall</td><td>Revelstoke</td><td>2026-12-22</td></tr>
+<tr><td>Best Buy Express</td><td>Retail Sales Associate, Carrefour Du Nord-ouest</td><td>Val-D'Or</td><td>2026-12-22</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Sales Associate - News & Entertainment</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>Dufry AG</td><td>Hudson Sales Associate</td><td>Toronto</td><td>2026-12-22</td></tr>
+<tr><td>Circle K</td><td>Assistant(e) Gérant(e) -act</td><td>St-LéOnard</td><td>2026-12-22</td></tr>
+<tr><td>Circle K</td><td>Assistant-gérant</td><td>St-CéSaire</td><td>2026-12-22</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Scotiamcleod Administrative Support Assistant, Westmount,qc</td><td>Westmount</td><td>2026-12-22</td></tr>
 </table>
