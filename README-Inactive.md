@@ -17375,4 +17375,10 @@
 <tr><td>RBC (Royal Bank of Canada)</td><td>2027 Wealth Management Summer Marketing Coordinator (4 Months)</td><td>Toronto</td><td>2026-12-26</td></tr>
 <tr><td>AtkinsRealis UK</td><td>Project Administrative Assistant</td><td>Toronto</td><td>2026-12-26</td></tr>
 <tr><td>UBC</td><td>Finance & Student Appointment Administrator</td><td>Kelowna</td><td>2026-12-26</td></tr>
+<tr><td>Quebecor</td><td>Stagiaire Infrastructures Électromécaniques</td><td>Montreal</td><td>2026-12-27</td></tr>
+<tr><td>Databricks Lakehouse</td><td>Software Engineer - New Grad (2027 Start)</td><td>Bellevue +3</td><td>2026-12-27</td></tr>
+<tr><td>CIBC</td><td>Ai Scientist Co-op</td><td>Toronto</td><td>2026-12-27</td></tr>
+<tr><td>CIBC</td><td>Business Analyst Co-op</td><td>Toronto</td><td>2026-12-27</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Continuing Care Assistant</td><td>Prince Albert +1</td><td>2026-12-27</td></tr>
+<tr><td>University Health Network</td><td>Administrative Assistant Ii</td><td>Toronto</td><td>2026-12-27</td></tr>
 </table>

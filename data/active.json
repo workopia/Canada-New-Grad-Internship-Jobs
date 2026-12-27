@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26",
- "count": 800,
+ "asOf": "2026-12-27",
+ "count": 796,
  "jobs": {
   "1a1278f8f5718816ba70993812de18ed": {
    "id": "1a1278f8f5718816ba70993812de18ed",
@@ -710,12 +710,6 @@
    "role": "Stagiaire Ingénierie Gestion Actifs Usine Lsr Hiver 2027",
    "location": "Montreal"
   },
-  "4773e5460aedf6673ca2817e7d7ccab7": {
-   "id": "4773e5460aedf6673ca2817e7d7ccab7",
-   "company": "Quebecor",
-   "role": "Stagiaire Infrastructures Électromécaniques",
-   "location": "Montreal"
-  },
   "921d42d63012434a3b45a6f6bccc74b0": {
    "id": "921d42d63012434a3b45a6f6bccc74b0",
    "company": "Amazon",
@@ -793,12 +787,6 @@
    "company": "Ciena Corporation",
    "role": "Routing/ip Software Engineer - New Grad",
    "location": "Ottawa"
-  },
-  "5d95cd19110d4496a26b87d55381bd65": {
-   "id": "5d95cd19110d4496a26b87d55381bd65",
-   "company": "Databricks Lakehouse",
-   "role": "Software Engineer - New Grad (2027 Start)",
-   "location": "Bellevue +3"
   },
   "dd97e09dda83296bf78748a23f94c006": {
    "id": "dd97e09dda83296bf78748a23f94c006",
@@ -1506,12 +1494,6 @@
    "id": "5ad4e2c49221f1e16cb8a794fdddff1e",
    "company": "CIBC",
    "role": "Data Analyst Co-op",
-   "location": "Toronto"
-  },
-  "8b3a86df21876db7d92e8cb51e35b537": {
-   "id": "8b3a86df21876db7d92e8cb51e35b537",
-   "company": "CIBC",
-   "role": "Ai Scientist Co-op",
    "location": "Toronto"
   },
   "9b3daf78e3787020ffb47e8a3f9ff2a6": {
@@ -2300,12 +2282,6 @@
    "role": "Risk Analytics, Winter 2027 Co-op (8-month)",
    "location": "Toronto"
   },
-  "f988495a9fb1e04531f833b8d0e62db0": {
-   "id": "f988495a9fb1e04531f833b8d0e62db0",
-   "company": "CIBC",
-   "role": "Business Analyst Co-op",
-   "location": "Toronto"
-  },
   "9a4fbc9ca32aba6bbd2de16bd5598e6d": {
    "id": "9a4fbc9ca32aba6bbd2de16bd5598e6d",
    "company": "IBM",
@@ -2882,6 +2858,12 @@
    "role": "Business Advisor - Lougheed Town Centre Branch - Coquitlam, Bc",
    "location": "Coquitlam"
   },
+  "d5fee1476f4d31fab6c24cd85798a4fc": {
+   "id": "d5fee1476f4d31fab6c24cd85798a4fc",
+   "company": "Capital District Health Authority",
+   "role": "Registered Pharmacy Technician - Pharmacy Services",
+   "location": "Antigonish"
+  },
   "f098c7bb68ac135d107502c5cd8476ed": {
    "id": "f098c7bb68ac135d107502c5cd8476ed",
    "company": "Winnipeg Regional Health Authority",
@@ -3355,12 +3337,6 @@
    "company": "HealthCareers SK 2",
    "role": "Nurse A - Registered Nurse General Duty Nurse",
    "location": "Prince Albert"
-  },
-  "88d4d2c73d143c3f3b14571a15978f2c": {
-   "id": "88d4d2c73d143c3f3b14571a15978f2c",
-   "company": "HealthCareers SK 2",
-   "role": "Continuing Care Assistant",
-   "location": "Prince Albert +1"
   },
   "25e5ddfcb4d3639d76667a41b5fb6dc0": {
    "id": "25e5ddfcb4d3639d76667a41b5fb6dc0",
@@ -4322,6 +4298,12 @@
    "role": "Customer Experience Associate - Sherwood &amp; Charlottetown, Pei (18.75 Hours / Week)",
    "location": "Calgary"
   },
+  "abb69ea9278d9a9734bae944646ec942": {
+   "id": "abb69ea9278d9a9734bae944646ec942",
+   "company": "Dollar General",
+   "role": "Store Perishable Mgr - Dg Mkt In Stockton Ca S13632",
+   "location": "Stockton"
+  },
   "ccb9fb86c16c0b676d7acfe4932f9569": {
    "id": "ccb9fb86c16c0b676d7acfe4932f9569",
    "company": "Aliaxis",
@@ -4795,12 +4777,6 @@
    "company": "Intelcom Group",
    "role": "Operations Coordinator",
    "location": "Newfoundland"
-  },
-  "355d18b486efc2c3dc799d49eb14c0b6": {
-   "id": "355d18b486efc2c3dc799d49eb14c0b6",
-   "company": "University Health Network",
-   "role": "Administrative Assistant Ii",
-   "location": "Toronto"
   }
  }
 }
