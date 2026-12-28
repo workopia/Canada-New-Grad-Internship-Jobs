@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "count": 796,
+ "asOf": "2026-12-28",
+ "count": 792,
  "jobs": {
   "1a1278f8f5718816ba70993812de18ed": {
    "id": "1a1278f8f5718816ba70993812de18ed",
@@ -702,12 +702,6 @@
    "id": "cfa9978cd1a4baa4d70ba486f3932faf",
    "company": "ABB Inc",
    "role": "Manufacturing Engineering Intern-winter 2027",
-   "location": "Montreal"
-  },
-  "08afc9fdb6f0a4933c04876107bef402": {
-   "id": "08afc9fdb6f0a4933c04876107bef402",
-   "company": "Energir",
-   "role": "Stagiaire Ingénierie Gestion Actifs Usine Lsr Hiver 2027",
    "location": "Montreal"
   },
   "921d42d63012434a3b45a6f6bccc74b0": {
@@ -1482,18 +1476,6 @@
    "id": "acdf28137b139f5e7ca3256be5afe774",
    "company": "CGI",
    "role": "Winter 2027 : Ai Developer Co-op (8 Months)",
-   "location": "Toronto"
-  },
-  "4eb4c3cffa5d7db5fd01b0df15db4448": {
-   "id": "4eb4c3cffa5d7db5fd01b0df15db4448",
-   "company": "CIBC",
-   "role": "Junior Insights & Analytics Co-op",
-   "location": "Toronto"
-  },
-  "5ad4e2c49221f1e16cb8a794fdddff1e": {
-   "id": "5ad4e2c49221f1e16cb8a794fdddff1e",
-   "company": "CIBC",
-   "role": "Data Analyst Co-op",
    "location": "Toronto"
   },
   "9b3daf78e3787020ffb47e8a3f9ff2a6": {
@@ -2276,12 +2258,6 @@
    "role": "Financial Analyst– 4-month Internship/coop (summer 2027)",
    "location": "Montreal"
   },
-  "aa5724b246f784c82468492dd9f4a2b7": {
-   "id": "aa5724b246f784c82468492dd9f4a2b7",
-   "company": "CIBC",
-   "role": "Risk Analytics, Winter 2027 Co-op (8-month)",
-   "location": "Toronto"
-  },
   "9a4fbc9ca32aba6bbd2de16bd5598e6d": {
    "id": "9a4fbc9ca32aba6bbd2de16bd5598e6d",
    "company": "IBM",
@@ -2858,6 +2834,12 @@
    "role": "Business Advisor - Lougheed Town Centre Branch - Coquitlam, Bc",
    "location": "Coquitlam"
   },
+  "dd2e8c921ccae198393fb8255ab822e9": {
+   "id": "dd2e8c921ccae198393fb8255ab822e9",
+   "company": "Capital District Health Authority",
+   "role": "Pharmacist - Pharmacy Services",
+   "location": "Yarmouth"
+  },
   "d5fee1476f4d31fab6c24cd85798a4fc": {
    "id": "d5fee1476f4d31fab6c24cd85798a4fc",
    "company": "Capital District Health Authority",
@@ -3330,12 +3312,6 @@
    "id": "dd0ee7c8814186b6dfd04aa3c876d444",
    "company": "Saskatchewan Health Authority",
    "role": "Nurse A - Registered Nurse",
-   "location": "Prince Albert"
-  },
-  "1f8a5df95515724293f3a22199efe161": {
-   "id": "1f8a5df95515724293f3a22199efe161",
-   "company": "HealthCareers SK 2",
-   "role": "Nurse A - Registered Nurse General Duty Nurse",
    "location": "Prince Albert"
   },
   "25e5ddfcb4d3639d76667a41b5fb6dc0": {
@@ -3818,6 +3794,66 @@
    "role": "Maintenance Repairworker I",
    "location": "Bathurst"
   },
+  "8188210c146864d5572a8823fd89de13": {
+   "id": "8188210c146864d5572a8823fd89de13",
+   "company": "Ao Ds",
+   "role": "Fully Remote - Client Experience Associate",
+   "location": "Winnipeg"
+  },
+  "300886d53cdf6f8cb55e7823792f53c1": {
+   "id": "300886d53cdf6f8cb55e7823792f53c1",
+   "company": "Walmart Inc",
+   "role": "(can) Day Remodel Associate 7",
+   "location": "Owen Sound"
+  },
+  "2f695ce02f92bc7331308dd5a4a42aba": {
+   "id": "2f695ce02f92bc7331308dd5a4a42aba",
+   "company": "Walmart Inc",
+   "role": "(can) Préposé Au Stockage Et Aux Chariots",
+   "location": "Montreal"
+  },
+  "577f0a5ff445bf96f122cc375bdac309": {
+   "id": "577f0a5ff445bf96f122cc375bdac309",
+   "company": "The William Carter Company",
+   "role": "Sales Associate",
+   "location": "Brampton (Bramalea)"
+  },
+  "068d6b5bf8957451616f148065fc5e87": {
+   "id": "068d6b5bf8957451616f148065fc5e87",
+   "company": "TJX Australia (TK Maxx)",
+   "role": "Retail Store Associate Full Time-lionhead",
+   "location": "Toronto"
+  },
+  "3d797e1a65346c664535e6abbae0f122": {
+   "id": "3d797e1a65346c664535e6abbae0f122",
+   "company": "Staples Inc.",
+   "role": "Sales Associate",
+   "location": "Toronto"
+  },
+  "71b49a62e2c136583225c8734369852b": {
+   "id": "71b49a62e2c136583225c8734369852b",
+   "company": "Staples Business",
+   "role": "Sales Associate",
+   "location": "Toronto"
+  },
+  "8ddca81844473c753844e31c50a0e397": {
+   "id": "8ddca81844473c753844e31c50a0e397",
+   "company": "Staples Canada",
+   "role": "Sales Associate",
+   "location": "Toronto"
+  },
+  "d9361ab4c7ac9df91a9639589b5df45e": {
+   "id": "d9361ab4c7ac9df91a9639589b5df45e",
+   "company": "Staples Business",
+   "role": "Sales Associate-print&services",
+   "location": "Edmonton"
+  },
+  "4cb1d6e1720c87ba3d095acaaf7ace9e": {
+   "id": "4cb1d6e1720c87ba3d095acaaf7ace9e",
+   "company": "Staples Canada",
+   "role": "Sales Associate-print&services",
+   "location": "Edmonton"
+  },
   "6a61f4261a46eeada9b41fa392f72ce1": {
    "id": "6a61f4261a46eeada9b41fa392f72ce1",
    "company": "The Bank of Nova Scotia",
@@ -4058,24 +4094,6 @@
    "role": "Replenishment Associate",
    "location": "Moncton +1"
   },
-  "6d3b33555962521b2abd00a8ef9cbb1e": {
-   "id": "6d3b33555962521b2abd00a8ef9cbb1e",
-   "company": "Staples Inc.",
-   "role": "Sales Associate",
-   "location": "Calgary"
-  },
-  "9056456d6a488f3b70f3a07445e22db8": {
-   "id": "9056456d6a488f3b70f3a07445e22db8",
-   "company": "Staples Canada",
-   "role": "Sales Associate",
-   "location": "Calgary"
-  },
-  "93f419c87cd8f07c4668568b90474838": {
-   "id": "93f419c87cd8f07c4668568b90474838",
-   "company": "Staples Business",
-   "role": "Sales Associate",
-   "location": "Calgary"
-  },
   "b0a1b36a27b76ba0e4bafed009eaca08": {
    "id": "b0a1b36a27b76ba0e4bafed009eaca08",
    "company": "Staples Inc.",
@@ -4094,21 +4112,9 @@
    "role": "Associé Des Ventes",
    "location": "Anjou"
   },
-  "aa2a54149df22963c00757ed8cf18b95": {
-   "id": "aa2a54149df22963c00757ed8cf18b95",
-   "company": "Staples Business",
-   "role": "Sales Associate-print&services",
-   "location": "Edmonton"
-  },
   "34d394f40faab7d6f2d0779afa3f2c18": {
    "id": "34d394f40faab7d6f2d0779afa3f2c18",
    "company": "Staples Inc.",
-   "role": "Sales Associate-print&services",
-   "location": "Edmonton"
-  },
-  "ac6f91d13080ae6f1de29e0e2e43f3bb": {
-   "id": "ac6f91d13080ae6f1de29e0e2e43f3bb",
-   "company": "Staples Canada",
    "role": "Sales Associate-print&services",
    "location": "Edmonton"
   },
@@ -4159,12 +4165,6 @@
    "company": "Eurofins Scientific",
    "role": "Warehouse/laboratory Associate - Eurofins Cdmo Alphora, Inc.",
    "location": "Toronto"
-  },
-  "4871ba6ba5b0fc77781b322924602308": {
-   "id": "4871ba6ba5b0fc77781b322924602308",
-   "company": "The William Carter Company",
-   "role": "Sales Associate",
-   "location": "Fredericton"
   },
   "0351c3df045ddef902a79290b797582d": {
    "id": "0351c3df045ddef902a79290b797582d",
@@ -4274,29 +4274,11 @@
    "role": "Aerie - Brand Ambassador (sales Associate)",
    "location": "Fredericton"
   },
-  "9709d5ab7d8c138eda055656052c65ac": {
-   "id": "9709d5ab7d8c138eda055656052c65ac",
-   "company": "JDI",
-   "role": "Yard Associate",
-   "location": "Bouctouche"
-  },
-  "3d5693c9cfe5993c171ae1980046f595": {
-   "id": "3d5693c9cfe5993c171ae1980046f595",
-   "company": "Staples Inc.",
-   "role": "Warehouse Order Picker Full Time 1st Shift",
-   "location": "Ontario"
-  },
-  "7d54a2efd7d467464d93075bd342df2b": {
-   "id": "7d54a2efd7d467464d93075bd342df2b",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate (canada)",
-   "location": "Canada"
-  },
-  "cc401e938457df898fdd76d7b3c097b3": {
-   "id": "cc401e938457df898fdd76d7b3c097b3",
-   "company": "Scotiabank",
-   "role": "Customer Experience Associate - Sherwood &amp; Charlottetown, Pei (18.75 Hours / Week)",
-   "location": "Calgary"
+  "e2aec2f0071c30e6bba11ca5a99077dc": {
+   "id": "e2aec2f0071c30e6bba11ca5a99077dc",
+   "company": "Circle K",
+   "role": "Assistant-gérant",
+   "location": "St-Eustache"
   },
   "abb69ea9278d9a9734bae944646ec942": {
    "id": "abb69ea9278d9a9734bae944646ec942",
@@ -4381,12 +4363,6 @@
    "company": "MX 2",
    "role": "Project Coordinator - Track Infrastructure",
    "location": "Canada"
-  },
-  "cb2b76e8ce9a01e34897a0936c2f9053": {
-   "id": "cb2b76e8ce9a01e34897a0936c2f9053",
-   "company": "Circle K",
-   "role": "Assistant-gérant",
-   "location": "Deschambault"
   },
   "e2a09a92e63c13c9061ede202cdda49d": {
    "id": "e2a09a92e63c13c9061ede202cdda49d",

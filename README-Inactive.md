@@ -17381,4 +17381,20 @@
 <tr><td>CIBC</td><td>Business Analyst Co-op</td><td>Toronto</td><td>2026-12-27</td></tr>
 <tr><td>HealthCareers SK 2</td><td>Continuing Care Assistant</td><td>Prince Albert +1</td><td>2026-12-27</td></tr>
 <tr><td>University Health Network</td><td>Administrative Assistant Ii</td><td>Toronto</td><td>2026-12-27</td></tr>
+<tr><td>Energir</td><td>Stagiaire Ingénierie Gestion Actifs Usine Lsr Hiver 2027</td><td>Montreal</td><td>2026-12-28</td></tr>
+<tr><td>CIBC</td><td>Junior Insights & Analytics Co-op</td><td>Toronto</td><td>2026-12-28</td></tr>
+<tr><td>CIBC</td><td>Data Analyst Co-op</td><td>Toronto</td><td>2026-12-28</td></tr>
+<tr><td>CIBC</td><td>Risk Analytics, Winter 2027 Co-op (8-month)</td><td>Toronto</td><td>2026-12-28</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>Prince Albert</td><td>2026-12-28</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Calgary</td><td>2026-12-28</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Calgary</td><td>2026-12-28</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Calgary</td><td>2026-12-28</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-28</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-28</td></tr>
+<tr><td>The William Carter Company</td><td>Sales Associate</td><td>Fredericton</td><td>2026-12-28</td></tr>
+<tr><td>JDI</td><td>Yard Associate</td><td>Bouctouche</td><td>2026-12-28</td></tr>
+<tr><td>Staples Inc.</td><td>Warehouse Order Picker Full Time 1st Shift</td><td>Ontario</td><td>2026-12-28</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate (canada)</td><td>Canada</td><td>2026-12-28</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Sherwood &amp; Charlottetown, Pei (18.75 Hours / Week)</td><td>Calgary</td><td>2026-12-28</td></tr>
+<tr><td>Circle K</td><td>Assistant-gérant</td><td>Deschambault</td><td>2026-12-28</td></tr>
 </table>
