@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "count": 792,
+ "asOf": "2026-12-29",
+ "count": 791,
  "jobs": {
   "1a1278f8f5718816ba70993812de18ed": {
    "id": "1a1278f8f5718816ba70993812de18ed",
@@ -698,12 +698,6 @@
    "role": "Software Engineer - Factory Apps - Intern",
    "location": "Toronto"
   },
-  "cfa9978cd1a4baa4d70ba486f3932faf": {
-   "id": "cfa9978cd1a4baa4d70ba486f3932faf",
-   "company": "ABB Inc",
-   "role": "Manufacturing Engineering Intern-winter 2027",
-   "location": "Montreal"
-  },
   "921d42d63012434a3b45a6f6bccc74b0": {
    "id": "921d42d63012434a3b45a6f6bccc74b0",
    "company": "Amazon",
@@ -775,12 +769,6 @@
    "company": "Unity Technologies",
    "role": "U-accelerate : Développeur(euse) De Logiciels, Nouveau(elle) Diplômé(e) // U-accelerate: Software Developer, New Grad",
    "location": "Montreal"
-  },
-  "528e685da6feb98b2fa158560abd04c6": {
-   "id": "528e685da6feb98b2fa158560abd04c6",
-   "company": "Ciena Corporation",
-   "role": "Routing/ip Software Engineer - New Grad",
-   "location": "Ottawa"
   },
   "dd97e09dda83296bf78748a23f94c006": {
    "id": "dd97e09dda83296bf78748a23f94c006",
@@ -1274,6 +1262,24 @@
    "role": "Software Engineer - Health & Benefits",
    "location": "San Francisco"
   },
+  "199184e6a4b1c859faad176a977ec213": {
+   "id": "199184e6a4b1c859faad176a977ec213",
+   "company": "BMO",
+   "role": "Data Analyst Intern, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Toronto +1"
+  },
+  "fce03dce18ffefce2f252862e7c683d4": {
+   "id": "fce03dce18ffefce2f252862e7c683d4",
+   "company": "BMO",
+   "role": "Database Analyst, Summer 2027 (co-op/internship) - 8 Months",
+   "location": "Toronto"
+  },
+  "4775d3819c950067b3723ec0e5c687ff": {
+   "id": "4775d3819c950067b3723ec0e5c687ff",
+   "company": "BMO",
+   "role": "Data Scientist Intern, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Toronto"
+  },
   "861dd22e0bcded6aedb1da65499aba9e": {
    "id": "861dd22e0bcded6aedb1da65499aba9e",
    "company": "Ontario Power Generation Inc",
@@ -1506,6 +1512,12 @@
    "id": "193d15405e5142535d11eca7f0c70c19",
    "company": "EPAM",
    "role": "Graduate AI Developer",
+   "location": "Toronto"
+  },
+  "ce15effdcce5e0925d073c7ac8c93c18": {
+   "id": "ce15effdcce5e0925d073c7ac8c93c18",
+   "company": "Royal Bank of Canada",
+   "role": "Staff Ai Engineer",
    "location": "Toronto"
   },
   "64e71821f1140113b87bc0857fe50e01": {
@@ -1982,11 +1994,23 @@
    "role": "Data Strategy Enablement Analyst",
    "location": "Montreal"
   },
-  "b90e009a9a21271a3fbd719b081f9cb4": {
-   "id": "b90e009a9a21271a3fbd719b081f9cb4",
-   "company": "John Hancock (Manulife)",
-   "role": "Agentic Engineer, Innovation",
-   "location": "Montreal"
+  "8aaacd4993f6113986ebde05bd06a317": {
+   "id": "8aaacd4993f6113986ebde05bd06a317",
+   "company": "BMO",
+   "role": "Business Analyst, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Toronto"
+  },
+  "67f379321d800308142f07267c18879b": {
+   "id": "67f379321d800308142f07267c18879b",
+   "company": "BMO",
+   "role": "Business Analyst, Summer 2027 (co-op/internship) - 8 Months",
+   "location": "Toronto"
+  },
+  "fa112085596dd8d83d3a5170ca89399a": {
+   "id": "fa112085596dd8d83d3a5170ca89399a",
+   "company": "BMO",
+   "role": "Business Analyst, Summer 2027 (co-op/internship) - 12 Months",
+   "location": "Toronto"
   },
   "da92852d9570954c036b812627798c70": {
    "id": "da92852d9570954c036b812627798c70",
@@ -2234,30 +2258,6 @@
    "role": "Business Analyst Co-op, Data Governance",
    "location": "Vancouver"
   },
-  "bf38996930a10e5f35a95668c055fa48": {
-   "id": "bf38996930a10e5f35a95668c055fa48",
-   "company": "CGI",
-   "role": "Winter 2027 Co-op: Business Analyst Intern",
-   "location": "Saguenay"
-  },
-  "5479cc64703f27b2f3b8ab98161097bf": {
-   "id": "5479cc64703f27b2f3b8ab98161097bf",
-   "company": "Teck Resources Ltd",
-   "role": "Business Analyst Co-op",
-   "location": "Vancouver"
-  },
-  "8966b99c3aefb996863988853f2134c8": {
-   "id": "8966b99c3aefb996863988853f2134c8",
-   "company": "McKesson Corporation",
-   "role": "Business Analyst Intern - Winter 2027",
-   "location": "On"
-  },
-  "1c6bc87b830b0c1a7d030b97995bfce0": {
-   "id": "1c6bc87b830b0c1a7d030b97995bfce0",
-   "company": "Intact Financial Corporation",
-   "role": "Financial Analyst– 4-month Internship/coop (summer 2027)",
-   "location": "Montreal"
-  },
   "9a4fbc9ca32aba6bbd2de16bd5598e6d": {
    "id": "9a4fbc9ca32aba6bbd2de16bd5598e6d",
    "company": "IBM",
@@ -2342,16 +2342,16 @@
    "role": "Investment Management Rotational Analyst",
    "location": "Toronto"
   },
-  "1faf31d567434f96fee58991f905a339": {
-   "id": "1faf31d567434f96fee58991f905a339",
-   "company": "Aon Corporation",
-   "role": "Early Careers: Retirement Actuarial Associate",
-   "location": "Toronto"
-  },
   "f3cc506fcf2b02d4762d7104e7339d13": {
    "id": "f3cc506fcf2b02d4762d7104e7339d13",
    "company": "Amazon Commercial Services Pty Ltd - F47",
    "role": "Amazon Finance Rotational Program (AFRP) - Operations Finance, Early Career - 2027",
+   "location": "Toronto"
+  },
+  "c38471b4bff68cdde6da0ec6d46a6f49": {
+   "id": "c38471b4bff68cdde6da0ec6d46a6f49",
+   "company": "Thomsonreuters",
+   "role": "Paralegal & Commercial Ops Analyst (fixed-term Contract)",
    "location": "Toronto"
   },
   "13027cab0910f78f2237be643f397444": {
@@ -2828,11 +2828,23 @@
    "role": "Ca-business Expert",
    "location": "Canada"
   },
-  "e9c698c8c5117986885430a16a2156d6": {
-   "id": "e9c698c8c5117986885430a16a2156d6",
-   "company": "The Bank of Nova Scotia",
-   "role": "Business Advisor - Lougheed Town Centre Branch - Coquitlam, Bc",
-   "location": "Coquitlam"
+  "836e1d2861a2fbf0ec6b802a442e5cf2": {
+   "id": "836e1d2861a2fbf0ec6b802a442e5cf2",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Registered Nurse (n2) - Emergency - Repost",
+   "location": "Winnipeg"
+  },
+  "9a5bd128a1713dddacd93e5dc153597f": {
+   "id": "9a5bd128a1713dddacd93e5dc153597f",
+   "company": "Walmart Inc",
+   "role": "Pharmacy Assistant -part Time",
+   "location": "Toronto"
+  },
+  "57b6d948255dcb85f6b2ffec49c41266": {
+   "id": "57b6d948255dcb85f6b2ffec49c41266",
+   "company": "HealthCareers SK 2",
+   "role": "Nurse A - Registered Nurse General Duty Nurse",
+   "location": "Swift Current"
   },
   "dd2e8c921ccae198393fb8255ab822e9": {
    "id": "dd2e8c921ccae198393fb8255ab822e9",
@@ -3080,12 +3092,6 @@
    "role": "Nurse 2 - Day Surgery/endoscopy/outpatient",
    "location": "Winnipeg"
   },
-  "13a1cc8003f17ce90000b8e4dc37e143": {
-   "id": "13a1cc8003f17ce90000b8e4dc37e143",
-   "company": "Winnipeg Regional Health Authority",
-   "role": "Registered Nurse (n2) - Emergency - Repost",
-   "location": "Winnipeg"
-  },
   "4db0491769eab43e2e7963e7775484fa": {
    "id": "4db0491769eab43e2e7963e7775484fa",
    "company": "Winnipeg Regional Health Authority",
@@ -3302,16 +3308,10 @@
    "role": "Registered Nurse, Emergency Department",
    "location": "Halifax +2"
   },
-  "7db35367e7c22947f61afec3dd0997d7": {
-   "id": "7db35367e7c22947f61afec3dd0997d7",
+  "51a1e5b5929fe9f0b1ce5cd634398131": {
+   "id": "51a1e5b5929fe9f0b1ce5cd634398131",
    "company": "HealthCareers SK 2",
-   "role": "Nurse A - Registered Nurse",
-   "location": "Prince Albert"
-  },
-  "dd0ee7c8814186b6dfd04aa3c876d444": {
-   "id": "dd0ee7c8814186b6dfd04aa3c876d444",
-   "company": "Saskatchewan Health Authority",
-   "role": "Nurse A - Registered Nurse",
+   "role": "Maintenance Services Worker",
    "location": "Prince Albert"
   },
   "25e5ddfcb4d3639d76667a41b5fb6dc0": {
@@ -3451,12 +3451,6 @@
    "company": "techaroundworld Canada",
    "role": "Maintenance Assistant Casual",
    "location": "The Annex"
-  },
-  "8db04581f11119da5ae5c3fce927d1af": {
-   "id": "8db04581f11119da5ae5c3fce927d1af",
-   "company": "HealthCareers SK 2",
-   "role": "Maintenance Services Worker",
-   "location": "Wilkie"
   },
   "9fb02ea6bc28ca89253fd38eb898f53e": {
    "id": "9fb02ea6bc28ca89253fd38eb898f53e",
@@ -3794,6 +3788,24 @@
    "role": "Maintenance Repairworker I",
    "location": "Bathurst"
   },
+  "bed655c4900d5d553fce9a83041725e1": {
+   "id": "bed655c4900d5d553fce9a83041725e1",
+   "company": "Dollar Tree Canada",
+   "role": "Customer Service Associate",
+   "location": "On"
+  },
+  "ed48cc3e7d6c70b6d6ac307d4bd32a79": {
+   "id": "ed48cc3e7d6c70b6d6ac307d4bd32a79",
+   "company": "Estée Lauder Companies Inc.",
+   "role": "Sherway Gardens Jo Malone Stylist/associate",
+   "location": "Toronto"
+  },
+  "caa70ce145d142655475ef30964c0654": {
+   "id": "caa70ce145d142655475ef30964c0654",
+   "company": "The Estée Lauder Companies Inc.",
+   "role": "Sherway Gardens Jo Malone Stylist/Associate",
+   "location": "Toronto"
+  },
   "8188210c146864d5572a8823fd89de13": {
    "id": "8188210c146864d5572a8823fd89de13",
    "company": "Ao Ds",
@@ -3824,23 +3836,23 @@
    "role": "Retail Store Associate Full Time-lionhead",
    "location": "Toronto"
   },
-  "3d797e1a65346c664535e6abbae0f122": {
-   "id": "3d797e1a65346c664535e6abbae0f122",
+  "dcaaf1e8e095e4bb88c1feb45c250f8b": {
+   "id": "dcaaf1e8e095e4bb88c1feb45c250f8b",
    "company": "Staples Inc.",
    "role": "Sales Associate",
-   "location": "Toronto"
+   "location": "Edmonton"
   },
-  "71b49a62e2c136583225c8734369852b": {
-   "id": "71b49a62e2c136583225c8734369852b",
+  "9e8c9c9add9b709f7e70df23a6d50ff8": {
+   "id": "9e8c9c9add9b709f7e70df23a6d50ff8",
    "company": "Staples Business",
    "role": "Sales Associate",
-   "location": "Toronto"
+   "location": "Edmonton"
   },
-  "8ddca81844473c753844e31c50a0e397": {
-   "id": "8ddca81844473c753844e31c50a0e397",
+  "829539de350da65a1f86867ccf018c7e": {
+   "id": "829539de350da65a1f86867ccf018c7e",
    "company": "Staples Canada",
    "role": "Sales Associate",
-   "location": "Toronto"
+   "location": "Edmonton"
   },
   "d9361ab4c7ac9df91a9639589b5df45e": {
    "id": "d9361ab4c7ac9df91a9639589b5df45e",
@@ -3851,6 +3863,12 @@
   "4cb1d6e1720c87ba3d095acaaf7ace9e": {
    "id": "4cb1d6e1720c87ba3d095acaaf7ace9e",
    "company": "Staples Canada",
+   "role": "Sales Associate-print&services",
+   "location": "Edmonton"
+  },
+  "58cb6ac09c6fdcf86609d95e099ab7d6": {
+   "id": "58cb6ac09c6fdcf86609d95e099ab7d6",
+   "company": "Staples Inc.",
    "role": "Sales Associate-print&services",
    "location": "Edmonton"
   },
@@ -4112,12 +4130,6 @@
    "role": "Associé Des Ventes",
    "location": "Anjou"
   },
-  "34d394f40faab7d6f2d0779afa3f2c18": {
-   "id": "34d394f40faab7d6f2d0779afa3f2c18",
-   "company": "Staples Inc.",
-   "role": "Sales Associate-print&services",
-   "location": "Edmonton"
-  },
   "6942db031565246670e7b84f9f06bf57": {
    "id": "6942db031565246670e7b84f9f06bf57",
    "company": "Marriott International",
@@ -4256,23 +4268,53 @@
    "role": "Part Time Retail Associate (optical): Richmond Hill, On",
    "location": "Toronto"
   },
-  "f1c2bb734e7ffaa34eeddb1111e6d317": {
-   "id": "f1c2bb734e7ffaa34eeddb1111e6d317",
-   "company": "W.W. Grainger",
-   "role": "Bin Picking Associate",
-   "location": "Caledon"
+  "dd3f8e17fdf12b098d8d2d02ea7f23d9": {
+   "id": "dd3f8e17fdf12b098d8d2d02ea7f23d9",
+   "company": "Province of Nova Scotia",
+   "role": "Secretary 2 (administrative Assistant, Disability Support Program)",
+   "location": "Port Hawkesbury"
   },
-  "0fa9d32d2c8fe5101b44acb91ae893e2": {
-   "id": "0fa9d32d2c8fe5101b44acb91ae893e2",
-   "company": "Dufry AG",
-   "role": "Hudson Sales Associate-halifax Airport",
-   "location": "Enfield"
+  "077ae09b8676c84402dfcf5e2a040ea5": {
+   "id": "077ae09b8676c84402dfcf5e2a040ea5",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Assistant(e) De Direction Et Relai Communication",
+   "location": "La PocatièRe"
   },
-  "d4287f09a723767bd19e8475b593cb1b": {
-   "id": "d4287f09a723767bd19e8475b593cb1b",
-   "company": "American Eagle Outfitters, Inc.",
-   "role": "Aerie - Brand Ambassador (sales Associate)",
-   "location": "Fredericton"
+  "08ca0347d53a3bc30bf7f8b1c2190a74": {
+   "id": "08ca0347d53a3bc30bf7f8b1c2190a74",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Kamloops Bc, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Kamloops"
+  },
+  "726ec4fd0fd987078552d818881d6625": {
+   "id": "726ec4fd0fd987078552d818881d6625",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Vancouver, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Vancouver"
+  },
+  "e150169266911872aa3684629bcbd747": {
+   "id": "e150169266911872aa3684629bcbd747",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Calgary, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Calgary"
+  },
+  "77830ab3c9b093bca9ee71388a93b78b": {
+   "id": "77830ab3c9b093bca9ee71388a93b78b",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Edmonton Ab, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Edmonton"
+  },
+  "2ef0a9aa42de734ee4eaac31450eac8e": {
+   "id": "2ef0a9aa42de734ee4eaac31450eac8e",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Oakville, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Toronto"
+  },
+  "35747d3c57c00d02f759ba42ee48e0a5": {
+   "id": "35747d3c57c00d02f759ba42ee48e0a5",
+   "company": "BMO",
+   "role": "Private Wealth Administrative Assistant - Winnipeg Mb, Summer 2027 (co-op/internship) - 4 Months",
+   "location": "Winnipeg"
   },
   "e2aec2f0071c30e6bba11ca5a99077dc": {
    "id": "e2aec2f0071c30e6bba11ca5a99077dc",
@@ -4705,54 +4747,6 @@
    "company": "Apotex Inc.",
    "role": "Student Coordinator, Building Systems",
    "location": "Toronto"
-  },
-  "9723740571047005393d76d699b54b79": {
-   "id": "9723740571047005393d76d699b54b79",
-   "company": "Aston Carter",
-   "role": "Administrative Assistant",
-   "location": "Edmonton"
-  },
-  "935af2eed2e86c77a873e14e8cbd93f7": {
-   "id": "935af2eed2e86c77a873e14e8cbd93f7",
-   "company": "Aston Carter",
-   "role": "Administrative Support Associate",
-   "location": "Acheson"
-  },
-  "e6af9e2a3895fa8e21d00e3d41efba88": {
-   "id": "e6af9e2a3895fa8e21d00e3d41efba88",
-   "company": "dentalcorp.ca",
-   "role": "Bilingual Administrative Assistant - Lachance And Santos Dental Centre",
-   "location": "Winnipeg"
-  },
-  "17620932ec3e7f5c2ccfce1e26199734": {
-   "id": "17620932ec3e7f5c2ccfce1e26199734",
-   "company": "MX 2",
-   "role": "Executive Assistant (integrated Delivery)",
-   "location": "Canada"
-  },
-  "fb772f99b2f12838e75ff187f2817f0e": {
-   "id": "fb772f99b2f12838e75ff187f2817f0e",
-   "company": "Metrolinx",
-   "role": "Executive Assistant (integrated Delivery)",
-   "location": "Toronto"
-  },
-  "56c9248cd352365d7b1e4ed6ba87a0d2": {
-   "id": "56c9248cd352365d7b1e4ed6ba87a0d2",
-   "company": "BGIS",
-   "role": "Bilingual Project Coordinator",
-   "location": "Canada"
-  },
-  "6903f27e4095e329dc5de91bc4532d4c": {
-   "id": "6903f27e4095e329dc5de91bc4532d4c",
-   "company": "Government Of The Province Of Alberta",
-   "role": "Facilities Coordinator",
-   "location": "Edmonton +1"
-  },
-  "44e08d1303d6788178523674cdad8e86": {
-   "id": "44e08d1303d6788178523674cdad8e86",
-   "company": "Intelcom Group",
-   "role": "Operations Coordinator",
-   "location": "Newfoundland"
   }
  }
 }

@@ -17397,4 +17397,32 @@
 <tr><td>Scotiabank</td><td>Customer Experience Associate (canada)</td><td>Canada</td><td>2026-12-28</td></tr>
 <tr><td>Scotiabank</td><td>Customer Experience Associate - Sherwood &amp; Charlottetown, Pei (18.75 Hours / Week)</td><td>Calgary</td><td>2026-12-28</td></tr>
 <tr><td>Circle K</td><td>Assistant-gérant</td><td>Deschambault</td><td>2026-12-28</td></tr>
+<tr><td>ABB Inc</td><td>Manufacturing Engineering Intern-winter 2027</td><td>Montreal</td><td>2026-12-29</td></tr>
+<tr><td>Ciena Corporation</td><td>Routing/ip Software Engineer - New Grad</td><td>Ottawa</td><td>2026-12-29</td></tr>
+<tr><td>John Hancock (Manulife)</td><td>Agentic Engineer, Innovation</td><td>Montreal</td><td>2026-12-29</td></tr>
+<tr><td>CGI</td><td>Winter 2027 Co-op: Business Analyst Intern</td><td>Saguenay</td><td>2026-12-29</td></tr>
+<tr><td>Teck Resources Ltd</td><td>Business Analyst Co-op</td><td>Vancouver</td><td>2026-12-29</td></tr>
+<tr><td>McKesson Corporation</td><td>Business Analyst Intern - Winter 2027</td><td>On</td><td>2026-12-29</td></tr>
+<tr><td>Intact Financial Corporation</td><td>Financial Analyst– 4-month Internship/coop (summer 2027)</td><td>Montreal</td><td>2026-12-29</td></tr>
+<tr><td>Aon Corporation</td><td>Early Careers: Retirement Actuarial Associate</td><td>Toronto</td><td>2026-12-29</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Business Advisor - Lougheed Town Centre Branch - Coquitlam, Bc</td><td>Coquitlam</td><td>2026-12-29</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency - Repost</td><td>Winnipeg</td><td>2026-12-29</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse</td><td>Prince Albert</td><td>2026-12-29</td></tr>
+<tr><td>Saskatchewan Health Authority</td><td>Nurse A - Registered Nurse</td><td>Prince Albert</td><td>2026-12-29</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Maintenance Services Worker</td><td>Wilkie</td><td>2026-12-29</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Toronto</td><td>2026-12-29</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Toronto</td><td>2026-12-29</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Toronto</td><td>2026-12-29</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-29</td></tr>
+<tr><td>W.W. Grainger</td><td>Bin Picking Associate</td><td>Caledon</td><td>2026-12-29</td></tr>
+<tr><td>Dufry AG</td><td>Hudson Sales Associate-halifax Airport</td><td>Enfield</td><td>2026-12-29</td></tr>
+<tr><td>American Eagle Outfitters, Inc.</td><td>Aerie - Brand Ambassador (sales Associate)</td><td>Fredericton</td><td>2026-12-29</td></tr>
+<tr><td>Aston Carter</td><td>Administrative Assistant</td><td>Edmonton</td><td>2026-12-29</td></tr>
+<tr><td>Aston Carter</td><td>Administrative Support Associate</td><td>Acheson</td><td>2026-12-29</td></tr>
+<tr><td>dentalcorp.ca</td><td>Bilingual Administrative Assistant - Lachance And Santos Dental Centre</td><td>Winnipeg</td><td>2026-12-29</td></tr>
+<tr><td>MX 2</td><td>Executive Assistant (integrated Delivery)</td><td>Canada</td><td>2026-12-29</td></tr>
+<tr><td>Metrolinx</td><td>Executive Assistant (integrated Delivery)</td><td>Toronto</td><td>2026-12-29</td></tr>
+<tr><td>BGIS</td><td>Bilingual Project Coordinator</td><td>Canada</td><td>2026-12-29</td></tr>
+<tr><td>Government Of The Province Of Alberta</td><td>Facilities Coordinator</td><td>Edmonton +1</td><td>2026-12-29</td></tr>
+<tr><td>Intelcom Group</td><td>Operations Coordinator</td><td>Newfoundland</td><td>2026-12-29</td></tr>
 </table>
