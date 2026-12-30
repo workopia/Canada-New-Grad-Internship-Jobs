@@ -17425,4 +17425,62 @@
 <tr><td>BGIS</td><td>Bilingual Project Coordinator</td><td>Canada</td><td>2026-12-29</td></tr>
 <tr><td>Government Of The Province Of Alberta</td><td>Facilities Coordinator</td><td>Edmonton +1</td><td>2026-12-29</td></tr>
 <tr><td>Intelcom Group</td><td>Operations Coordinator</td><td>Newfoundland</td><td>2026-12-29</td></tr>
+<tr><td>Royal Bank of Canada</td><td>Client Advisor Intern</td><td>Vancouver</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Retail Pharmacy Student (ca)</td><td>Scarborough</td><td>2026-12-30</td></tr>
+<tr><td>Keysight Technologies</td><td>Wireless Engineer, Intern</td><td>Us</td><td>2026-12-30</td></tr>
+<tr><td>Sagard</td><td>Investor Relations Analyst Intern</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>Hatch Ltd</td><td>Stagiaire En Génie Civil</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Hatch Ltd</td><td>Civil Engineering Intern</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Hatch Ltd</td><td>Stagiaire En Réseautique H2027</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Altera Corporation</td><td>Software Engineer - Factory Apps - Intern</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>RTX (formerly Raytheon Technologies)</td><td>Software Engineer Ii</td><td>Anaheim Hills</td><td>2026-12-30</td></tr>
+<tr><td>Zebra Technologies Corporation</td><td>Développeur De Logiciels, Professionnel I/ Software Engineer, Professional I</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>WTW (Willis Towers Watson)</td><td>Software Engineer - Health & Benefits</td><td>San Francisco</td><td>2026-12-30</td></tr>
+<tr><td>Meta</td><td>Applied Ai Research - Voice Ai Team, Meta Superintelligence Lab</td><td>Menlo Park</td><td>2026-12-30</td></tr>
+<tr><td>TD Bank Group</td><td>Data Strategy Enablement Analyst</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Canfor Corporation</td><td>Residual Fibre Accountant</td><td>Prince George +1</td><td>2026-12-30</td></tr>
+<tr><td>TD Ameritrade</td><td>Actuarial Analyst Iii - Budget</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>Apple</td><td>Ca-business Expert</td><td>Canada</td><td>2026-12-30</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>Swift Current</td><td>2026-12-30</td></tr>
+<tr><td>ParaMed</td><td>Rn</td><td>Leamington</td><td>2026-12-30</td></tr>
+<tr><td>ParaMed</td><td>Psw</td><td>Leamington</td><td>2026-12-30</td></tr>
+<tr><td>Extendicare West Oak Village</td><td>Registered Nurse (rn) - Part Time - Northridge Ltc</td><td>Northridge</td><td>2026-12-30</td></tr>
+<tr><td>Extendicare West Oak Village</td><td>Psw-9 Part-time (psw) Personal Support Worker</td><td>Assist</td><td>2026-12-30</td></tr>
+<tr><td>MBK Senior Living</td><td>Caregiver - Part Time</td><td>Ca</td><td>2026-12-30</td></tr>
+<tr><td>MBK Senior Living</td><td>Caregiver Pt</td><td>CA</td><td>2026-12-30</td></tr>
+<tr><td>University of British Columbia</td><td>Research Assistant/technician</td><td>Vancouver</td><td>2026-12-30</td></tr>
+<tr><td>IWK Health</td><td>Registered Nurse, Emergency Department</td><td>Halifax +2</td><td>2026-12-30</td></tr>
+<tr><td>Agropur</td><td>Électromécanicien</td><td>Conseil</td><td>2026-12-30</td></tr>
+<tr><td>Clean Harbors</td><td>Vehicle Maintenance Mechanic</td><td>Newark</td><td>2026-12-30</td></tr>
+<tr><td>Unknown Construction 1</td><td>Maintenance Repairworker I</td><td>Bathurst</td><td>2026-12-30</td></tr>
+<tr><td>Government of New Brunswick</td><td>Maintenance Repairworker I</td><td>Bathurst</td><td>2026-12-30</td></tr>
+<tr><td>The William Carter Company</td><td>Sales Associate</td><td>Brampton (Bramalea)</td><td>2026-12-30</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>(Can) Ab Edmonton 03026 Wm Supercenter</td><td>2026-12-30</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate</td><td>Sudbury</td><td>2026-12-30</td></tr>
+<tr><td>Circle K</td><td>Préposé Service À La Clientèle De Nuit</td><td>Pointe-Aux-Trembles</td><td>2026-12-30</td></tr>
+<tr><td>Eurofins Scientific</td><td>Warehouse/laboratory Associate - Eurofins Cdmo Alphora, Inc.</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>Rexel</td><td>Associé Au Comptoir</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Rexel</td><td>Counter Sales Associate</td><td>Scarborough</td><td>2026-12-30</td></tr>
+<tr><td>Rexel</td><td>Counter Sales/warehouse Associate</td><td>Kirkland Lake</td><td>2026-12-30</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Part-time Client Relations Associate</td><td>Winnipeg</td><td>2026-12-30</td></tr>
+<tr><td>EssilorLuxottica</td><td>Sales Associate</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Fashion Associate (4am Availability)</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Nordstrom</td><td>Beauty Sales - Maison Francis Kurkdjian Fragrances - Broadway Plaza</td><td>Walnut Creek</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Dairy Frozen Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Wlmqhght</td><td>(can) Dairy Frozen Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>Full-time Consumables Associate</td><td>(Can) Ns Yarmouth 01016 Wm Supercenter</td><td>2026-12-30</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Distribution Centre Team Associate - Operations Ii _ Thu To Mon _ 4:30pm To 1am _ Ft / Permanent</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>Pet Valu</td><td>Part Time Sales Associate</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Ddo (des Sources)</td><td>Dollard</td><td>2026-12-30</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Notre-dame & Melville (part-time, 30h/week)</td><td>Montreal</td><td>2026-12-30</td></tr>
+<tr><td>Specsavers Optical Group Ltd</td><td>Part Time Retail Associate (optical): Richmond Hill, On</td><td>Toronto</td><td>2026-12-30</td></tr>
+<tr><td>CIBC US</td><td>Administrative Assistant</td><td>Edmonton</td><td>2026-12-30</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Recreation Coordinator</td><td>Regina</td><td>2026-12-30</td></tr>
+<tr><td>Apotex Inc.</td><td>Student Coordinator, Building Systems</td><td>Toronto</td><td>2026-12-30</td></tr>
 </table>
