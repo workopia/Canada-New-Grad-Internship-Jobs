@@ -17581,4 +17581,87 @@
 <tr><td>UBC</td><td>Administrative Assistant, Mmri</td><td>Kelowna</td><td>2026-12-31</td></tr>
 <tr><td>WSP</td><td>Assistant, Administrative Support</td><td>Calgary</td><td>2026-12-31</td></tr>
 <tr><td>ATCO Structures</td><td>Site Project Coordinator</td><td>Bc</td><td>2026-12-31</td></tr>
+<tr><td>Booz Allen Hamilton Holding</td><td>Software And Documentation Support Engineer, Mid</td><td>Port Hueneme</td><td>2027-01-01</td></tr>
+<tr><td>TD Bank Group</td><td>Associate Software Engineer - Software Asset Management</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>eBay</td><td>Risk Analyst 3</td><td>San Jose</td><td>2027-01-01</td></tr>
+<tr><td>LCBO</td><td>Financial Analyst (financial Reporting & Policy) (sec/con)</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>techaroundworld Canada</td><td>Registered Practical Nurse (rpn) Part Time (3pm - 11pm / 30 Hours Biweekly)</td><td>Sharon Corners</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse</td><td>Winkler</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>Humboldt</td><td>2027-01-01</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Continuing Care Assistant</td><td>Carrot River</td><td>2027-01-01</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse B - Registered Nurse</td><td>Wynyard</td><td>2027-01-01</td></tr>
+<tr><td>Saskatchewan Health Authority</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>St Brieux</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse Ii</td><td>Brandon</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse - Repost</td><td>Winkler</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Family Medicine</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Residential Care Worker</td><td>Brandon</td><td>2027-01-01</td></tr>
+<tr><td>CancerCare Manitoba</td><td>Nursing Assistant</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Southlake Regional Health Centre</td><td>Registered Nurse - Part Time - Birthing</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Southlake Regional Health Centre</td><td>Registered Nurse- Temp Full Time - Or</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Scarborough Health Network Foundation</td><td>Registered Nurse - Integrated Stroke Unit (bir)</td><td>Birchmount</td><td>2027-01-01</td></tr>
+<tr><td>Sienna Senior Living</td><td>Activation Aide - Perm Unscheudled Part Time</td><td>Brampton</td><td>2027-01-01</td></tr>
+<tr><td>University Health Network</td><td>Personal Support Worker - Brain Program</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Operating Room</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Bariatric Program</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>University Health Network</td><td>Registered Nurse - Inpatient Leukemia</td><td>Toronto +1</td><td>2027-01-01</td></tr>
+<tr><td>CHEO</td><td>Registered Practical Nurse, Ambulatory Care, Neurology/neurosurgery – Temporary Full-time (1.0) (until October 2028)</td><td>Ottawa</td><td>2027-01-01</td></tr>
+<tr><td>Oak Valley Health</td><td>Pharmacy Technician, Pharmacy - Full Time - Markham Stouffville Hospital</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Oak Valley Health</td><td>Pharmacy Technician, Pharmacy - Full Time Temporary (until Approx. February 2028) - Markham Stouffville Hospital</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Sunbelt Staffing</td><td>Travel Registered Nurse - PACU (RN) - Sebastopol, CA</td><td>Sebastopol</td><td>2027-01-01</td></tr>
+<tr><td>Sharp Chula Vista Medical Center</td><td>Sharp Healthcare Experienced Rn In-person Hiring Fair - January 13th 2027</td><td>San Diego</td><td>2027-01-01</td></tr>
+<tr><td>Southlake Regional Health Centre</td><td>Registered Nurse (acute@home Command Centre), Part Time Committed</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Extendicare West Oak Village</td><td>Registered Nurse (rn) - Casual - Tri-town</td><td>Tri Town</td><td>2027-01-01</td></tr>
+<tr><td>Extendicare West Oak Village</td><td>Registered Nurse (rn) - Part Time (pt) - Limestone Ridge</td><td>Axm +1</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>Relief Pharmacist Full Time</td><td>Vancouver</td><td>2027-01-01</td></tr>
+<tr><td>MBK Senior Living</td><td>Ft Medication Technician</td><td>Ca</td><td>2027-01-01</td></tr>
+<tr><td>Overwaitea Food Group Ltd Partnership</td><td>Pharmacist</td><td>Prince Albert</td><td>2027-01-01</td></tr>
+<tr><td>Overwaitea Food Group Ltd Partnership</td><td>Pharmacy Assistant</td><td>Campbell River</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Day Surgery/endoscopy/outpatient</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - C3 - Ophthalmology - Repost</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>St. Boniface Hospital</td><td>Registered Nurse (n2) - Emergency (bilingual) - Repost</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - E5 - Medicine Clinical Teaching Unit</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Home Care Attendant</td><td>Vita</td><td>2027-01-01</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse / Part Time / M 4d Medicine</td><td>Mississauga +1</td><td>2027-01-01</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse - Mccall 4th Fl (part-time)</td><td>On</td><td>2027-01-01</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse - (full-time) Mh Coronary Care Unit - Critical Care Certificate Sponsored Program (michener Institute)</td><td>Mississauga +1</td><td>2027-01-01</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse - M Emergency (full-time)</td><td>Mississauga +1</td><td>2027-01-01</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse / Part Time / M 3a Medicine</td><td>Mississauga +1</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Electronics Associate</td><td>Grand-Prairie</td><td>2027-01-01</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Maintenance Services Worker</td><td>La Loche</td><td>2027-01-01</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Service Technician I</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Trumpf</td><td>Field Service Technician</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>Electronics Associate</td><td>Campbell River</td><td>2027-01-01</td></tr>
+<tr><td>VIA Rail Canada</td><td>Railway Car Technician</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate</td><td>Sudbury</td><td>2027-01-01</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate [hourly]</td><td>Toronto +1</td><td>2027-01-01</td></tr>
+<tr><td>LOVISA</td><td>Retail Sales Associates</td><td>Bc</td><td>2027-01-01</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Ao Ds</td><td>Fully Remote - Client Experience Associate</td><td>Winnipeg</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Day Remodel Associate 7</td><td>Owen Sound</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Préposé Au Stockage Et Aux Chariots</td><td>Montreal</td><td>2027-01-01</td></tr>
+<tr><td>TJX Australia (TK Maxx)</td><td>Retail Store Associate Full Time-lionhead</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Exeter (30 Hours/week)</td><td>Exeter</td><td>2027-01-01</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Lawrence &amp; Bathurst, Toronto, On (18.75 Hours/week)</td><td>Canada</td><td>2027-01-01</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Mississauga &amp; Sandalwood (15 Hours/week)</td><td>Canada</td><td>2027-01-01</td></tr>
+<tr><td>Scotiabank</td><td>Customer Experience Associate - Salmon Arm, Bc (15 Hours/week)</td><td>Salmon Arm</td><td>2027-01-01</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Overnight Remodel Associate</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate- (fixed Term Contract)</td><td>Calgary</td><td>2027-01-01</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate - Côte-st-luc - 15 Hours</td><td>Montreal</td><td>2027-01-01</td></tr>
+<tr><td>IKEA</td><td>Sales Co-worker Ii - Bedroom Pt</td><td>Calgary</td><td>2027-01-01</td></tr>
+<tr><td>Best Buy Express</td><td>Retail Sales Associate, Smithers</td><td>Smithers</td><td>2027-01-01</td></tr>
+<tr><td>BCE Inc</td><td>Retail Sales Associate, Canmore Crossing</td><td>Canmore</td><td>2027-01-01</td></tr>
+<tr><td>Best Buy Express</td><td>Retail Sales Associate, Trinity Conception Square</td><td>Carbonear</td><td>2027-01-01</td></tr>
+<tr><td>Bell</td><td>Retail Sales Associate, Oakville Place</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Sales Associate</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>Loblaw Companies Ltd</td><td>Apparel Clerk Part Time Day</td><td>Toronto</td><td>2027-01-01</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Park Royal Shopping Centre, West Vancouver Bc (30hrs/week)</td><td>West Vancouver</td><td>2027-01-01</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate, Part-time - Ellerslie & 111th Branch, Edmonton, Ab (18.75 Hours/week)</td><td>Edmonton</td><td>2027-01-01</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Recreation Coordinator</td><td>Assiniboia</td><td>2027-01-01</td></tr>
+<tr><td>Circle K</td><td>Assistant(e)-gérant(e)- Act</td><td>Montreal</td><td>2027-01-01</td></tr>
+<tr><td>BGIS</td><td>Project Coordinator</td><td>North Bay</td><td>2027-01-01</td></tr>
+<tr><td>Hydro Quebec</td><td>Coordonnateur(trice) Distribution I</td><td>Boulanger +5</td><td>2027-01-01</td></tr>
+<tr><td>CIBC</td><td>Administrative Assistant (6 Month Contract)</td><td>Saskatoon</td><td>2027-01-01</td></tr>
 </table>
