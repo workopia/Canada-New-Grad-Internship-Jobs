@@ -17664,4 +17664,64 @@
 <tr><td>BGIS</td><td>Project Coordinator</td><td>North Bay</td><td>2027-01-01</td></tr>
 <tr><td>Hydro Quebec</td><td>Coordonnateur(trice) Distribution I</td><td>Boulanger +5</td><td>2027-01-01</td></tr>
 <tr><td>CIBC</td><td>Administrative Assistant (6 Month Contract)</td><td>Saskatoon</td><td>2027-01-01</td></tr>
+<tr><td>THE BANK OF NOVA SCOTIA</td><td>6 months Finance Intern - $1500/month</td><td>Marina</td><td>2027-01-02</td></tr>
+<tr><td>TD</td><td>Commercial National Accounts Intern/co-op</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>TD</td><td>Actuarial Intern/co-op (fall 2027)</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>TYLin</td><td>Intern - Civil Engineering Techology</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Province of Nova Scotia</td><td>Agricultural Data Solutions Internship</td><td>Bible Hill</td><td>2027-01-02</td></tr>
+<tr><td>Amgen</td><td>Global Medical Affairs Graduate Intern</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>John Hancock (Manulife)</td><td>Summer Intern 2027 - Client Relations Management Intern</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Amazon Commercial Services Pty Ltd - F47</td><td>Software Development Engineer, Early Career - 2027 (CAN)</td><td>Vancouver</td><td>2027-01-02</td></tr>
+<tr><td>Seequent</td><td>Technical Support Analyst, It</td><td>Greater Toronto Area</td><td>2027-01-02</td></tr>
+<tr><td>CGI</td><td>Winter 2027 : Ai Developer Co-op (8 Months)</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Teck Resources Ltd</td><td>Business Analyst Co-op, Data Governance</td><td>Vancouver</td><td>2027-01-02</td></tr>
+<tr><td>Cushman & Wakefield</td><td>Analyst</td><td>Calgary</td><td>2027-01-02</td></tr>
+<tr><td>RBC (Royal Bank of Canada)</td><td>2027 Summer Business Analyst (4 Months)</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Sia Partners</td><td>Conseiller(ère) Junior</td><td>Montreal</td><td>2027-01-02</td></tr>
+<tr><td>Desjardins General Insurance</td><td>Team Leader, Management Support And Expertise Support</td><td>MontréAl</td><td>2027-01-02</td></tr>
+<tr><td>CIBC US</td><td>Operations Analyst, Trade Settlements And Reconciliations</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Home Care Attendant</td><td>Brandon</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse Ii</td><td>Treherne</td><td>2027-01-02</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse General Duty Nurse</td><td>Lucky Lake</td><td>2027-01-02</td></tr>
+<tr><td>Sunrise Senior Living</td><td>Activities Assistant</td><td>North Vancouver +1</td><td>2027-01-02</td></tr>
+<tr><td>Extendicare</td><td>Registered Nurse Casual-heritage Lodge</td><td>Canada</td><td>2027-01-02</td></tr>
+<tr><td>MBK Senior Living</td><td>Caregiver - Ft Pm</td><td>CA</td><td>2027-01-02</td></tr>
+<tr><td>Trillium Health Partners</td><td>Registered Nurse / Full Time / Cvh / Med Onc Pre & Post</td><td>Credit Valley Hospital +2</td><td>2027-01-02</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Nurse A - Registered Nurse</td><td>North Battleford</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Emergency - Repost</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Walmart Inc</td><td>Pharmacy Assistant -part Time</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Chartwell Retirement Residences</td><td>Personal Support Worker</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Capital District Health Authority</td><td>Pharmacist - Pharmacy Services</td><td>Yarmouth</td><td>2027-01-02</td></tr>
+<tr><td>Capital District Health Authority</td><td>Registered Pharmacy Technician - Pharmacy Services</td><td>Antigonish</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Undergraduate Nurse Employee - Gd3 Trauma/acute</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Urgent Care</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Undergraduate Nurse Employee (une) Hsc</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Mental Health Resource Nurse - Nurse Iii</td><td>Roblin</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Gd3 Trauma/acute/stepdown</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>General Duty Nurse (n2) - Emergency</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Psychiatric Nurse/ Registered Nurse (n2) -rr2 Addictions</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Nurse 2 - Resource Team</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Palliative Care</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Winnipeg Regional Health Authority</td><td>Registered Nurse (n2) - Acute Cardiac Care Unit (accu)</td><td>Winnipeg</td><td>2027-01-02</td></tr>
+<tr><td>Moneris</td><td>Field Service Technician Iii</td><td>Montreal</td><td>2027-01-02</td></tr>
+<tr><td>TD Bank</td><td>Customer Experience Associate</td><td>Chesterville +1</td><td>2027-01-02</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate [hourly]</td><td>Toronto +1</td><td>2027-01-02</td></tr>
+<tr><td>CIBC US</td><td>Client Engagement Associate</td><td>Castlegar</td><td>2027-01-02</td></tr>
+<tr><td>The William Carter Company</td><td>Sales Associate</td><td>Lloydminster</td><td>2027-01-02</td></tr>
+<tr><td>Walmart Inc</td><td>(can) Self Checkout Attendant</td><td>Sk Yorkton</td><td>2027-01-02</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate</td><td>Ottawa</td><td>2027-01-02</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate</td><td>Ottawa</td><td>2027-01-02</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate</td><td>Ottawa</td><td>2027-01-02</td></tr>
+<tr><td>Dollar Tree Canada</td><td>Customer Service Associate</td><td>On</td><td>2027-01-02</td></tr>
+<tr><td>Estée Lauder Companies Inc.</td><td>Sherway Gardens Jo Malone Stylist/associate</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>Staples Inc.</td><td>Sales Associate-print&services Open Availability Required</td><td>Calgary</td><td>2027-01-02</td></tr>
+<tr><td>Staples Business</td><td>Sales Associate-print&services Open Availability Required</td><td>Calgary</td><td>2027-01-02</td></tr>
+<tr><td>Staples Canada</td><td>Sales Associate-print&services Open Availability Required</td><td>Calgary</td><td>2027-01-02</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Sherway Gardens Jo Malone Stylist/Associate</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Recreation Coordinator</td><td>Prince Albert</td><td>2027-01-02</td></tr>
+<tr><td>CIBC US</td><td>Administrative Assistant</td><td>Toronto</td><td>2027-01-02</td></tr>
+<tr><td>HealthCareers SK 2</td><td>Clinical Administrative Assistant</td><td>Regina</td><td>2027-01-02</td></tr>
+<tr><td>UPS</td><td>Brokerage Admin Asst I</td><td>Vancouver</td><td>2027-01-02</td></tr>
+<tr><td>ATCO Ltd.</td><td>Site Project Coordinator</td><td>Calgary +1</td><td>2027-01-02</td></tr>
 </table>
